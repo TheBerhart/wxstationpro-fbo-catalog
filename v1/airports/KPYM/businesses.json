@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPYM",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T17:49:57.019Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Plymouth Municipal Airport",
+      "phone": "(508) 746-2020",
+      "website": "https://www.pymairport.com/",
+      "email": null,
+      "street_address": "246 South Meadow Road, Plymouth, MA 02360",
+      "hours": "6:00 am-10:00 pm daily; additional hours by prior arrangement",
+      "freq": null,
+      "plus_code": null,
+      "city": "Plymouth",
+      "state": "MA",
+      "airport_name": "Plymouth Municipal Airport",
+      "icao": "KPYM",
+      "iata": "PYM",
+      "region": "US",
+      "services": "100LL; Jet A; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"fcecf9e601b69818\""
+}

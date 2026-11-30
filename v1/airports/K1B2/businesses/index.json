@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1B2",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T17:49:57.019Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Katama Airfield",
+      "phone": "508-627-0421",
+      "website": "https://www.edgartown-ma.us/departments/katama-airfield",
+      "email": "airfield@edgartown-ma.us",
+      "street_address": "12 Mattakesett Way, Edgartown, MA 02539",
+      "hours": "Fuel 9:00 am-5:00 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Edgartown",
+      "state": "MA",
+      "airport_name": "Katama Airpark",
+      "icao": "K1B2",
+      "iata": "1B2",
+      "region": "US",
+      "services": "100LL; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"25008a64555cb265\""
+}

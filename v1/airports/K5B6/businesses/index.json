@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K5B6",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T17:49:57.019Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Falmouth Airpark",
+      "phone": "508-548-9617",
+      "website": "https://www.falmouthairpark.net/pilotinformation.htm",
+      "email": null,
+      "street_address": "67 Airpark Drive, East Falmouth, MA 02536",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "East Falmouth",
+      "state": "MA",
+      "airport_name": "Falmouth Airpark",
+      "icao": "K5B6",
+      "iata": "5B6",
+      "region": "US",
+      "services": "100LL (self-serve); UL94 (self-serve)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"26f841b48ff1d599\""
+}

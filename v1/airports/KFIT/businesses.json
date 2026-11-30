@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFIT",
+  "updated_at": "2026-03-24T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T17:49:57.019Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fitchburg Municipal Airport",
+      "phone": "978-345-9580",
+      "website": "https://www.fitchburgma.gov/175/Airport",
+      "email": null,
+      "street_address": "567 Crawford Street, Fitchburg, MA 01420",
+      "hours": "Self-serve fuel 24 hours; full-service fuel 8:30 am-4:30 pm daily; linemen 8:00 am-5:00 pm daily",
+      "freq": null,
+      "plus_code": "87JCH63V+VR3",
+      "city": "Fitchburg",
+      "state": "MA",
+      "airport_name": "Fitchburg Municipal Airport",
+      "icao": "KFIT",
+      "iata": "FIT",
+      "region": "US",
+      "services": "100LL (self-serve 24 hours and full service); Jet A with Prist (full service); GPU; catering",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-03-24"
+    }
+  ],
+  "etag": "\"694416e42cb07f90\""
+}

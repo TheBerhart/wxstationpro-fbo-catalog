@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGBR",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T17:49:57.019Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Berkshire Aviation",
+      "phone": "413-528-1010",
+      "website": "https://www.berkshireaviation.com/fbo",
+      "email": null,
+      "street_address": "70 Egremont Plain Road, Great Barrington, MA 01230",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Great Barrington",
+      "state": "MA",
+      "airport_name": "Great Barrington Airport",
+      "icao": "KGBR",
+      "iata": "GBR",
+      "region": "US",
+      "services": "100LL (self-service); tie-downs; hangars; aircraft maintenance; courtesy car; pre-heat",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"80d945bf182a4b6a\""
+}

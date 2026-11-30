@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGHG",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T17:49:57.019Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Shoreline Aviation, Inc.",
+      "phone": "781-834-4928",
+      "website": "https://www.shorelineaviation.net/fbo/marshfield-airport-kghg-2/",
+      "email": "info@shorelineaviation.net",
+      "street_address": "93 Old Colony Lane, Marshfield, MA 02050",
+      "hours": "8:00 am-7:00 pm",
+      "freq": "122.8",
+      "plus_code": "87JF38WF+Q49",
+      "city": "Marshfield",
+      "state": "MA",
+      "airport_name": "Marshfield Municipal Airport - George Harlow Field",
+      "icao": "KGHG",
+      "iata": "GHG",
+      "region": "US",
+      "services": "100LL; Jet A; Jet A+; Titan Aviation Fuels; full service; heated hangars; tie-downs; GPU; lav cart; piston and turbine maintenance; charter",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e17dcbe6166f37a5\""
+}

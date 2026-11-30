@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1M8",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T17:49:57.019Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Myricks Airfield",
+      "phone": "(508) 294-2600",
+      "website": "http://www.myricksairfieldfoundation.org/new-page",
+      "email": "info@myricksairfieldfoundation.org",
+      "street_address": "168 Padelford St, Berkley, MA 02779",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Berkley",
+      "state": "MA",
+      "airport_name": "Myricks Airport",
+      "icao": "K1M8",
+      "iata": "1M8",
+      "region": "US",
+      "services": "100LL (self-serve)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"64c233d6f4290da2\""
+}

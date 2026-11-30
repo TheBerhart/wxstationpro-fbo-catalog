@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPVC",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T17:49:57.019Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Provincetown Municipal Airport",
+      "phone": "(508) 487-0241",
+      "website": "https://www.provincetown-ma.gov/2479/Services",
+      "email": null,
+      "street_address": "176 Race Point Road, Provincetown, MA 02657",
+      "hours": "Jet A 9:00 am-5:00 pm daily; after hours by prior arrangement",
+      "freq": null,
+      "plus_code": null,
+      "city": "Provincetown",
+      "state": "MA",
+      "airport_name": "Provincetown Municipal Airport",
+      "icao": "KPVC",
+      "iata": "PVC",
+      "region": "US",
+      "services": "Jet A with Prist (full service); tie-downs; hangar rentals",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"30e08769e488e432\""
+}

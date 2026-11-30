@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3B0",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T17:49:57.019Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Southbridge Municipal Airport",
+      "phone": "(508) 764-2155",
+      "website": "https://www.ci.southbridge.ma.us/186/Airport-Commission",
+      "email": null,
+      "street_address": "220 Airport Access Road, Southbridge, MA 01550",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Southbridge",
+      "state": "MA",
+      "airport_name": "Southbridge Municipal Airport",
+      "icao": "K3B0",
+      "iata": "3B0",
+      "region": "US",
+      "services": "100LL (self-serve)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"89872216494bd7c8\""
+}

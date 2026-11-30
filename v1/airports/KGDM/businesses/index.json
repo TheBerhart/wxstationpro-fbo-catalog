@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGDM",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T17:49:57.019Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gardner Aviation Services, Inc.",
+      "phone": "(978) 632-9794",
+      "website": "https://gardneraviationservices.com/",
+      "email": "gardneraviation@hotmail.com",
+      "street_address": "499 Airport Road, Gardner, MA 01440",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Gardner",
+      "state": "MA",
+      "airport_name": "Gardner Municipal Airport",
+      "icao": "KGDM",
+      "iata": "GDM",
+      "region": "US",
+      "services": "100LL; aircraft maintenance; avionics",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b0e3232e248a30d5\""
+}

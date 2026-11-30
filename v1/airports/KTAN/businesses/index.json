@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTAN",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T17:49:57.019Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Taunton Municipal Airport",
+      "phone": "508-821-2973",
+      "website": "https://www.tauntonairport.com/services",
+      "email": null,
+      "street_address": "4 Westcoat Drive, East Taunton, MA 02718",
+      "hours": "Self-service 100LL 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "East Taunton",
+      "state": "MA",
+      "airport_name": "Taunton Municipal Airport - King Field",
+      "icao": "KTAN",
+      "iata": "TAN",
+      "region": "US",
+      "services": "100LL (self-service 24/7); tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"05be659d11c3a303\""
+}

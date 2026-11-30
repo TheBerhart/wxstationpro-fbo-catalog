@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPSF",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T17:49:57.019Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lyon Aviation",
+      "phone": "413-443-6700",
+      "website": "https://lyonaviation.com/fbo-services/",
+      "email": "info@lyonaviation.com",
+      "street_address": "832 Tamarack Road, Pittsfield, MA 01201",
+      "hours": "Monday-Friday 8:00 am-6:00 pm; Saturday-Sunday 8:00 am-5:00 pm; after hours by arrangement",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Pittsfield",
+      "state": "MA",
+      "airport_name": "Pittsfield Municipal Airport",
+      "icao": "KPSF",
+      "iata": "PSF",
+      "region": "US",
+      "services": "100LL; Jet A; Jet A+; full service; de-icing; GPU; hangar; Part 145 maintenance; avionics; charter",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"66b34c0376a40cd4\""
+}

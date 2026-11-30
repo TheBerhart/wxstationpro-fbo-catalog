@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0B5",
+  "updated_at": "2026-11-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T17:49:57.019Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pioneer Aviation",
+      "phone": "978-305-2452",
+      "website": "https://montague-ma.gov/p/31/Turners-Falls-Airport",
+      "email": null,
+      "street_address": "42 Industrial Blvd, Turners Falls, MA 01376",
+      "hours": "Fueling 8:00 am-4:00 pm daily; after hours by arrangement",
+      "freq": null,
+      "plus_code": null,
+      "city": "Montague",
+      "state": "MA",
+      "airport_name": "Turners Falls Airport",
+      "icao": "K0B5",
+      "iata": "0B5",
+      "region": "US",
+      "services": "100LL (tank and truck); Jet A (portable cart); hangar; tie-downs; crew car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-01"
+    }
+  ],
+  "etag": "\"1effe9090c95810b\""
+}
