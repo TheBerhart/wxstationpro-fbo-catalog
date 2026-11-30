@@ -3,7 +3,7 @@
   "airport_ident": "KCGF",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-03T17:32:32.931Z",
+  "generated_at": "2026-11-30T16:33:44.894Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"76b83bb26bc695b0\""
+  "etag": "\"c1a601b8c102951b\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KBFM",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-03T17:32:32.931Z",
+  "generated_at": "2026-11-30T16:33:44.894Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"3fbf1b658c640437\""
+  "etag": "\"927867239229903b\""
 }

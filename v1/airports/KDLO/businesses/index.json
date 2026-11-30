@@ -3,7 +3,7 @@
   "airport_ident": "KDLO",
   "updated_at": "2026-09-11T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-03T17:32:32.931Z",
+  "generated_at": "2026-11-30T16:33:44.894Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-11"
     }
   ],
-  "etag": "\"f31bac99f4045099\""
+  "etag": "\"ead7455f44351f52\""
 }

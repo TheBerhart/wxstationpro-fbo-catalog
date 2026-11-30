@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMVY",
+  "updated_at": "2026-11-24T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T16:33:44.894Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Martha's Vineyard Airport",
+      "phone": "(508) 693-7022",
+      "website": "https://mvyairport.com/general-aviation/",
+      "email": null,
+      "street_address": "71 Airport Rd, West Tisbury, MA 02575",
+      "hours": "24/7",
+      "freq": "122.95",
+      "plus_code": "87HF99QQ+Q5C",
+      "city": "Vineyard Haven",
+      "state": "MA",
+      "airport_name": "Martha's Vineyard Airport",
+      "icao": "KMVY",
+      "iata": "MVY",
+      "region": "US",
+      "services": "100LL; Jet A; Jet A+; GPU; De-icing; Ground handling; Tie-downs; Ramp parking; Crew lounge; Conference room",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-24"
+    }
+  ],
+  "etag": "\"7ad433c1c5a3346e\""
+}

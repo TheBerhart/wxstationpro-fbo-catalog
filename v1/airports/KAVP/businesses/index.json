@@ -3,7 +3,7 @@
   "airport_ident": "KAVP",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-03T17:32:32.931Z",
+  "generated_at": "2026-11-30T16:33:44.894Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"79505b6418bc6c64\""
+  "etag": "\"af5cd18bb4e0f3c3\""
 }

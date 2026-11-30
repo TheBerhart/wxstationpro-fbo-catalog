@@ -3,7 +3,7 @@
   "airport_ident": "KHDN",
   "updated_at": "2026-09-10T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-03T17:32:32.931Z",
+  "generated_at": "2026-11-30T16:33:44.894Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-10"
     }
   ],
-  "etag": "\"5970a0d0e63f8639\""
+  "etag": "\"a1eda13ae727be5b\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KELP",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-03T17:32:32.931Z",
+  "generated_at": "2026-11-30T16:33:44.894Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"a48e67a238d02eb9\""
+  "etag": "\"9ad49a8b65ea61c6\""
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-03T17:32:32.931Z",
+  "updated_at": "2026-11-30T16:33:44.894Z",
   "source": "thin-seed",
-  "airport_count": 753,
+  "airport_count": 754,
   "airports": [
     {
       "ident": "6N5",
@@ -2443,6 +2443,11 @@
       "ident": "KMTO",
       "count": 1,
       "path": "/v1/airports/KMTO/businesses"
+    },
+    {
+      "ident": "KMVY",
+      "count": 1,
+      "path": "/v1/airports/KMVY/businesses"
     },
     {
       "ident": "KMWA",

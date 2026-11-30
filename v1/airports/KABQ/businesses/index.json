@@ -3,7 +3,7 @@
   "airport_ident": "KABQ",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-03T17:32:32.931Z",
+  "generated_at": "2026-11-30T16:33:44.894Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"6842fef3fe7f2aa5\""
+  "etag": "\"7361d3c04e8f0c95\""
 }
