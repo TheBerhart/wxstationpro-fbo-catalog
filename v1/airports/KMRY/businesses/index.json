@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KMRY",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:42:35.605Z",
-  "count": 1,
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 2,
   "businesses": [
+    {
+      "name": "Del Monte Aviation",
+      "phone": "(831) 373-4151",
+      "website": "https://www.delmonteaviation.com/",
+      "email": null,
+      "street_address": "100 Sky Park Drive, Monterey, CA 93940",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Monterey",
+      "state": "CA",
+      "airport_name": "Monterey Regional Airport",
+      "icao": "KMRY",
+      "iata": "MRY",
+      "region": "US",
+      "services": "FBO; fuel; Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    },
     {
       "name": "Monterey Jet Center",
       "phone": "(831) 373-0100",
@@ -29,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"2ddb4b29847040bc\""
+  "etag": "\"9da365b874eda92a\""
 }

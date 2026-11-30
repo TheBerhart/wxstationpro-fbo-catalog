@@ -3,7 +3,7 @@
   "airport_ident": "KHQM",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:42:35.605Z",
+  "generated_at": "2026-11-30T20:14:34.423Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"0c438e3409d500ca\""
+  "etag": "\"0dc5c951a5f0792a\""
 }

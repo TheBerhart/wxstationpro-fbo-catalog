@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KWVI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Watsonville Municipal Airport",
+      "phone": null,
+      "website": "https://www.watsonville.gov/2625/Services-Fees",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": "848WW6M6+MRJ",
+      "city": "Watsonville",
+      "state": "CA",
+      "airport_name": "Watsonville Municipal Airport",
+      "icao": "KWVI",
+      "iata": "WVI",
+      "region": "US",
+      "services": "G100UL; 100LL and Jet A self and full service; Prist",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"595a6cc74fbe9fdc\""
+}

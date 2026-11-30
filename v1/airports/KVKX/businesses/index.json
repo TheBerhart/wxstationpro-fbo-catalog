@@ -3,7 +3,7 @@
   "airport_ident": "KVKX",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:42:35.605Z",
+  "generated_at": "2026-11-30T20:14:34.423Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"8f0f4b1f2935ca9f\""
+  "etag": "\"d3f900f077c2f914\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KOPF",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:42:35.605Z",
+  "generated_at": "2026-11-30T20:14:34.423Z",
   "count": 4,
   "businesses": [
     {
@@ -95,5 +95,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"e14bfd698643b8c7\""
+  "etag": "\"424bce7d9dfc2f39\""
 }

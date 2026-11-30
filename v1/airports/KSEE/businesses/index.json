@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSEE",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Circle Air",
+      "phone": "619-448-5991",
+      "website": "https://www.circleag.com/",
+      "email": null,
+      "street_address": "681 Kenney St, El Cajon, CA 92020",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "El Cajon",
+      "state": "CA",
+      "airport_name": "Gillespie Field",
+      "icao": "KSEE",
+      "iata": "SEE",
+      "region": "US",
+      "services": "FBO; 100LL and Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"6c3e38fc7358a84b\""
+}

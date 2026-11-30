@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHAF",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Half Moon Bay Airport",
+      "phone": "650-573-3701",
+      "website": null,
+      "email": null,
+      "street_address": "9850 Cabrillo Hwy N, Half Moon Bay, CA 94019",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Half Moon Bay",
+      "state": "CA",
+      "airport_name": "Half Moon Bay Airport",
+      "icao": "KHAF",
+      "iata": "HAF",
+      "region": "US",
+      "services": "100LL self-serve 24 hours (NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"59897d8fb1df3a05\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KO85",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cardan Aircraft",
+      "phone": "530-319-3031",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Redding",
+      "state": "CA",
+      "airport_name": "Benton Field",
+      "icao": "KO85",
+      "iata": "O85",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"25b057e83c01face\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KO27",
+  "updated_at": "2026-11-25T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Oakdale Municipal Airport",
+      "phone": null,
+      "website": "https://www.oakdalegov.com/oakdale-municipal-airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Oakdale",
+      "state": "CA",
+      "airport_name": "Oakdale Municipal Airport",
+      "icao": "KO27",
+      "iata": "O27",
+      "region": "US",
+      "services": "100LL self-serve 24 hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-25"
+    }
+  ],
+  "etag": "\"f530ded07b49a77e\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KWLW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Willows-Glenn County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Willows",
+      "state": "CA",
+      "airport_name": "Willows/Glenn County Airport",
+      "icao": "KWLW",
+      "iata": "WLW",
+      "region": "US",
+      "services": "100LL (per NASR); Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"86f72d8f65c2e795\""
+}

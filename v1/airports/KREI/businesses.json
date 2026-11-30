@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KREI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Redlands Aviation",
+      "phone": "909-794-5642",
+      "website": null,
+      "email": null,
+      "street_address": "1745 Sessums Dr, Redlands, CA 92374",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Redlands",
+      "state": "CA",
+      "airport_name": "Redlands Municipal Airport",
+      "icao": "KREI",
+      "iata": "REI",
+      "region": "US",
+      "services": "100LL self-serve 24/7; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"7443dc6cf152b01f\""
+}

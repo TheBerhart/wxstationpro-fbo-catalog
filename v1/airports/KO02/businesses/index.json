@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KO02",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Nervino Aero Service",
+      "phone": "530-616-0310",
+      "website": null,
+      "email": null,
+      "street_address": "82405 Hwy 70, Beckwourth, CA 96129",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Beckwourth",
+      "state": "CA",
+      "airport_name": "Nervino Airport",
+      "icao": "KO02",
+      "iata": "O02",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"1932419a4f823f8b\""
+}

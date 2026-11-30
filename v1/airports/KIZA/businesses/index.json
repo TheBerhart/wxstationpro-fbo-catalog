@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIZA",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Santa Ynez Airport",
+      "phone": "(805) 688-8390",
+      "website": "https://www.santaynezairport.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "Truck 8:00 am-6:00 pm; self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Santa Ynez",
+      "state": "CA",
+      "airport_name": "Santa Ynez Airport",
+      "icao": "KIZA",
+      "iata": "IZA",
+      "region": "US",
+      "services": "100LL and Jet A; truck 8am-6pm; self-serve 24 hours; Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"0af4800390aba9b7\""
+}

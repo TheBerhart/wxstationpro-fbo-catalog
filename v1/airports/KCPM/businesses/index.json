@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCPM",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Compton/Woodley Airport",
+      "phone": "(310) 292-7442",
+      "website": "https://pw.lacounty.gov/core-service-areas/transportation/los-angeles-county-airports/compton-woodley-airport/",
+      "email": null,
+      "street_address": "901 W Alondra Blvd, Compton, CA 90220",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Compton",
+      "state": "CA",
+      "airport_name": "Compton/Woodley Airport",
+      "icao": "KCPM",
+      "iata": "CPM",
+      "region": "US",
+      "services": "100LL self-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"79d99fa1f4defd67\""
+}

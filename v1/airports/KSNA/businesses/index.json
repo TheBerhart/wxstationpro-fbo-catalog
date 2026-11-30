@@ -3,7 +3,7 @@
   "airport_ident": "KSNA",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:42:35.605Z",
+  "generated_at": "2026-11-30T20:14:34.423Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"df23b640e13b41f4\""
+  "etag": "\"98d96f172f6b6c62\""
 }

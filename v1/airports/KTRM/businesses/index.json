@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KTRM",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:42:35.605Z",
-  "count": 1,
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 3,
   "businesses": [
     {
       "name": "Atlantic Aviation Thermal",
@@ -27,7 +27,51 @@
       "confidence": "high",
       "source": "operator_website",
       "source_updated_at": "2026-10-20"
+    },
+    {
+      "name": "Desert Jet Center",
+      "phone": "(800) 338-5876",
+      "website": "https://desertjet.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Thermal",
+      "state": "CA",
+      "airport_name": "Jacqueline Cochran Regional Airport",
+      "icao": "KTRM",
+      "iata": "TRM",
+      "region": "US",
+      "services": "FBO; fuel (Avfuel/Titan); maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    },
+    {
+      "name": "Thermal Aviation",
+      "phone": "(760) 399-5961",
+      "website": "https://trm-ta.com/",
+      "email": "info@thermalaviation.com",
+      "street_address": "56-935 Warhawk Way, Thermal, CA 92274",
+      "hours": "Office 8:00 AM-4:00 PM daily",
+      "freq": null,
+      "plus_code": null,
+      "city": "Thermal",
+      "state": "CA",
+      "airport_name": "Jacqueline Cochran Regional Airport",
+      "icao": "KTRM",
+      "iata": "TRM",
+      "region": "US",
+      "services": "Self-serve Jet A and 100LL; Prist; hangars; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"58d6c10b8ce65692\""
+  "etag": "\"e404b7b0b3b58063\""
 }

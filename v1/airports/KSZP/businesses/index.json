@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSZP",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Santa Paula Airport",
+      "phone": null,
+      "website": "https://www.santapaulaairport.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Santa Paula",
+      "state": "CA",
+      "airport_name": "Santa Paula Airport",
+      "icao": "KSZP",
+      "iata": "SZP",
+      "region": "US",
+      "services": "100LL self-serve 24 hours; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"752e1c44d5b73afc\""
+}

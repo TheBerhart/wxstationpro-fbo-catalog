@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTVL",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mountain West Aviation",
+      "phone": "530-541-2110",
+      "website": "https://www.mountainwestaviation.com/lake-tahoe-airport.html",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "South Lake Tahoe",
+      "state": "CA",
+      "airport_name": "Lake Tahoe Airport",
+      "icao": "KTVL",
+      "iata": "TVL",
+      "region": "US",
+      "services": "Full-service fueling; line services; hangars; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2ff0425b05134f2a\""
+}

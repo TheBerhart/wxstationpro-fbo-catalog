@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRIU",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Rancho Murieta Airport",
+      "phone": "916-354-9889",
+      "website": "https://rmairport.com/flight-services/",
+      "email": null,
+      "street_address": "7443 Murieta Drive, Rancho Murieta, CA 95683",
+      "hours": "Self-serve 24 hours; office Mon-Sat 8:00 am-4:00 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Rancho Murieta",
+      "state": "CA",
+      "airport_name": "Rancho Murieta Airport",
+      "icao": "KRIU",
+      "iata": "RIU",
+      "region": "US",
+      "services": "Jet A and 100LL self-serve 24 hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"09805c3be370e22d\""
+}

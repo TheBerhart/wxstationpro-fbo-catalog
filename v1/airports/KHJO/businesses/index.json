@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHJO",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hanford Municipal Airport",
+      "phone": null,
+      "website": "https://www.hanfordca.gov/158/Airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Hanford",
+      "state": "CA",
+      "airport_name": "Hanford Municipal Airport",
+      "icao": "KHJO",
+      "iata": "HJO",
+      "region": "US",
+      "services": "100LL self-service 24 hours (NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2ee8dcae8a1f4c18\""
+}

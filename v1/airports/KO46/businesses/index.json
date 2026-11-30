@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KO46",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Vali Aviation",
+      "phone": "(530) 938-2656",
+      "website": "https://www.weedairport.com/",
+      "email": null,
+      "street_address": "22501 Airport Road, Weed, CA 96094",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Weed",
+      "state": "CA",
+      "airport_name": "Weed Airport",
+      "icao": "KO46",
+      "iata": "O46",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"811c45d1c7b9babd\""
+}

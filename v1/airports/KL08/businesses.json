@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KL08",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Borrego Valley Airport",
+      "phone": "760-767-7415",
+      "website": "https://www.sandiegocounty.gov/content/sdc/dpw/airports/borrego/aviation.html",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Borrego Springs",
+      "state": "CA",
+      "airport_name": "Borrego Valley Airport",
+      "icao": "KL08",
+      "iata": "L08",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"24bef8c6364c4d27\""
+}

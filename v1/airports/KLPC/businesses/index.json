@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLPC",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lompoc Airport",
+      "phone": null,
+      "website": "https://www.cityoflompoc.com/government/departments/public-works/transportation/lompoc-airport",
+      "email": null,
+      "street_address": "1801 North H Street, Lompoc, CA 93436",
+      "hours": "Self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Lompoc",
+      "state": "CA",
+      "airport_name": "Lompoc Airport",
+      "icao": "KLPC",
+      "iata": "LPC",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24 hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e5cf62b5df6a2080\""
+}

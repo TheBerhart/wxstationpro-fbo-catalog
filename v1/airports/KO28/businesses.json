@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KO28",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ells Field-Willits Municipal Airport",
+      "phone": "707-841-6252",
+      "website": "https://cityofwillits.org/135/Airport",
+      "email": null,
+      "street_address": "1320 Poppy Dr, Willits, CA 95490",
+      "hours": "Self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Willits",
+      "state": "CA",
+      "airport_name": "Ells Field-Willits Municipal Airport",
+      "icao": "KO28",
+      "iata": "O28",
+      "region": "US",
+      "services": "100LL self-serve 24 hours; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"61fc3c322ed6b9aa\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KO16",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Garberville Airport",
+      "phone": "707-839-5401",
+      "website": "https://www.humboldtgov.org/3773/Garberville-Airport-O16",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Garberville",
+      "state": "CA",
+      "airport_name": "Garberville Airport",
+      "icao": "KO16",
+      "iata": "O16",
+      "region": "US",
+      "services": "100LL self-serve 24 hours by credit card (NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a07e6f9690b0d8a3\""
+}

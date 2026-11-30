@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPVF",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Placerville Airport",
+      "phone": null,
+      "website": "https://www.eldoradocounty.ca.gov/County-Government/County-Departments/Airports",
+      "email": null,
+      "street_address": "3501 Airport Road, Placerville, CA 95667",
+      "hours": "Self-serve 24 hours; Jet A truck generally 8 am-5 pm Mon-Fri",
+      "freq": null,
+      "plus_code": null,
+      "city": "Placerville",
+      "state": "CA",
+      "airport_name": "Placerville Airport",
+      "icao": "KPVF",
+      "iata": "PVF",
+      "region": "US",
+      "services": "100LL and Jet A self-service 24 hours; Jet A truck Mon-Fri; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"633512335dc38ead\""
+}

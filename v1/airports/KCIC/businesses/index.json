@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCIC",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Northgate Aviation",
+      "phone": "530-893-6740",
+      "website": "https://www.northgateaviation.com/",
+      "email": null,
+      "street_address": "109 Convair Avenue, Chico, CA 95973",
+      "hours": null,
+      "freq": null,
+      "plus_code": "84FWQ4WX+H2J",
+      "city": "Chico",
+      "state": "CA",
+      "airport_name": "Chico Regional Airport",
+      "icao": "KCIC",
+      "iata": "CIC",
+      "region": "US",
+      "services": "Titan Jet A and 100LL; full-service FBO",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"c7b04edadbc4aaa0\""
+}

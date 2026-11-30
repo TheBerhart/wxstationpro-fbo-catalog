@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KO61",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cameron Park Airport",
+      "phone": "(530) 676-8316",
+      "website": "https://www.cameronparkairport.org/airport-facilities",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Cameron Park",
+      "state": "CA",
+      "airport_name": "Cameron Park Airport",
+      "icao": "KO61",
+      "iata": "O61",
+      "region": "US",
+      "services": "100LL self-serve 24 hours by credit card",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"deec147145f3b935\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KO81",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Macy's Flying Service",
+      "phone": "530-664-2661",
+      "website": null,
+      "email": null,
+      "street_address": "530 County Rd 176, Tulelake, CA 96134",
+      "hours": null,
+      "freq": null,
+      "plus_code": "84HWVJRJ+5VQ",
+      "city": "Tulelake",
+      "state": "CA",
+      "airport_name": "Tulelake Municipal Airport",
+      "icao": "KO81",
+      "iata": "O81",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f18454f4114b7ad7\""
+}

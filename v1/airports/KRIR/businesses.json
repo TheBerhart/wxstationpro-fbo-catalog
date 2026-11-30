@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRIR",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Flabob Airport",
+      "phone": "(951) 683-2309",
+      "website": "http://www.flabob.org/",
+      "email": null,
+      "street_address": "4130 Mennes Ave, Jurupa Valley, CA 92509",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Jurupa Valley",
+      "state": "CA",
+      "airport_name": "Flabob Airport",
+      "icao": "KRIR",
+      "iata": "RIR",
+      "region": "US",
+      "services": "100LL (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ef0be181b08d0df2\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAAT",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Alturas Municipal Airport",
+      "phone": "530-233-5125",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Alturas",
+      "state": "CA",
+      "airport_name": "Alturas Municipal Airport",
+      "icao": "KAAT",
+      "iata": "AAT",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"3ae2c492578432ea\""
+}

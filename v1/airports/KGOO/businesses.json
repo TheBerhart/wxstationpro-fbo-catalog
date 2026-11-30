@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGOO",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Nevada County Airport",
+      "phone": null,
+      "website": "https://www.nevadacountyca.gov/149/Airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Grass Valley",
+      "state": "CA",
+      "airport_name": "Nevada County Airport",
+      "icao": "KGOO",
+      "iata": "GOO",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4b1d4273c2cfdf18\""
+}

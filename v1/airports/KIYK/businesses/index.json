@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIYK",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Inyokern Airport",
+      "phone": "(760) 382-3383",
+      "website": "https://www.inyokernairport.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "24 hours",
+      "freq": null,
+      "plus_code": "8574M53F+322",
+      "city": "Inyokern",
+      "state": "CA",
+      "airport_name": "Inyokern Airport",
+      "icao": "KIYK",
+      "iata": "IYK",
+      "region": "US",
+      "services": "100LL and Jet A; self-serve terminal; full service 24 hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e62da558d0bca965\""
+}

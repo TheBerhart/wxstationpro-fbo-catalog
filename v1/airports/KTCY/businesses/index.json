@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTCY",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tracy Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Tracy",
+      "state": "CA",
+      "airport_name": "Tracy Municipal Airport",
+      "icao": "KTCY",
+      "iata": "TCY",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"d60272692093b9e7\""
+}

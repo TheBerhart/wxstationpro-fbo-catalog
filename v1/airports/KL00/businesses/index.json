@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KL00",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lofty Enterprises",
+      "phone": "(805) 469-6031",
+      "website": "https://skypark.org/contact/default.html",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Rosamond",
+      "state": "CA",
+      "airport_name": "Rosamond Skypark",
+      "icao": "KL00",
+      "iata": "L00",
+      "region": "US",
+      "services": "100LL self-service 24/7; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"848f0cb604883e72\""
+}

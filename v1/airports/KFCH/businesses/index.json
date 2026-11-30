@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFCH",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Flight Level Aviation",
+      "phone": null,
+      "website": "https://flafresno.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Fresno",
+      "state": "CA",
+      "airport_name": "Fresno Chandler Executive Airport",
+      "icao": "KFCH",
+      "iata": "FCH",
+      "region": "US",
+      "services": "Jet A full service; 100LL; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"940e510350ba5b76\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KO22",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bald Eagle Aviation",
+      "phone": null,
+      "website": "http://www.baldeaglecolumbia.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Columbia",
+      "state": "CA",
+      "airport_name": "Columbia Airport",
+      "icao": "KO22",
+      "iata": "O22",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"498f4b5d8e3d6370\""
+}

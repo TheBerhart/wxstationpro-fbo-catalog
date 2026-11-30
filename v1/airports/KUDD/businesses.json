@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KUDD",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Dunes Air",
+      "phone": "(760) 345-2558",
+      "website": "https://www.dunesfbo.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Bermuda Dunes",
+      "state": "CA",
+      "airport_name": "Bermuda Dunes Airport",
+      "icao": "KUDD",
+      "iata": "UDD",
+      "region": "US",
+      "services": "FBO; 100LL and Jet A (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4e05e825a56eeb7c\""
+}

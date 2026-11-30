@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KBUR",
-  "updated_at": "2026-09-10T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:42:35.605Z",
-  "count": 1,
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Atlantic Aviation Burbank",
@@ -27,7 +27,29 @@
       "confidence": "high",
       "source": "operator_website",
       "source_updated_at": "2026-09-10"
+    },
+    {
+      "name": "Hollywood Burbank Jet Center",
+      "phone": "(818) 843-8311",
+      "website": "https://hollywoodburbankjetcenter.com/",
+      "email": null,
+      "street_address": "2800 N Clybourn Ave, Burbank, CA 91505",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Burbank",
+      "state": "CA",
+      "airport_name": "Hollywood Burbank Airport",
+      "icao": "KBUR",
+      "iata": "BUR",
+      "region": "US",
+      "services": "FBO; fuel (Avfuel/Titan)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"6de264f2e83ef3e2\""
+  "etag": "\"f74bb84c8debb2e9\""
 }

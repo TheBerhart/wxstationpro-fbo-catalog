@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFUL",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "General Aviation Co",
+      "phone": "714-526-6611",
+      "website": "https://genaviationco.com/",
+      "email": "fbo@genaviationco.com",
+      "street_address": "3915 W Commonwealth Ave, Fullerton, CA 92833",
+      "hours": "Self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Fullerton",
+      "state": "CA",
+      "airport_name": "Fullerton Municipal Airport",
+      "icao": "KFUL",
+      "iata": "FUL",
+      "region": "US",
+      "services": "100LL and Jet A; self-serve 24/7; truck; Prist on request; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b913999434aae05d\""
+}

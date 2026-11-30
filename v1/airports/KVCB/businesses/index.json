@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KVCB",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Nut Tree Airport",
+      "phone": "707-685-5339",
+      "website": "https://www.solanocounty.gov/government/general-services/nut-tree-airport/fuel-services",
+      "email": "airport@solanocounty.gov",
+      "street_address": null,
+      "hours": "Self-serve 24/7; full service Mon-Fri 8 AM-5 PM",
+      "freq": null,
+      "plus_code": null,
+      "city": "Vacaville",
+      "state": "CA",
+      "airport_name": "Nut Tree Airport",
+      "icao": "KVCB",
+      "iata": "VCB",
+      "region": "US",
+      "services": "100LL and Jet A; self-serve 24/7; full service Mon-Fri",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"8c35bc54b1acb1e6\""
+}

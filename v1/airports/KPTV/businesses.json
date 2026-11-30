@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPTV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Porterville Municipal Airport",
+      "phone": "559-782-7540",
+      "website": "https://www.ci.porterville.ca.us/departments/porterville_airport/index.php",
+      "email": null,
+      "street_address": "1893 S Newcomb St, Porterville, CA 93257",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Porterville",
+      "state": "CA",
+      "airport_name": "Porterville Municipal Airport",
+      "icao": "KPTV",
+      "iata": "PTV",
+      "region": "US",
+      "services": "100LL and Jet A full service; self-serve card-lock; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a904853912e61dbd\""
+}

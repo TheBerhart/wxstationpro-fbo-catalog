@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KO08",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Colusa County Airport",
+      "phone": null,
+      "website": "https://www.countyofcolusaca.gov/462/Airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Colusa",
+      "state": "CA",
+      "airport_name": "Colusa County Airport-Sidney Pickels Field",
+      "icao": "KO08",
+      "iata": "O08",
+      "region": "US",
+      "services": "100LL self-serve 24/7; World Fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"dfd26124aa0958ce\""
+}

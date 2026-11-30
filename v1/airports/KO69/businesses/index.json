@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KO69",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Petaluma Municipal Airport",
+      "phone": "707-778-4404",
+      "website": "https://cityofpetaluma.org/airport/",
+      "email": null,
+      "street_address": "601 Sky Ranch Drive, Petaluma, CA 94954",
+      "hours": "100LL self-serve 24/7; Jet A 8:00 am-5:00 pm daily",
+      "freq": null,
+      "plus_code": null,
+      "city": "Petaluma",
+      "state": "CA",
+      "airport_name": "Petaluma Municipal Airport",
+      "icao": "KO69",
+      "iata": "O69",
+      "region": "US",
+      "services": "100LL self-serve 24/7; Jet A full serve; Prist; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ebd1bd56601a133e\""
+}

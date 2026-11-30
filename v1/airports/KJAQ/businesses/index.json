@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJAQ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Westover Field Amador County Airport",
+      "phone": "209-223-2376",
+      "website": "https://www.amadorgov.org/departments/airport",
+      "email": null,
+      "street_address": "12380 Airport Rd, Jackson, CA 95642",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Jackson",
+      "state": "CA",
+      "airport_name": "Westover Field Amador County Airport",
+      "icao": "KJAQ",
+      "iata": "JAQ",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f30c8f1260c57b64\""
+}

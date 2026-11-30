@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMAE",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Madera Jet Center",
+      "phone": "559-675-1400",
+      "website": "http://www.maderajetcenter.com/",
+      "email": null,
+      "street_address": "4181 Aviation Drive, Madera, CA 93637",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Madera",
+      "state": "CA",
+      "airport_name": "Madera Municipal Airport",
+      "icao": "KMAE",
+      "iata": "MAE",
+      "region": "US",
+      "services": "FBO; 100LL and Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"1561c6157685b820\""
+}

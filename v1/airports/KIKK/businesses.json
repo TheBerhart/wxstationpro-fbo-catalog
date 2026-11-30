@@ -3,7 +3,7 @@
   "airport_ident": "KIKK",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:42:35.605Z",
+  "generated_at": "2026-11-30T20:14:34.423Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"8a68f66dac9cb7b4\""
+  "etag": "\"605f23008f948e0d\""
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAUN",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Threshold Aviation",
+      "phone": "530-823-0744",
+      "website": "https://www.flytti.com/",
+      "email": null,
+      "street_address": "13630 New Airport Rd, Auburn, CA 95602",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Auburn",
+      "state": "CA",
+      "airport_name": "Auburn Municipal Airport",
+      "icao": "KAUN",
+      "iata": "AUN",
+      "region": "US",
+      "services": "100LL and Jet A; full-service FBO; Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b762b758bf79a5d3\""
+}

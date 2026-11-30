@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOAR",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Marina Municipal Airport",
+      "phone": null,
+      "website": "https://www.cityofmarina.org/1250/Pilot-Information",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24 hours; office Mon-Fri 0830-1630",
+      "freq": null,
+      "plus_code": null,
+      "city": "Marina",
+      "state": "CA",
+      "airport_name": "Marina Municipal Airport",
+      "icao": "KOAR",
+      "iata": "OAR",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24 hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"521f534eb260a494\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KO15",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Turlock Municipal Airport",
+      "phone": null,
+      "website": "https://www.turlockairport.org/",
+      "email": null,
+      "street_address": "13604 Newport Rd, Ballico, CA 95303",
+      "hours": "Self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Turlock",
+      "state": "CA",
+      "airport_name": "Turlock Municipal Airport",
+      "icao": "KO15",
+      "iata": "O15",
+      "region": "US",
+      "services": "100LL self-service 24 hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"cd39c76ab87260b7\""
+}

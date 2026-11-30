@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC83",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Byron Airport",
+      "phone": "925-634-0147",
+      "website": null,
+      "email": null,
+      "street_address": "500 Eagle Court, Byron, CA 94514",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Byron",
+      "state": "CA",
+      "airport_name": "Byron Airport",
+      "icao": "KC83",
+      "iata": "C83",
+      "region": "US",
+      "services": "100LL self-serve 24 hours (NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f9e46bceef453470\""
+}

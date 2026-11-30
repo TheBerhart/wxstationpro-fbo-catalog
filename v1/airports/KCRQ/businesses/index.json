@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KCRQ",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:42:35.605Z",
-  "count": 1,
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Atlantic Aviation Carlsbad",
@@ -27,7 +27,29 @@
       "confidence": "high",
       "source": "operator_website",
       "source_updated_at": "2026-10-20"
+    },
+    {
+      "name": "Carlsbad Jet Center",
+      "phone": "760-891-2800",
+      "website": "https://carlsbadjetcenter.com/",
+      "email": null,
+      "street_address": "2016 Palomar Airport Road, Carlsbad, CA 92011",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Carlsbad",
+      "state": "CA",
+      "airport_name": "McClellan-Palomar Airport",
+      "icao": "KCRQ",
+      "iata": "CRQ",
+      "region": "US",
+      "services": "FBO; Jet A and 100LL; Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"351242f0461b534f\""
+  "etag": "\"b5164c864092b3f2\""
 }

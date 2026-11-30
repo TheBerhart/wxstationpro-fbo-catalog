@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCCB",
+  "updated_at": "2026-09-29T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:14:34.423Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cable Airport",
+      "phone": "909-982-6021",
+      "website": "http://cableairport.com/",
+      "email": null,
+      "street_address": "1749 W 13th St, Upland, CA 91786",
+      "hours": "Self-serve 24/7; truck 7:00 AM-3:00 PM",
+      "freq": null,
+      "plus_code": null,
+      "city": "Upland",
+      "state": "CA",
+      "airport_name": "Cable Airport",
+      "icao": "KCCB",
+      "iata": "CCB",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24/7; 100LL truck; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-09-29"
+    }
+  ],
+  "etag": "\"a75d76269f214d0a\""
+}
