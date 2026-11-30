@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KVKX",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:33:36.322Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Potomac Airfield",
+      "phone": "301-248-5720",
+      "website": "https://www.potomac-airfield.com/fuelclub.htm",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-fueling 24/7 for fuel club members; office 9:00 am-5:00 pm Monday-Friday",
+      "freq": "122.85",
+      "plus_code": null,
+      "city": "Friendly",
+      "state": "MD",
+      "airport_name": "Potomac Airfield",
+      "icao": "KVKX",
+      "iata": "VKX",
+      "region": "US",
+      "services": "100LL (self-serve, fuel club members, 24/7)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b41ac4233f3099a5\""
+}

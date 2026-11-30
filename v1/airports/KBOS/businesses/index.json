@@ -3,7 +3,7 @@
   "airport_ident": "KBOS",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:31:47.459Z",
+  "generated_at": "2026-11-30T18:33:36.322Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"52d51db6b9ef62d0\""
+  "etag": "\"49b15a423100c80b\""
 }

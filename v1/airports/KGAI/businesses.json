@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGAI",
+  "updated_at": "2026-09-13T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:33:36.322Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "DC Metro Aviation Services",
+      "phone": "301-963-8043",
+      "website": "https://dcmetroaviation.com/fbo-services/",
+      "email": "info@dcmetroaviation.com",
+      "street_address": "7940 Airpark Road, Suite 200, Gaithersburg, MD 20879",
+      "hours": "Full-service fuel and office 7:00 am-7:00 pm; 100LL self-serve 24/7; after hours by reservation",
+      "freq": "122.85",
+      "plus_code": "87F45R8Q+WC5",
+      "city": "Gaithersburg",
+      "state": "MD",
+      "airport_name": "Montgomery County Airpark",
+      "icao": "KGAI",
+      "iata": "GAI",
+      "region": "US",
+      "services": "100LL (full service and 24-hour self-serve); Jet A (with additive available); courtesy car; hangars; tie-downs; charter; maintenance; rental cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-09-13"
+    }
+  ],
+  "etag": "\"79af0219c6c8d718\""
+}

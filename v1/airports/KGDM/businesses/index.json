@@ -3,7 +3,7 @@
   "airport_ident": "KGDM",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:31:47.459Z",
+  "generated_at": "2026-11-30T18:33:36.322Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"3b78192f07d5e067\""
+  "etag": "\"3b2eb71d88d387ba\""
 }

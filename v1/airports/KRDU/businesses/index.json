@@ -3,7 +3,7 @@
   "airport_ident": "KRDU",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:31:47.459Z",
+  "generated_at": "2026-11-30T18:33:36.322Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"d10b0fcb5bc5d9da\""
+  "etag": "\"f86c76e23e146fb2\""
 }

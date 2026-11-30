@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOXB",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:33:36.322Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ocean City Municipal Airport",
+      "phone": "410-213-2471",
+      "website": "https://oceancitymd.gov/oc/departments/public-works/airport/services/",
+      "email": null,
+      "street_address": "12724 Airport Road, Berlin, MD 21811",
+      "hours": "100LL self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Ocean City",
+      "state": "MD",
+      "airport_name": "Ocean City Municipal Airport",
+      "icao": "KOXB",
+      "iata": "OXB",
+      "region": "US",
+      "services": "100LL (24-hour self-serve); Jet A; bulk oxygen; rental cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4a6d104a7ccb6351\""
+}

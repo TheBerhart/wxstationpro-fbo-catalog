@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDMW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:33:36.322Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pilatus Aircraft USA Ltd",
+      "phone": null,
+      "website": "https://carrollcountyregionalairport.com/fixed-base-operator/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Westminster",
+      "state": "MD",
+      "airport_name": "Carroll County Regional Airport/Jack B. Poage Field",
+      "icao": "KDMW",
+      "iata": "DMW",
+      "region": "US",
+      "services": "100LL (full service and self-serve); Jet A (full service); heated transient hangar; crew car; rental cars; GPU; charter; aircraft management; Part 145 repair station",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"9a29b24d8e2b8865\""
+}

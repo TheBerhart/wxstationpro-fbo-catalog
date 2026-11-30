@@ -3,7 +3,7 @@
   "airport_ident": "KCQX",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:31:47.459Z",
+  "generated_at": "2026-11-30T18:33:36.322Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"73a76b8e7c28f2d9\""
+  "etag": "\"aa124c601a03fb0b\""
 }

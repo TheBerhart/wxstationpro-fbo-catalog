@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KW00",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:33:36.322Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Freeway Aviation",
+      "phone": "301-390-6424",
+      "website": "https://www.freewayaviation.com/flying-info/",
+      "email": "flying@freewayaviation.com",
+      "street_address": "3900 Church Road, Bowie, MD 20721",
+      "hours": "Daily 8:00 am-6:00 pm (closed New Year's Day, Thanksgiving, Christmas)",
+      "freq": null,
+      "plus_code": "87C5W6VH+F62",
+      "city": "Bowie",
+      "state": "MD",
+      "airport_name": "Freeway Airport",
+      "icao": "KW00",
+      "iata": "W00",
+      "region": "US",
+      "services": "100LL (during office hours); pilot lounge; pilot supplies; tie-downs; maintenance on field",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"6618d6f3f9b434db\""
+}

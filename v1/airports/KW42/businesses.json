@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KW42",
+  "updated_at": "2025-01-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:33:36.322Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fallston Flying Service",
+      "phone": "410-877-9889",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Fallston",
+      "state": "MD",
+      "airport_name": "Fallston Airport",
+      "icao": "KW42",
+      "iata": "W42",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-01-01"
+    }
+  ],
+  "etag": "\"186e9d39cc32c07e\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KECP",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:31:47.459Z",
+  "generated_at": "2026-11-30T18:33:36.322Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"7f59a0f58f3aa1b3\""
+  "etag": "\"1dfe0f3135bb6179\""
 }

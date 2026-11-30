@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCBE",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:33:36.322Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Greater Cumberland Regional Airport",
+      "phone": "304-738-0002",
+      "website": "https://cbeairport.com/pilot-information/",
+      "email": null,
+      "street_address": "165 Terminal Loop, Wiley Ford, WV 26767",
+      "hours": "Airport attended 8:00 am-8:00 pm",
+      "freq": "122.8",
+      "plus_code": "87F3J68P+GC4",
+      "city": "Cumberland",
+      "state": "MD",
+      "airport_name": "Greater Cumberland Regional Airport",
+      "icao": "KCBE",
+      "iata": "CBE",
+      "region": "US",
+      "services": "100LL (self-serve and full service); Jet A (self-serve and full service); transient tie-downs; terminal",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"0cc139858f9e6b3f\""
+}

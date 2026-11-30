@@ -3,7 +3,7 @@
   "airport_ident": "KLBB",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:31:47.459Z",
+  "generated_at": "2026-11-30T18:33:36.322Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"77c8ead2ba28b3dc\""
+  "etag": "\"ce79549aff99f4b3\""
 }

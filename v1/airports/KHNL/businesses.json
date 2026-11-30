@@ -3,7 +3,7 @@
   "airport_ident": "KHNL",
   "updated_at": "2026-09-10T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:31:47.459Z",
+  "generated_at": "2026-11-30T18:33:36.322Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-10"
     }
   ],
-  "etag": "\"fd7bd02767ba1939\""
+  "etag": "\"ddfa906a2c5074b4\""
 }

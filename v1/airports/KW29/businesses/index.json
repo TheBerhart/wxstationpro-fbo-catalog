@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KW29",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:33:36.322Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bay Bridge Airport",
+      "phone": "410-643-4364",
+      "website": "https://www.qac.org/256/Bay-Bridge-Airport",
+      "email": null,
+      "street_address": "202 Airport Road, Stevensville, MD 21666",
+      "hours": "Office Monday-Friday 8:00 am-4:30 pm; 100LL self-serve 24/7",
+      "freq": "122.725",
+      "plus_code": null,
+      "city": "Stevensville",
+      "state": "MD",
+      "airport_name": "Bay Bridge Airport",
+      "icao": "KW29",
+      "iata": "W29",
+      "region": "US",
+      "services": "100LL (self-serve 24/7 with credit card); transient tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"61cba5e148ae744b\""
+}
