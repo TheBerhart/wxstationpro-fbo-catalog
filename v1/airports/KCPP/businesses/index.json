@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCPP",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Spirit Aviation",
+      "phone": "706-453-2715",
+      "website": "https://www.spirit-aviation.com/locations/greene-county-regional-airport-kcpp/",
+      "email": null,
+      "street_address": "2550 Union Point Hwy, Greensboro, GA 30642",
+      "hours": "Full and self fuel 0800-1700; after hours by call",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Greensboro",
+      "state": "GA",
+      "airport_name": "Greene County Regional Airport",
+      "icao": "KCPP",
+      "iata": "CPP",
+      "region": "US",
+      "services": "AvGas and Jet A (full and self-serve)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"38fee8c757ae5727\""
+}

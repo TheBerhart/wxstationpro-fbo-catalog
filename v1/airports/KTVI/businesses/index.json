@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTVI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Thomasville Regional Airport",
+      "phone": "229-225-4313",
+      "website": "https://thomasville.org/departments/airport",
+      "email": null,
+      "street_address": "882 Airport Road, Thomasville, GA 31757",
+      "hours": null,
+      "freq": null,
+      "plus_code": "862RV4X9+CHH",
+      "city": "Thomasville",
+      "state": "GA",
+      "airport_name": "Thomasville Regional Airport",
+      "icao": "KTVI",
+      "iata": "TVI",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR/GDOT); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b884fbff1e1888a4\""
+}

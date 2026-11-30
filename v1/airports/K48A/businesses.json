@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K48A",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cochran Airport",
+      "phone": "478-934-2137",
+      "website": null,
+      "email": null,
+      "street_address": "829 GA Hwy 126, Cochran, GA 31014",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Cochran",
+      "state": "GA",
+      "airport_name": "Cochran Airport",
+      "icao": "K48A",
+      "iata": "48A",
+      "region": "US",
+      "services": "100LL (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a808fac8f62a0c2b\""
+}

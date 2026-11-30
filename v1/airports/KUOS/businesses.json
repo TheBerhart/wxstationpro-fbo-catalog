@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KUOS",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sewanee-Franklin County Airport",
+      "phone": "931-598-1716",
+      "website": "https://new.sewanee.edu/offices/university-offices/business-services/",
+      "email": "flyingtigers@sewanee.edu",
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Sewanee",
+      "state": "TN",
+      "airport_name": "Franklin County Airport",
+      "icao": "KUOS",
+      "iata": "UOS",
+      "region": "US",
+      "services": "100LL; Titan; hangar rentals",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a7f14ba8cf01ca0c\""
+}

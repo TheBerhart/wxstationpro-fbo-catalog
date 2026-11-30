@@ -3,7 +3,7 @@
   "airport_ident": "KPTW",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:53:04.611Z",
+  "generated_at": "2026-11-30T21:07:22.081Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"ec4b72850871893d\""
+  "etag": "\"5db2b99a953b0591\""
 }

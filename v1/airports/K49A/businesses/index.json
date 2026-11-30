@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K49A",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gilmer County Aviation",
+      "phone": "706-635-8500",
+      "website": null,
+      "email": null,
+      "street_address": "455 Sunlight Road, Ellijay, GA 30540",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Ellijay",
+      "state": "GA",
+      "airport_name": "Gilmer County Airport",
+      "icao": "K49A",
+      "iata": "49A",
+      "region": "US",
+      "services": "100LL (24 hr self service per GDOT); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ee7563b2a7837f65\""
+}

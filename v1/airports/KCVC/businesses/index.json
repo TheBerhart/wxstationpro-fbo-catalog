@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCVC",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Covington Municipal Airport",
+      "phone": "770-787-0098",
+      "website": "https://www.covingtonmunicipalairport.org/",
+      "email": null,
+      "street_address": "14109 Nisshinbo Dr, Covington, GA 30014",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Covington",
+      "state": "GA",
+      "airport_name": "Covington Municipal Airport",
+      "icao": "KCVC",
+      "iata": "CVC",
+      "region": "US",
+      "services": "100LL and Jet A (full and self-serve); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"d8549a09fcd246d0\""
+}

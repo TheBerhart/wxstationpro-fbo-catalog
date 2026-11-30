@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K70J",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Precision Aviation",
+      "phone": "229-377-6700",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "100LL 9am-4pm Mon-Fri (GDOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Cairo",
+      "state": "GA",
+      "airport_name": "Cairo-Grady County Airport",
+      "icao": "K70J",
+      "iata": "70J",
+      "region": "US",
+      "services": "100LL (per NASR/GDOT); World Fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"381200c6f7be7a0e\""
+}

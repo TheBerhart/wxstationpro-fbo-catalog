@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPVE",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Beech River Regional Airport",
+      "phone": "731-845-5740",
+      "website": "https://beechriverregionalairport.com/",
+      "email": "beechriverairport@gmail.com",
+      "street_address": "1600 Mt Ararat Rd, Darden, TN 38328",
+      "hours": "Mon-Sat 8:00 am-5:00 pm; closed Sunday",
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Lexington-Parsons",
+      "state": "TN",
+      "airport_name": "Beech River Regional Airport",
+      "icao": "KPVE",
+      "iata": "PVE",
+      "region": "US",
+      "services": "100LL and Jet A (full and self service); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"05f34b90ed26c4ac\""
+}

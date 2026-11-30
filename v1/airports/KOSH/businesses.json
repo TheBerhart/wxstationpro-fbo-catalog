@@ -3,7 +3,7 @@
   "airport_ident": "KOSH",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:53:04.611Z",
+  "generated_at": "2026-11-30T21:07:22.081Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"451c2585f0e50812\""
+  "etag": "\"d430da7e033a0372\""
 }

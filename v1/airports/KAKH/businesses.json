@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAKH",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "FlyCarolina",
+      "phone": "704-869-7844",
+      "website": "https://www.flycarolina.com/fbo_gastonia",
+      "email": "info@flycarolina.com",
+      "street_address": "1126 Gaston Day School Rd, Gastonia, NC 28056",
+      "hours": "Mon-Sun 8:00 am-5:00 pm (city page); emergency call-out",
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Gastonia",
+      "state": "NC",
+      "airport_name": "Gastonia Municipal Airport",
+      "icao": "KAKH",
+      "iata": "AKH",
+      "region": "US",
+      "services": "Shell Jet A and 100LL; hangar, tie-down, courtesy cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"dceb7ad2c799511c\""
+}

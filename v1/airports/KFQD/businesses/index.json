@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFQD",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Rutherford County Airport",
+      "phone": "(828) 287-0800",
+      "website": "https://rutherfordcountync.gov/departments/airport_dept/index.php",
+      "email": null,
+      "street_address": "110 Marchman Field Drive, Rutherfordton, NC 28139",
+      "hours": "Daily 8:00 am-6:00 pm; self-serve 24/7",
+      "freq": null,
+      "plus_code": "867WC3H7+X6P",
+      "city": "Rutherfordton",
+      "state": "NC",
+      "airport_name": "Rutherford County-Marchman Field",
+      "icao": "KFQD",
+      "iata": "FQD",
+      "region": "US",
+      "services": "Full service and 24/7 self service fuel; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"1d88953c7f68bf74\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KBID",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:01:27.231Z",
+  "generated_at": "2026-11-30T21:07:22.081Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"91fb3e882315ec23\""
+  "etag": "\"18e6aec46be1c7d3\""
 }

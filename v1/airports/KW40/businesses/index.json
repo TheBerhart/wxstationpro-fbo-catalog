@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KW40",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bass Aviation",
+      "phone": "919-635-1471",
+      "website": "http://www.bassaviation.com/",
+      "email": null,
+      "street_address": "227 Mount Olive Airport Rd, Mount Olive, NC 28365",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Mount Olive",
+      "state": "NC",
+      "airport_name": "Mount Olive Municipal Airport",
+      "icao": "KW40",
+      "iata": "W40",
+      "region": "US",
+      "services": "100LL and Jet A; maintenance; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"49fb2f641b281a8a\""
+}

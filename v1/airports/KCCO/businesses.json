@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCCO",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Newnan Coweta County Airport",
+      "phone": "770-254-8102",
+      "website": null,
+      "email": null,
+      "street_address": "115 Airport Rd, Newnan, GA 30263",
+      "hours": null,
+      "freq": null,
+      "plus_code": "865Q867G+6P6",
+      "city": "Newnan",
+      "state": "GA",
+      "airport_name": "Newnan Coweta County Airport",
+      "icao": "KCCO",
+      "iata": "CCO",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR/GDOT); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e839e88104beb26e\""
+}

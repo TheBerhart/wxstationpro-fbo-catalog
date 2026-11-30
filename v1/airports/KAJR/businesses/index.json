@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAJR",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Habersham County Airport",
+      "phone": "706-839-0247",
+      "website": "https://www.habershamga.com/airport.cfm",
+      "email": null,
+      "street_address": "1112 Airport Rd, Cornelia, GA 30531",
+      "hours": "Staffed daily 8 a.m. to dusk; fuel 24/7 via card reader",
+      "freq": null,
+      "plus_code": "866RFCXW+C36",
+      "city": "Cornelia",
+      "state": "GA",
+      "airport_name": "Habersham County Airport",
+      "icao": "KAJR",
+      "iata": "AJR",
+      "region": "US",
+      "services": "100LL; Jet A (business hours or 24/7 card reader)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"c2385dd0919fa190\""
+}

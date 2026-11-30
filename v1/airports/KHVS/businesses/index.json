@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHVS",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "RiseAero",
+      "phone": "843-383-1088",
+      "website": null,
+      "email": null,
+      "street_address": "1083 Hartsville Airport Rd, Hartsville, SC 29550",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Hartsville",
+      "state": "SC",
+      "airport_name": "Hartsville Regional Airport",
+      "icao": "KHVS",
+      "iata": "HVS",
+      "region": "US",
+      "services": "100LL; Jet A; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"1bc0598cd67c87a5\""
+}

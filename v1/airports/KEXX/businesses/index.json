@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEXX",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fly High Lexington",
+      "phone": "336-956-7647",
+      "website": "https://flyhighlexington.com/",
+      "email": null,
+      "street_address": "1673 Aviation Way, Lexington, NC 27292",
+      "hours": "Winter hours 8:00 am-7:00 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Lexington",
+      "state": "NC",
+      "airport_name": "Davidson County Executive Airport",
+      "icao": "KEXX",
+      "iata": "EXX",
+      "region": "US",
+      "services": "Jet A with Prist; 100LL full and self service; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"0599df0211337212\""
+}

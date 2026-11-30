@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDPL",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Duplin County Airport",
+      "phone": "910-296-2188",
+      "website": "https://www.duplinnc.gov/162/Airport",
+      "email": null,
+      "street_address": "260 Airport Road, Kenansville, NC 28349",
+      "hours": "7:00 am-6:00 pm daily; on call 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Kenansville",
+      "state": "NC",
+      "airport_name": "Duplin County Airport",
+      "icao": "KDPL",
+      "iata": "DPL",
+      "region": "US",
+      "services": "Full-service refueling (100LL, Jet A per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"366445b741413064\""
+}

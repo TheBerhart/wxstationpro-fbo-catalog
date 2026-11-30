@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTHA",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tullahoma Regional Airport",
+      "phone": "931-455-3884",
+      "website": "https://tullahomatn.gov/departments/airport.php",
+      "email": null,
+      "street_address": "807 William Northern Boulevard, Tullahoma, TN 37388",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Tullahoma",
+      "state": "TN",
+      "airport_name": "Tullahoma Regional Airport/William Northern Field",
+      "icao": "KTHA",
+      "iata": "THA",
+      "region": "US",
+      "services": "Jet A and 100LL; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"6309d5566e18c6e3\""
+}

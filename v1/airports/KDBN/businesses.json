@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDBN",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Laurens County Airport",
+      "phone": "478-275-0029",
+      "website": "https://www.laurenscoga.org/255/Airport",
+      "email": null,
+      "street_address": "675 Airport Road, Dublin, GA 31021",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Dublin",
+      "state": "GA",
+      "airport_name": "W H 'Bud' Barron Airport",
+      "icao": "KDBN",
+      "iata": "DBN",
+      "region": "US",
+      "services": "100LL; Jet A (24 hr self-service per GDOT); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"520cb6d6c3ddb1c5\""
+}

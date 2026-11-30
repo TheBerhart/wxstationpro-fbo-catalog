@@ -3,7 +3,7 @@
   "airport_ident": "KFPR",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:01:27.231Z",
+  "generated_at": "2026-11-30T21:07:22.081Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"91a8cd12408d3007\""
+  "etag": "\"886f9acec21cea55\""
 }

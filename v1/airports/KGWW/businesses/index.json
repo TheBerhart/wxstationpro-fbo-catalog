@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGWW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wayne Executive Jetport",
+      "phone": "919-734-7630",
+      "website": "https://wayneexec.com/",
+      "email": null,
+      "street_address": "240 Aviation Rd, Pikeville, NC 27863",
+      "hours": null,
+      "freq": null,
+      "plus_code": "8774F26J+8GQ",
+      "city": "Goldsboro",
+      "state": "NC",
+      "airport_name": "Wayne Executive Jetport",
+      "icao": "KGWW",
+      "iata": "GWW",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"33ed4e1cf1cad68a\""
+}

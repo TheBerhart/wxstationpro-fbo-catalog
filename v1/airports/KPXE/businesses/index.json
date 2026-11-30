@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPXE",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Perry-Houston County Airport",
+      "phone": "478-987-3713",
+      "website": "http://www.pxeairport.com/",
+      "email": null,
+      "street_address": "375 Myrtle Field Road, Perry, GA 31069",
+      "hours": "08:00-18:00 daily",
+      "freq": null,
+      "plus_code": null,
+      "city": "Perry",
+      "state": "GA",
+      "airport_name": "Perry-Houston County Airport",
+      "icao": "KPXE",
+      "iata": "PXE",
+      "region": "US",
+      "services": "100LL; Jet A (fuel service per site and GDOT)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"d4f368a156cf2fa6\""
+}

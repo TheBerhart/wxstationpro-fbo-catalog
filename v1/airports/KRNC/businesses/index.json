@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRNC",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Warren County Memorial Airport",
+      "phone": "931-668-7050",
+      "website": "https://www.warrencountytn.gov/departments/county_airport/",
+      "email": null,
+      "street_address": "48 West Airport Road, McMinnville, TN 37110",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "McMinnville",
+      "state": "TN",
+      "airport_name": "Warren County Memorial Airport",
+      "icao": "KRNC",
+      "iata": "RNC",
+      "region": "US",
+      "services": "100LL and Jet A+ full service; Titan; 24-hour pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ff4ff922a280c191\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K60J",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Odell Williamson Municipal Airport",
+      "phone": "910-575-7575",
+      "website": "https://www.oibgov.com/20822/Airport-OWMA-60J",
+      "email": null,
+      "street_address": "6070 Beach Dr, Ocean Isle Beach, NC 28469",
+      "hours": "Summer Tue-Sun 10:00 am-5:00 pm; winter Sat-Sun 10:00 am-4:00 pm; fuel 24/7",
+      "freq": "122.9",
+      "plus_code": "8753WH46+CHP",
+      "city": "Ocean Isle Beach",
+      "state": "NC",
+      "airport_name": "Odell Williamson Municipal Airport",
+      "icao": "K60J",
+      "iata": "60J",
+      "region": "US",
+      "services": "100LL self service 24/7; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"fe0341c6dd0b5d5c\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMBT",
+  "updated_at": "2026-10-14T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Murfreesboro Municipal Airport",
+      "phone": "615-848-3254",
+      "website": "https://www.murfreesborotn.gov/2319/Fuel-Prices",
+      "email": null,
+      "street_address": "1930 Memorial Blvd, Murfreesboro, TN 37129",
+      "hours": "Staffed 7:00 am-7:00 pm daily; self-serve 24/7",
+      "freq": null,
+      "plus_code": "867MVJG9+RQ2",
+      "city": "Murfreesboro",
+      "state": "TN",
+      "airport_name": "Murfreesboro Municipal Airport",
+      "icao": "KMBT",
+      "iata": "MBT",
+      "region": "US",
+      "services": "100LL and Jet A+ self-serve 24/7 and full service; Titan; courtesy vehicle",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-10-14"
+    }
+  ],
+  "etag": "\"aa93e48fa2c69fbf\""
+}

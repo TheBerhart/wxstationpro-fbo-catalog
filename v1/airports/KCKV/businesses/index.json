@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCKV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Clarksville Regional Airport",
+      "phone": "931-431-2080",
+      "website": "https://www.clarksvilleairport.com/",
+      "email": null,
+      "street_address": "200A Outlaw Field Road, Clarksville, TN 37042",
+      "hours": "Terminal Mon-Fri 7:00 am-6:00 pm; Sat-Sun 8:00 am-4:00 pm",
+      "freq": null,
+      "plus_code": "868JJHCJ+P92",
+      "city": "Clarksville",
+      "state": "TN",
+      "airport_name": "Clarksville Regional Airport (Outlaw Field)",
+      "icao": "KCKV",
+      "iata": "CKV",
+      "region": "US",
+      "services": "Jet A; 100LL full service and self-serve; Titan; event space",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f0430052ee6db8b3\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KXNX",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jet Access Nashville",
+      "phone": "615-451-1490",
+      "website": "https://www.flyjetaccess.com/fbo-locations/music-city-executive-airport-xnx/",
+      "email": null,
+      "street_address": "1475 Airport Rd., Gallatin, TN 37066",
+      "hours": "Daily 6:00 am-8:00 pm; 24-hour service on request",
+      "freq": null,
+      "plus_code": null,
+      "city": "Gallatin",
+      "state": "TN",
+      "airport_name": "Music City Executive Airport",
+      "icao": "KXNX",
+      "iata": "XNX",
+      "region": "US",
+      "services": "Jet A and 100LL; Titan; CAA Preferred; hangar leasing; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"37e76b7dc9d85f70\""
+}

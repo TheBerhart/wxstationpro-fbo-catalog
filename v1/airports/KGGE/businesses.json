@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGGE",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Seven Rivers Aviation",
+      "phone": "843-527-7516",
+      "website": "https://sevenriversaviation.com/",
+      "email": "gge-fbo@sevenriversaviation.com",
+      "street_address": "129 Airport Road, Georgetown, SC",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Georgetown",
+      "state": "SC",
+      "airport_name": "Georgetown County Airport",
+      "icao": "KGGE",
+      "iata": "GGE",
+      "region": "US",
+      "services": "Jet A (Titan); 100LL (Shell); tie-downs; hangar storage",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"37efca0fecf5edc0\""
+}

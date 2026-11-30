@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDQH",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Douglas Municipal Airport",
+      "phone": "912-384-1409",
+      "website": "https://www.cityofdouglasga.gov/95/Airport-Division",
+      "email": null,
+      "street_address": "440 Elton D Brooks Blvd, Douglas, GA 31533",
+      "hours": null,
+      "freq": null,
+      "plus_code": "863VF4GR+CWJ",
+      "city": "Douglas",
+      "state": "GA",
+      "airport_name": "Douglas Municipal Airport",
+      "icao": "KDQH",
+      "iata": "DQH",
+      "region": "US",
+      "services": "100LL; Jet A (after-hours self-service fuel farm)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b97bbea7a601b6bb\""
+}

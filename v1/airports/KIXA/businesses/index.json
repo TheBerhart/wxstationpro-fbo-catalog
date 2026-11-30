@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIXA",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Halifax-Northampton Regional Airport",
+      "phone": "252-583-3492",
+      "website": "https://www.flyixa.com/",
+      "email": null,
+      "street_address": "700 Gregory Farm Road, Halifax, NC 27839",
+      "hours": "24-hour fuel",
+      "freq": "123.075",
+      "plus_code": null,
+      "city": "Roanoke Rapids",
+      "state": "NC",
+      "airport_name": "Halifax-Northampton Regional Airport",
+      "icao": "KIXA",
+      "iata": "IXA",
+      "region": "US",
+      "services": "24-hour fuel; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"34d0dd21c375b684\""
+}

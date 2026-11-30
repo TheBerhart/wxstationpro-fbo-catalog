@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSVH",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Statesville Regional Airport",
+      "phone": "(704) 878-3583",
+      "website": "https://www.statesvillenc.net/airport/",
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Fri 7:00 am-8:00 pm; Sat-Sun 8:00 am-7:00 pm",
+      "freq": null,
+      "plus_code": "867XQ382+JQ2",
+      "city": "Statesville",
+      "state": "NC",
+      "airport_name": "Statesville Regional Airport",
+      "icao": "KSVH",
+      "iata": "SVH",
+      "region": "US",
+      "services": "Fuel and oil (100LL, Jet A per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"5002561dcb4cdeb9\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K8A3",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Livingston Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "632 Airport Rd, Livingston, TN 38570",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Livingston",
+      "state": "TN",
+      "airport_name": "Livingston Municipal Airport",
+      "icao": "K8A3",
+      "iata": "8A3",
+      "region": "US",
+      "services": "100LL and Jet A; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a2a4b68a7e96cacc\""
+}

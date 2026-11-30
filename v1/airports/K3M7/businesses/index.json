@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3M7",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sky Chaser Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1000 Airport Rd, Lafayette, TN 37083",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Lafayette",
+      "state": "TN",
+      "airport_name": "Lafayette Municipal Airport",
+      "icao": "K3M7",
+      "iata": "3M7",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b38c34184def23fe\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRVJ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Reidsville Municipal Airport",
+      "phone": "912-245-2318",
+      "website": "https://krvj.us/",
+      "email": null,
+      "street_address": "1451 Airport Road, Reidsville, GA 30453",
+      "hours": "FBO staffed Mon-Fri 8 am-5 pm; fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Reidsville",
+      "state": "GA",
+      "airport_name": "Swinton Smith Field At Reidsville Municipal",
+      "icao": "KRVJ",
+      "iata": "RVJ",
+      "region": "US",
+      "services": "100LL and Jet A (24 hours)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"3a8e50fe4d0c0892\""
+}

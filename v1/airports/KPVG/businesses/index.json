@@ -3,7 +3,7 @@
   "airport_ident": "KPVG",
   "updated_at": "2026-11-27T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:53:04.611Z",
+  "generated_at": "2026-11-30T21:07:22.081Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-27"
     }
   ],
-  "etag": "\"7595e08e89d2e1d8\""
+  "etag": "\"66069580b0450d5b\""
 }

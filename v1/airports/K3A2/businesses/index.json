@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3A2",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "New Tazewell Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "380 Airport Rd, Tazewell, TN 37879",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Tazewell",
+      "state": "TN",
+      "airport_name": "New Tazewell/Wayne Coffey Municipal Airport",
+      "icao": "K3A2",
+      "iata": "3A2",
+      "region": "US",
+      "services": "100LL; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"09bbea2398c68dae\""
+}

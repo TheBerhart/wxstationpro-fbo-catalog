@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K2A0",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mark Anton Airport",
+      "phone": "423-775-8407",
+      "website": "https://www.daytontn.net/government/airport_committee.php",
+      "email": null,
+      "street_address": "350 Walter Squire Road, Dayton, TN 37321",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Dayton",
+      "state": "TN",
+      "airport_name": "Mark Anton Airport",
+      "icao": "K2A0",
+      "iata": "2A0",
+      "region": "US",
+      "services": "100LL self-serve; Jet A; Titan; courtesy car; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"c81ebe40f0588444\""
+}

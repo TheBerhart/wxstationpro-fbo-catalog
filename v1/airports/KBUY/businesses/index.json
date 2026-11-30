@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBUY",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "SkySouth",
+      "phone": "(336) 226-3330",
+      "website": "https://skysouth.com/",
+      "email": null,
+      "street_address": "3441 N Aviation Drive, Burlington, NC 27215",
+      "hours": null,
+      "freq": null,
+      "plus_code": "87822GXC+RPF",
+      "city": "Burlington",
+      "state": "NC",
+      "airport_name": "Burlington/Alamance Regional Airport",
+      "icao": "KBUY",
+      "iata": "BUY",
+      "region": "US",
+      "services": "100LL and Jet A; full-service FBO; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"6070566aea4b7fae\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCXU",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Camilla-Mitchell County Airport",
+      "phone": "229-336-2216",
+      "website": null,
+      "email": null,
+      "street_address": "3907 Airport Rd, Camilla, GA 31730",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Camilla",
+      "state": "GA",
+      "airport_name": "Camilla-Mitchell County Airport",
+      "icao": "KCXU",
+      "iata": "CXU",
+      "region": "US",
+      "services": "100LL; Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e305c8332fc55cd9\""
+}

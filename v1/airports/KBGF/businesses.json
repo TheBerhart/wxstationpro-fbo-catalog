@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBGF",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Winchester Municipal Airport",
+      "phone": "931-967-3148",
+      "website": "https://www.winchester-airport.net/",
+      "email": "winchester_airport@yahoo.com",
+      "street_address": "420 Aviation Drive, Winchester, TN 37398",
+      "hours": "Attended 8:00 am-6:00 pm; self-serve 24/7",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Winchester",
+      "state": "TN",
+      "airport_name": "Winchester Municipal Airport",
+      "icao": "KBGF",
+      "iata": "BGF",
+      "region": "US",
+      "services": "100LL and Jet A; full service and self-serve 24/7; Titan; courtesy cars; conference room",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"538bed9068dbe53a\""
+}

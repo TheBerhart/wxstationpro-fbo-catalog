@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KWDR",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Romanair",
+      "phone": "770-867-4001",
+      "website": "https://romanair.com/",
+      "email": null,
+      "street_address": "839 Ronald Wood Road, Winder, GA 30680",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Winder",
+      "state": "GA",
+      "airport_name": "Barrow County Airport",
+      "icao": "KWDR",
+      "iata": "WDR",
+      "region": "US",
+      "services": "100LL (24-hour self-serve per GDOT); Jet A; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"8e665bd158dd8571\""
+}

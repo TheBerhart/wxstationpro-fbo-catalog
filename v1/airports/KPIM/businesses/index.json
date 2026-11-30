@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPIM",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Harris County Airport",
+      "phone": "706-663-2083",
+      "website": "https://www.harriscountyga.gov/airport-2/",
+      "email": null,
+      "street_address": "789 Sky Meadow Dr, Pine Mountain, GA 31822",
+      "hours": "24/7 self-service; full service during opening hours",
+      "freq": null,
+      "plus_code": "864QR4RF+R3H",
+      "city": "Pine Mountain",
+      "state": "GA",
+      "airport_name": "Harris County Airport",
+      "icao": "KPIM",
+      "iata": "PIM",
+      "region": "US",
+      "services": "Jet A and Avgas (24/7 self-service; full service during opening hours); courtesy cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"3f8a01e2d6705413\""
+}

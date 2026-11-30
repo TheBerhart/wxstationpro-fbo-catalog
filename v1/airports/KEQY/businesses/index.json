@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEQY",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Charlotte-Monroe Executive Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "3900 Paul J Helms Dr, Monroe, NC 28110",
+      "hours": null,
+      "freq": null,
+      "plus_code": "867X299H+X7P",
+      "city": "Monroe",
+      "state": "NC",
+      "airport_name": "Charlotte-Monroe Executive Airport",
+      "icao": "KEQY",
+      "iata": "EQY",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a6e4c1cbc2890d73\""
+}

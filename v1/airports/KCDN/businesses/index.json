@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCDN",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Woodward Field Airport",
+      "phone": "803-425-5285",
+      "website": "https://www.kershaw.sc.gov/departments/departments-a-g/airport",
+      "email": null,
+      "street_address": "2203 Airline Drive, Camden, SC 29020",
+      "hours": "Self-serve fuel 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Camden",
+      "state": "SC",
+      "airport_name": "Woodward Field",
+      "icao": "KCDN",
+      "iata": "CDN",
+      "region": "US",
+      "services": "100LL and Jet A (self-serve); Jet A full-serve during regular hours; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"dcff6c2d779ee2d5\""
+}

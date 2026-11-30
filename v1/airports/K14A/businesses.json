@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K14A",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lake Norman Airpark",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "108 Doolittle Lane, Mooresville, NC 28117",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Mooresville",
+      "state": "NC",
+      "airport_name": "Lake Norman Airpark",
+      "icao": "K14A",
+      "iata": "14A",
+      "region": "US",
+      "services": "100LL (per NASR); World Fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"9d5f21bf704a6ece\""
+}

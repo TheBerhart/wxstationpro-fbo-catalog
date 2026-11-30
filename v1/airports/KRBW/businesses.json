@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRBW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lowcountry Aviation",
+      "phone": null,
+      "website": "https://lowcountryaviation.com/",
+      "email": null,
+      "street_address": "637 Aviation Way, Walterboro, SC 29488",
+      "hours": "24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Walterboro",
+      "state": "SC",
+      "airport_name": "Lowcountry Regional Airport",
+      "icao": "KRBW",
+      "iata": "RBW",
+      "region": "US",
+      "services": "Fuel 24/7 (100LL, Jet A per NASR); hangar storage; line maintenance; crew/rental cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"dd584d86ba34a063\""
+}

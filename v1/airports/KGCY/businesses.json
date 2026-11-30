@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGCY",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Greeneville Municipal Airport",
+      "phone": "423-823-9310",
+      "website": "https://www.greenevilleairport.com/",
+      "email": null,
+      "street_address": "246 Airport Rd, Greeneville, TN 37745",
+      "hours": "May 1-Sep 30 8:00 am-6:30 pm; Oct 1-Apr 30 8:00 am-5:30 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Greeneville",
+      "state": "TN",
+      "airport_name": "Greeneville Municipal Airport",
+      "icao": "KGCY",
+      "iata": "GCY",
+      "region": "US",
+      "services": "100LL full service and self-serve; Jet A; pilot lounge; call-out",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"0845db87b6356e07\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJES",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sutair Flying Service",
+      "phone": "912-427-5949",
+      "website": null,
+      "email": null,
+      "street_address": "535 Airport Rd, Jesup, GA 31545",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Jesup",
+      "state": "GA",
+      "airport_name": "Jesup-Wayne County Airport",
+      "icao": "KJES",
+      "iata": "JES",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"aa430c27dab0ae1d\""
+}

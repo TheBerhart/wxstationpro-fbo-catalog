@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMAO",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Marion County Airport",
+      "phone": "843-423-8265",
+      "website": "https://www.marionsc.org/departments/airport/index.php",
+      "email": null,
+      "street_address": "225 Airport Court, Mullins, SC",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Marion",
+      "state": "SC",
+      "airport_name": "Marion County Airport",
+      "icao": "KMAO",
+      "iata": "MAO",
+      "region": "US",
+      "services": "100LL; Jet A; Titan; courtesy van",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"7a34ff8661ce2077\""
+}

@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KPDK",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:53:04.611Z",
-  "count": 2,
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 3,
   "businesses": [
+    {
+      "name": "Aero Center Atlanta",
+      "phone": "770-458-9851",
+      "website": "https://aerocenters.com/pdk-atlanta-ga/",
+      "email": "pdk@aerocenters.com",
+      "street_address": "1 Aviation Way, Atlanta, GA 30341",
+      "hours": "Open 24 hours",
+      "freq": "129.05",
+      "plus_code": null,
+      "city": "Atlanta",
+      "state": "GA",
+      "airport_name": "Dekalb-Peachtree Airport",
+      "icao": "KPDK",
+      "iata": "PDK",
+      "region": "US",
+      "services": "100LL and Jet A; into-plane fueling; Prist; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    },
     {
       "name": "Atlantic Aviation Atlanta",
       "phone": "(770) 454-5000",
@@ -51,5 +73,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"6edc7926750214e8\""
+  "etag": "\"6408f92e65ee3bd2\""
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KVUJ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Stanly County Airport",
+      "phone": "704-982-9013",
+      "website": "http://www.stanlycountyairport.com/",
+      "email": null,
+      "street_address": "43222 Lowder Aviation Parkway, New London, NC 28127",
+      "hours": "Full-service fueling 9:00 am-5:00 pm; after-hours call-out (fee)",
+      "freq": "126.275",
+      "plus_code": "867XCV62+R7C",
+      "city": "Albemarle",
+      "state": "NC",
+      "airport_name": "Stanly County Airport",
+      "icao": "KVUJ",
+      "iata": "VUJ",
+      "region": "US",
+      "services": "100LL full and self service; Jet A full service; military contract fuel; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b4411447c5c3fd70\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KONX",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Currituck County Regional Airport",
+      "phone": "252-453-8032",
+      "website": "https://currituckcountync.gov/airport/",
+      "email": null,
+      "street_address": "264 Airport Road, Maple, NC 27956",
+      "hours": "Mon-Sun 8:00 am-4:00 pm",
+      "freq": null,
+      "plus_code": "87859XXP+MC3",
+      "city": "Currituck",
+      "state": "NC",
+      "airport_name": "Currituck County Regional Airport",
+      "icao": "KONX",
+      "iata": "ONX",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ece83a09f0daaf4f\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "K77G",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:01:27.231Z",
+  "generated_at": "2026-11-30T21:07:22.081Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"939983578c1ea091\""
+  "etag": "\"2bb3f05607df6cfe\""
 }

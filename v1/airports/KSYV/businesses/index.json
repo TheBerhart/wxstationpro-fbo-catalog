@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSYV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sylvester Airport",
+      "phone": "229-776-8505",
+      "website": "https://cityofsylvester.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Fri 8am-5pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Sylvester",
+      "state": "GA",
+      "airport_name": "Sylvester Airport",
+      "icao": "KSYV",
+      "iata": "SYV",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"31f6dfd138150560\""
+}

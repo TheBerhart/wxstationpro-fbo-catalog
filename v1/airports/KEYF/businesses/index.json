@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEYF",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Curtis L. Brown Jr. Field",
+      "phone": "(910) 862-4522",
+      "website": "https://elizabethtownnc.org/airport/",
+      "email": null,
+      "street_address": "466 Airport Road, Elizabethtown, NC 28337",
+      "hours": "Mon-Sun 9:00 am-5:00 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Elizabethtown",
+      "state": "NC",
+      "airport_name": "Curtis L. Brown Jr. Field",
+      "icao": "KEYF",
+      "iata": "EYF",
+      "region": "US",
+      "services": "100LL and Jet A; single point fueling; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"de07a8f5979806fa\""
+}

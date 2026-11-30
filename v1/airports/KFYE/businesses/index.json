@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFYE",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fayette County Airport",
+      "phone": "901-466-7007",
+      "website": "https://fayettecountytnairport.com/",
+      "email": null,
+      "street_address": "1075 Airport Road, Somerville, TN 38068",
+      "hours": "Mon-Sat 8:00 am-5:00 pm; Sun 1:00-5:00 pm (to 6:00 pm during daylight saving)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Somerville",
+      "state": "TN",
+      "airport_name": "Fayette County Airport",
+      "icao": "KFYE",
+      "iata": "FYE",
+      "region": "US",
+      "services": "100LL and Jet A self-serve; full service during business hours; Titan; rental car and catering on request",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"dc4038b5e3d61f81\""
+}

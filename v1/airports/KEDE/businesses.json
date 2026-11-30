@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEDE",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Edenton Aviation Services",
+      "phone": "252-482-4664",
+      "website": null,
+      "email": null,
+      "street_address": "113 Airport Rd, Edenton, NC 27932",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Edenton",
+      "state": "NC",
+      "airport_name": "Northeastern Regional Airport",
+      "icao": "KEDE",
+      "iata": "EDE",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"5327316dcdd1d725\""
+}

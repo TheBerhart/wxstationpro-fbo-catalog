@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBIJ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Early County Airport",
+      "phone": "229-726-0210",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Blakely",
+      "state": "GA",
+      "airport_name": "Early County Airport",
+      "icao": "KBIJ",
+      "iata": "BIJ",
+      "region": "US",
+      "services": "Avgas and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"7c8ec21abac44053\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRUQ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mid-Carolina Regional Airport",
+      "phone": "704-216-7749",
+      "website": "https://www.rowancountync.gov/149/Airport",
+      "email": null,
+      "street_address": "3670 Airport Loop, Salisbury, NC 28147",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Salisbury",
+      "state": "NC",
+      "airport_name": "Mid-Carolina Regional Airport",
+      "icao": "KRUQ",
+      "iata": "RUQ",
+      "region": "US",
+      "services": "100LL self and full serve; Jet A full serve; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ac224c15b3e8d3ac\""
+}

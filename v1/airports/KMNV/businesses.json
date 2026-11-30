@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMNV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Monroe County Airport",
+      "phone": "423-572-1124",
+      "website": "https://www.monroetnairport.com/",
+      "email": null,
+      "street_address": "350 Airport Rd, Madisonville, TN 37354",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Madisonville",
+      "state": "TN",
+      "airport_name": "Monroe County Airport",
+      "icao": "KMNV",
+      "iata": "MNV",
+      "region": "US",
+      "services": "100LL; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"0082888675e06b7f\""
+}

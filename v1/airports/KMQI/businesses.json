@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMQI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Dare County Regional Airport",
+      "phone": "252-475-5570",
+      "website": "https://www.darenc.gov/departments/airport",
+      "email": null,
+      "street_address": "410 Airport Road, Manteo, NC 27954",
+      "hours": null,
+      "freq": null,
+      "plus_code": "8776W78X+RVG",
+      "city": "Manteo",
+      "state": "NC",
+      "airport_name": "Dare County Regional Airport",
+      "icao": "KMQI",
+      "iata": "MQI",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a85d2c259b2bc962\""
+}

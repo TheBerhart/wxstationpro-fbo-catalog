@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAQX",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Allendale County Airport",
+      "phone": "803-584-3801",
+      "website": "https://www.allendalecounty.com/government/allendale_airport.php",
+      "email": null,
+      "street_address": "467 Airport Loop, Fairfax, SC 29827",
+      "hours": "FBO 9:00 am-5:00 pm daily; fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Allendale",
+      "state": "SC",
+      "airport_name": "Allendale County Airport",
+      "icao": "KAQX",
+      "iata": "AQX",
+      "region": "US",
+      "services": "100LL and Jet A (24 hours); T-hangars; courtesy transportation; pilot shower and sleep room",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"d96888b8dda5a838\""
+}

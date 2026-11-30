@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMWK",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mount Airy/Surry County Airport",
+      "phone": "(336) 789-5153",
+      "website": "https://www.mascairport.com/",
+      "email": null,
+      "street_address": "146 Howard Woltz Jr. Way, Mount Airy, NC 27030",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": "868XFC4W+99X",
+      "city": "Mount Airy",
+      "state": "NC",
+      "airport_name": "Mount Airy/Surry County Airport",
+      "icao": "KMWK",
+      "iata": "MWK",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"cc37d187d1875ae7\""
+}

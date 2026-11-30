@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K18A",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Franklin-Hart Airport",
+      "phone": "706-245-1002",
+      "website": null,
+      "email": null,
+      "street_address": "823 Airport Rd, Canon, GA 30662",
+      "hours": null,
+      "freq": null,
+      "plus_code": "866R8VR9+GCH",
+      "city": "Canon",
+      "state": "GA",
+      "airport_name": "Franklin-Hart Airport",
+      "icao": "K18A",
+      "iata": "18A",
+      "region": "US",
+      "services": "100LL and Jet A (24-hr self-serve with card per GDOT); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"04e730aff63cf841\""
+}

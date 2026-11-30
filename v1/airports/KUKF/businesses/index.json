@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KUKF",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wilkes County Airport",
+      "phone": "336-651-7300",
+      "website": "https://wilkescounty.net/154/Airport",
+      "email": null,
+      "street_address": "640 Wood Wallace Dr, North Wilkesboro, NC 28659",
+      "hours": "FBO business hours; 24-hour call-out by arrangement",
+      "freq": null,
+      "plus_code": null,
+      "city": "North Wilkesboro",
+      "state": "NC",
+      "airport_name": "Wilkes County Airport",
+      "icao": "KUKF",
+      "iata": "UKF",
+      "region": "US",
+      "services": "100LL, Jet A, Jet A1+; call-out service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"786eeb7f3b27db6d\""
+}

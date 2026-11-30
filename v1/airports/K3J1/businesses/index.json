@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3J1",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "SkyBlue Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "262 Honorable Barbara B. Clark Dr, Ridgeland, SC 29936",
+      "hours": "Airport 8:00 AM-6:00 PM daily",
+      "freq": null,
+      "plus_code": null,
+      "city": "Ridgeland",
+      "state": "SC",
+      "airport_name": "Ridgeland-Claude Dean Airport",
+      "icao": "K3J1",
+      "iata": "3J1",
+      "region": "US",
+      "services": "100LL; Jet A with Prist; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"8a1240836087067e\""
+}

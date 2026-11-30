@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOKZ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Kaolin Aviation Service",
+      "phone": "478-552-9136",
+      "website": null,
+      "email": null,
+      "street_address": "1726 Kaolin Road, Sandersville, GA 31082",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Sandersville",
+      "state": "GA",
+      "airport_name": "Kaolin Field",
+      "icao": "KOKZ",
+      "iata": "OKZ",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR/GDOT); World Fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2b7ff2fc785e390a\""
+}

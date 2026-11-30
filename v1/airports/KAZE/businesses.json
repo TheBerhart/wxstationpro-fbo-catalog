@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAZE",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hazlehurst Airport",
+      "phone": "912-375-9222",
+      "website": null,
+      "email": null,
+      "street_address": "528 Burketts Ferry Rd, Hazlehurst, GA 31539",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Hazlehurst",
+      "state": "GA",
+      "airport_name": "Hazlehurst Airport",
+      "icao": "KAZE",
+      "iata": "AZE",
+      "region": "US",
+      "services": "100LL; Jet A (self-serve with card per GDOT); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a2ee0151d56b1e56\""
+}

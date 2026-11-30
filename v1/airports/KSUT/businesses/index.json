@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSUT",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cape Fear Regional Jetport",
+      "phone": "910-457-6483",
+      "website": "https://capefearregionaljetport.com/",
+      "email": null,
+      "street_address": "4015 Airport Rd, Southport, NC 28461",
+      "hours": "Fuel 24 hours",
+      "freq": "123.05",
+      "plus_code": null,
+      "city": "Oak Island",
+      "state": "NC",
+      "airport_name": "Cape Fear Regional Jetport/Howie Franklin Field",
+      "icao": "KSUT",
+      "iata": "SUT",
+      "region": "US",
+      "services": "100LL and Jet A 24 hours; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"dc02972f6cad60f1\""
+}

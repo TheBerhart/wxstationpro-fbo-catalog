@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLHZ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Triangle North Executive Airport",
+      "phone": "919-496-1234",
+      "website": "https://www.franklincountync.gov/county_services/airport/index.php",
+      "email": null,
+      "street_address": "440 Airport Road, Louisburg, NC 27549",
+      "hours": "Daily 8:00 am-6:00 pm except Thanksgiving, Christmas, New Year's Day",
+      "freq": null,
+      "plus_code": null,
+      "city": "Louisburg",
+      "state": "NC",
+      "airport_name": "Triangle North Executive Airport",
+      "icao": "KLHZ",
+      "iata": "LHZ",
+      "region": "US",
+      "services": "Full-service Phillips 66 100LL and Jet A+",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"db2066651c720da0\""
+}

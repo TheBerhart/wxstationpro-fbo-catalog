@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMGR",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Eagles of America",
+      "phone": "229-890-9464",
+      "website": "https://www.eaglesfbo.com/",
+      "email": "contact@eaglesfbo.com",
+      "street_address": "189 Airport Drive, Moultrie, GA 31768",
+      "hours": "7:30 a.m.-7:30 p.m. Mon-Fri; 8:00 a.m.-7:00 p.m. Sat-Sun; call-out after hours",
+      "freq": null,
+      "plus_code": "863R35PR+HX2",
+      "city": "Moultrie",
+      "state": "GA",
+      "airport_name": "Moultrie Municipal Airport",
+      "icao": "KMGR",
+      "iata": "MGR",
+      "region": "US",
+      "services": "Avgas and Jet (full service); quick turns; courtesy vehicles; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"d1632da03d9c841a\""
+}

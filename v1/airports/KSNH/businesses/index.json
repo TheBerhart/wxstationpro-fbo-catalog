@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSNH",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Savannah-Hardin County Airport",
+      "phone": "731-925-6380",
+      "website": "https://savannahhardincountyairport.com/",
+      "email": null,
+      "street_address": "100 Airport Ln, Savannah, TN 38372",
+      "hours": "Mon-Sat 8:00 am-6:00 pm; Sun 10:00 am-6:00 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Savannah",
+      "state": "TN",
+      "airport_name": "Savannah-Hardin County Airport",
+      "icao": "KSNH",
+      "iata": "SNH",
+      "region": "US",
+      "services": "Jet A+ and 100LL; Titan; pilot lounge; repairs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"24e885c24d9cd697\""
+}

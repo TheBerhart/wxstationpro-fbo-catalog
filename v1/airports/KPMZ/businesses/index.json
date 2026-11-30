@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPMZ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Plymouth Municipal Airport",
+      "phone": "252-793-9801",
+      "website": "https://washconc.org/airport/",
+      "email": null,
+      "street_address": "1069 Airport Road, Plymouth, NC 27962",
+      "hours": null,
+      "freq": null,
+      "plus_code": "8775R65Q+P9G",
+      "city": "Plymouth",
+      "state": "NC",
+      "airport_name": "Plymouth Municipal Airport",
+      "icao": "KPMZ",
+      "iata": "PMZ",
+      "region": "US",
+      "services": "100LL and Jet A with Prist",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"00e998d4c60b8aa3\""
+}

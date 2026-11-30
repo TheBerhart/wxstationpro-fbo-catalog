@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KUDG",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Darlington County Jetport",
+      "phone": "843-393-9928",
+      "website": "https://www.darcosc.com/departments/airport/aircraft_fueling.php",
+      "email": null,
+      "street_address": "313 G Graham Segars Parkway, Darlington, SC 29540",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Darlington",
+      "state": "SC",
+      "airport_name": "Darlington County Airport",
+      "icao": "KUDG",
+      "iata": "UDG",
+      "region": "US",
+      "services": "100LL; Jet A; Jet A+; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"6dbe4bd144bc5c22\""
+}

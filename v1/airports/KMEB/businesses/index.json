@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMEB",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Laurinburg-Maxton Airport",
+      "phone": "(910) 390-6122",
+      "website": "https://www.lmairport.com/",
+      "email": "csr@lmairport.com",
+      "street_address": "16701 Airport Rd, Maxton, NC 28364",
+      "hours": "Mon-Fri 8:00 am-6:00 pm; Sat-Sun 9:00 am-5:00 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Maxton",
+      "state": "NC",
+      "airport_name": "Laurinburg-Maxton Airport",
+      "icao": "KMEB",
+      "iata": "MEB",
+      "region": "US",
+      "services": "Full-service Jet A and 100LL; self-serve 100LL; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"c0c87ba80a91cb50\""
+}

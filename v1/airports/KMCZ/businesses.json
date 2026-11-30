@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMCZ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Martin County Airport",
+      "phone": "252-792-1971",
+      "website": "https://www.martincountync.gov/services/airport/index.php",
+      "email": null,
+      "street_address": "2135 Airport Rd, Williamston, NC 27892",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Williamston",
+      "state": "NC",
+      "airport_name": "Martin County Airport",
+      "icao": "KMCZ",
+      "iata": "MCZ",
+      "region": "US",
+      "services": "Full-service 100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"436ebc46feb8e15b\""
+}

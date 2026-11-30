@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTGC",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gibson County Airport",
+      "phone": "731-723-9596",
+      "website": null,
+      "email": null,
+      "street_address": "56 Airport Road, Milan, TN 38358",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Trenton",
+      "state": "TN",
+      "airport_name": "Gibson County Airport",
+      "icao": "KTGC",
+      "iata": "TGC",
+      "region": "US",
+      "services": "100LL and Jet A; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f0a331a903662828\""
+}

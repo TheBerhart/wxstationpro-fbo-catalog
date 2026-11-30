@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFGU",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Collegedale Municipal Airport",
+      "phone": "423-236-5008",
+      "website": "https://www.collegedaleairport.com/",
+      "email": null,
+      "street_address": "5100 Bess Moore Rd, Apison, TN 37302",
+      "hours": null,
+      "freq": null,
+      "plus_code": "867P2XQG+W9J",
+      "city": "Collegedale",
+      "state": "TN",
+      "airport_name": "Collegedale Municipal Airport (Linn-Kinzer Field)",
+      "icao": "KFGU",
+      "iata": "FGU",
+      "region": "US",
+      "services": "100LL; Jet A self-serve 24/7 (over wing); Titan; crew car; flight planning",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"9fc9078699502d25\""
+}

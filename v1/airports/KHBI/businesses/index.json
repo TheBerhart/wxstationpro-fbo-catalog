@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHBI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cardinal Air",
+      "phone": "336-625-6120",
+      "website": null,
+      "email": null,
+      "street_address": "2222 Pilots View Rd, Asheboro, NC 27205",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Asheboro",
+      "state": "NC",
+      "airport_name": "Asheboro Regional Airport",
+      "icao": "KHBI",
+      "iata": "HBI",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"3b7a46d018dc46d1\""
+}

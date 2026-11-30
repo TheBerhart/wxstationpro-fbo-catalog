@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1M5",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Portland Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "601 Airport Rd, Portland, TN 37148",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Portland",
+      "state": "TN",
+      "airport_name": "Douglas Hunter Field",
+      "icao": "K1M5",
+      "iata": "1M5",
+      "region": "US",
+      "services": "100LL and Jet A; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2dab2069023102a3\""
+}

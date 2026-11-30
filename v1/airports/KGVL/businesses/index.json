@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGVL",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Champion Aviation",
+      "phone": "770-532-4136",
+      "website": "https://www.flychampion.com/pages/contact.html",
+      "email": null,
+      "street_address": "1137 Aviation Way, Gainesville, GA 30501",
+      "hours": "Dawn till dusk",
+      "freq": "123.075",
+      "plus_code": null,
+      "city": "Gainesville",
+      "state": "GA",
+      "airport_name": "Lee Gilmer Memorial Airport",
+      "icao": "KGVL",
+      "iata": "GVL",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"25de73bc82e05bbc\""
+}

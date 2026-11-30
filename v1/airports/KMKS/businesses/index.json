@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMKS",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Berkeley County Airport",
+      "phone": "843-899-7711",
+      "website": "https://berkeleycountysc.gov/dept/airport/",
+      "email": null,
+      "street_address": "616 Whitesville Road, Moncks Corner, SC 29461",
+      "hours": "8am-6pm daily (closed Christmas, Easter, Thanksgiving)",
+      "freq": "123.05",
+      "plus_code": null,
+      "city": "Moncks Corner",
+      "state": "SC",
+      "airport_name": "Berkeley County Airport",
+      "icao": "KMKS",
+      "iata": "MKS",
+      "region": "US",
+      "services": "100LL; Jet A; Titan; courtesy car; hangars; tie-downs; airframe and powerplant repair",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a044f3322130a2b6\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLRO",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mount Pleasant Regional Airport",
+      "phone": "843-884-8837",
+      "website": "https://iflychs.com/mount-pleasant-regional-airport/",
+      "email": null,
+      "street_address": "700 Faison Road, Mount Pleasant, SC",
+      "hours": "6:00 a.m.-8:00 p.m. daily",
+      "freq": null,
+      "plus_code": "8742V6X9+8RX",
+      "city": "Mount Pleasant",
+      "state": "SC",
+      "airport_name": "Mount Pleasant Regional Airport-Faison Field",
+      "icao": "KLRO",
+      "iata": "LRO",
+      "region": "US",
+      "services": "Jet A and 100LL (full service only)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ae79aeddaec90e24\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KASJ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tri-Air",
+      "phone": "252-345-0111",
+      "website": null,
+      "email": null,
+      "street_address": "140 Tri County Airport Rd, Aulander, NC 27805",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Ahoskie",
+      "state": "NC",
+      "airport_name": "Tri-County Airport",
+      "icao": "KASJ",
+      "iata": "ASJ",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f2229293c976987b\""
+}

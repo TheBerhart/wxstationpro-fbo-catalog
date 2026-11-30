@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KFTY",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:01:27.231Z",
-  "count": 1,
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 2,
   "businesses": [
+    {
+      "name": "Hill Aircraft",
+      "phone": "404-691-3330",
+      "website": "https://hillaircraft.com/",
+      "email": null,
+      "street_address": "3948 Aviation Circle, Atlanta, GA 30336",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Atlanta",
+      "state": "GA",
+      "airport_name": "Fulton County Executive/Charlie Brown Field",
+      "icao": "KFTY",
+      "iata": "FTY",
+      "region": "US",
+      "services": "Line service; FBO services and amenities",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    },
     {
       "name": "Signature Atlanta Fulton County",
       "phone": "(404) 443-0231",
@@ -29,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"edc257c85a213674\""
+  "etag": "\"ae2301cb3a08d867\""
 }

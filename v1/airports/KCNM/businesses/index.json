@@ -3,7 +3,7 @@
   "airport_ident": "KCNM",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:01:27.231Z",
+  "generated_at": "2026-11-30T21:07:22.081Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"64cfbe06b58a9f4f\""
+  "etag": "\"b32dd6bd6ac0bfb4\""
 }

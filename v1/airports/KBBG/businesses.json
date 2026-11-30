@@ -3,7 +3,7 @@
   "airport_ident": "KBBG",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:01:27.231Z",
+  "generated_at": "2026-11-30T21:07:22.081Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"a39e6da748c1e4aa\""
+  "etag": "\"1fec1f13754c915e\""
 }

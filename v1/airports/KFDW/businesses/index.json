@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFDW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "S&S Aviation",
+      "phone": "803-635-3086",
+      "website": "https://ssaviation-sc.com/",
+      "email": null,
+      "street_address": "1291 Runway Road, Winnsboro, SC 29180",
+      "hours": "Daily 0800-1700 EST / 0800-1800 DST",
+      "freq": null,
+      "plus_code": null,
+      "city": "Winnsboro",
+      "state": "SC",
+      "airport_name": "Fairfield County Airport",
+      "icao": "KFDW",
+      "iata": "FDW",
+      "region": "US",
+      "services": "Jet A; 100LL; Titan; maintenance; avionics",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"16d7101850781f54\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRVN",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hawkins County Airport",
+      "phone": "423-345-0219",
+      "website": "https://www.hawkinscountytn.gov/airport.html",
+      "email": null,
+      "street_address": null,
+      "hours": "8:00 am-4:00 pm daily",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Rogersville",
+      "state": "TN",
+      "airport_name": "Hawkins County Airport",
+      "icao": "KRVN",
+      "iata": "RVN",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"825ce9e2ca7c9533\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KVRB",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:32:28.206Z",
+  "generated_at": "2026-11-30T21:07:22.081Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"1a29d93b6f07d9b3\""
+  "etag": "\"c2a24c9dd7f71052\""
 }

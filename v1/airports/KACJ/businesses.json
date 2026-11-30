@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KACJ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Souther Field Aviation",
+      "phone": "229-924-2813",
+      "website": "https://www.southerfield.com/",
+      "email": null,
+      "street_address": "223 Airport Rd, Americus, GA 31709",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Americus",
+      "state": "GA",
+      "airport_name": "Jimmy Carter Regional Airport",
+      "icao": "KACJ",
+      "iata": "ACJ",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR/GDOT); maintenance; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"cd8be8ac02796e6f\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMHP",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Metter Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "2456 Airport Rd, Metter, GA 30439",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Metter",
+      "state": "GA",
+      "airport_name": "John Edwin Jones Sr Field/Metter Municipal",
+      "icao": "KMHP",
+      "iata": "MHP",
+      "region": "US",
+      "services": "100LL; Jet fuel with additive (self service per GDOT); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"1b6a0cf676078868\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K2J3",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Louisville Municipal Airport",
+      "phone": "478-625-3166",
+      "website": "http://www.cityoflouisvillegeorgia.com/louisville-municipal-airport/",
+      "email": null,
+      "street_address": "1266 Byron Burt Rd, Louisville, GA 30434",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Louisville",
+      "state": "GA",
+      "airport_name": "Louisville Municipal Airport",
+      "icao": "K2J3",
+      "iata": "2J3",
+      "region": "US",
+      "services": "100LL and Jet A (self-serve only); courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a61a06ed4051ea59\""
+}

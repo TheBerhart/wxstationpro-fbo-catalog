@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLQK",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pickens County Airport",
+      "phone": "864-843-5803",
+      "website": "https://www.co.pickens.sc.us/departments/airport/index.php",
+      "email": null,
+      "street_address": "238 Airport Road, Liberty, SC",
+      "hours": "8am-5pm Mon-Sun; after-hours by arrangement",
+      "freq": null,
+      "plus_code": null,
+      "city": "Pickens",
+      "state": "SC",
+      "airport_name": "Pickens County Airport",
+      "icao": "KLQK",
+      "iata": "LQK",
+      "region": "US",
+      "services": "100LL (full and self-serve); Jet A; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ca8da68d278659e7\""
+}

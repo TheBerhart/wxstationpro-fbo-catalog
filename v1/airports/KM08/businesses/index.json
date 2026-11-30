@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM08",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hardeman County Airport",
+      "phone": "731-658-7556",
+      "website": "https://www.hardemancounty.org/departments-services/county-airport/",
+      "email": null,
+      "street_address": "800 Airport Rd, Bolivar, TN 38008",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Bolivar",
+      "state": "TN",
+      "airport_name": "William L. Whitehurst Field",
+      "icao": "KM08",
+      "iata": "M08",
+      "region": "US",
+      "services": "100LL; World Fuel; T-hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"6de4dff5ffd86d4e\""
+}

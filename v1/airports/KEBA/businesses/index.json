@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEBA",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Elbert County Airport-Patz Field",
+      "phone": "706-283-2035",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Sat 0800-1800; Sun 1300-1800",
+      "freq": null,
+      "plus_code": null,
+      "city": "Elberton",
+      "state": "GA",
+      "airport_name": "Elbert County-Patz Field",
+      "icao": "KEBA",
+      "iata": "EBA",
+      "region": "US",
+      "services": "100LL (24 hour self serve)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"448ca819bfad1a47\""
+}

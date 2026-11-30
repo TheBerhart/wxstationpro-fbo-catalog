@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1A5",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Macon Air",
+      "phone": "(828) 524-5529",
+      "website": "https://maconcountyairport.com/",
+      "email": null,
+      "street_address": "1241 Airport Road, Franklin, NC 28734",
+      "hours": "Fueling 8:00 am-5:30 pm; after-hours call-out on request",
+      "freq": null,
+      "plus_code": null,
+      "city": "Franklin",
+      "state": "NC",
+      "airport_name": "Macon County Airport",
+      "icao": "K1A5",
+      "iata": "1A5",
+      "region": "US",
+      "services": "100LL and Jet A; single point refueling; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e018f682bd35ebc2\""
+}

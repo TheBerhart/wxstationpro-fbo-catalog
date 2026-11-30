@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0A9",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "William B. Greene Jr. Regional Airport",
+      "phone": "423-543-2801",
+      "website": "https://www.elizabethtonairport.com/",
+      "email": null,
+      "street_address": "415 Hwy 91, Elizabethton, TN 37643",
+      "hours": "Apr 1-Oct 31 7:30 am-7:30 pm daily; Nov 1-Mar 31 8:00 am-5:00 pm daily",
+      "freq": null,
+      "plus_code": "868V9R9C+2VF",
+      "city": "Elizabethton",
+      "state": "TN",
+      "airport_name": "William B. Greene Jr. Regional Airport",
+      "icao": "K0A9",
+      "iata": "0A9",
+      "region": "US",
+      "services": "100LL full service and self-serve; Jet A; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"9681aa3a53d99383\""
+}

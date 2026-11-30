@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCKI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Williamsburg Regional Airport",
+      "phone": "843-382-5800",
+      "website": "https://www.williamsburgcounty.sc.gov/168/Airport",
+      "email": null,
+      "street_address": "75 Aviation Avenue, Kingstree, SC 29556",
+      "hours": "Terminal Mon-Fri (closed weekends and holidays); fuel by prior request",
+      "freq": null,
+      "plus_code": null,
+      "city": "Kingstree",
+      "state": "SC",
+      "airport_name": "Williamsburg Regional Airport",
+      "icao": "KCKI",
+      "iata": "CKI",
+      "region": "US",
+      "services": "100LL (by prior request)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"d6dcc788a4ca5bdc\""
+}

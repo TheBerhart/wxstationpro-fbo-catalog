@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDYB",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Summerville Airport",
+      "phone": "843-806-1180",
+      "website": "https://www.dorchestercountysc.gov/business/airports/airport-information/services",
+      "email": null,
+      "street_address": "890 Greyback Road, Summerville, SC 29483",
+      "hours": "Self-serve 100LL after hours",
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Summerville",
+      "state": "SC",
+      "airport_name": "Summerville Airport",
+      "icao": "KDYB",
+      "iata": "DYB",
+      "region": "US",
+      "services": "100LL (assisted and self-serve); Jet A (full service); Titan; rental car coordination",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"3fad4c1d9faa3bee\""
+}

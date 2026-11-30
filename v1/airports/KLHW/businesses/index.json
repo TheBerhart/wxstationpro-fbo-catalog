@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLHW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Midcoast Regional Airport",
+      "phone": "912-877-4359",
+      "website": "https://midcoastregionalairport.com/",
+      "email": null,
+      "street_address": "1116 E. Lowe Circle, Fort Stewart, GA 31314",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Hinesville",
+      "state": "GA",
+      "airport_name": "Wright AAF (Fort Stewart)/Midcoast Regional Airport",
+      "icao": "KLHW",
+      "iata": "LHW",
+      "region": "US",
+      "services": "100LL (24 hr self-serve); Jet A (per GDOT); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"52fb05821e7470ab\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0M5",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Humphreys County Airport",
+      "phone": null,
+      "website": "https://www.humphreyscountytn.gov/airport.html",
+      "email": null,
+      "street_address": "1005 Airport Road, Waverly, TN 37185",
+      "hours": "Mon-Fri 8:00 am-4:30 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Waverly",
+      "state": "TN",
+      "airport_name": "Humphreys County Airport",
+      "icao": "K0M5",
+      "iata": "0M5",
+      "region": "US",
+      "services": "100LL and Jet A (per Titan and NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4f98fdcba31bde12\""
+}

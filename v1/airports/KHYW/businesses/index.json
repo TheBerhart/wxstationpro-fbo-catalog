@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHYW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Beach Aviation Services",
+      "phone": "843-397-9111",
+      "website": "https://www.beachaviationservices.com/conway-horry-county-airport-hyw/",
+      "email": null,
+      "street_address": "1700 Airport Road, Conway, SC",
+      "hours": "FBO 0900-1600 year-round; after-hours service for a fee; self-serve fuel 24 hr",
+      "freq": null,
+      "plus_code": null,
+      "city": "Conway",
+      "state": "SC",
+      "airport_name": "Conway-Horry County Airport",
+      "icao": "KHYW",
+      "iata": "HYW",
+      "region": "US",
+      "services": "100LL and Jet A (self-serve 24 hr, credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"9c5dd8a6660b97c7\""
+}

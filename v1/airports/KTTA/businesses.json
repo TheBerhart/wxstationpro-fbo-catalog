@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTTA",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Raleigh Executive Jetport",
+      "phone": "919-776-2939",
+      "website": "https://www.raleighexec.com/",
+      "email": null,
+      "street_address": "701 Rod Sullivan Rd, Sanford, NC 27330",
+      "hours": null,
+      "freq": "123.075",
+      "plus_code": "8772HVHV+8GX",
+      "city": "Sanford",
+      "state": "NC",
+      "airport_name": "Raleigh Executive Jetport at Sanford-Lee County",
+      "icao": "KTTA",
+      "iata": "TTA",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"3cf89b54e5e2b181\""
+}

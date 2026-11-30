@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJCA",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jackson County Airport",
+      "phone": "706-367-1493",
+      "website": "https://www.jacksoncountygov.com/149/Airport",
+      "email": null,
+      "street_address": "500 Sky Harbor Drive, Jefferson, GA 30549",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Jefferson",
+      "state": "GA",
+      "airport_name": "Jackson County Airport",
+      "icao": "KJCA",
+      "iata": "JCA",
+      "region": "US",
+      "services": "100LL; Jet A (24-hour self-serve with card per GDOT)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"868732ab35f0de8f\""
+}

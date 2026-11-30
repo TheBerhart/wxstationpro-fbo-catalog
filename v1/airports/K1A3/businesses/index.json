@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1A3",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Whitewater Aviation",
+      "phone": "423-496-9465",
+      "website": "https://whitewateraviation.net/",
+      "email": null,
+      "street_address": "971 Airport Rd, Copperhill, TN 37317",
+      "hours": "Office 9:00 am-5:00 pm; self-serve 100LL",
+      "freq": null,
+      "plus_code": null,
+      "city": "Copperhill",
+      "state": "TN",
+      "airport_name": "Martin Campbell Field",
+      "icao": "K1A3",
+      "iata": "1A3",
+      "region": "US",
+      "services": "100LL self-serve; Titan; rental cars on request",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"c9592fb4fff70315\""
+}

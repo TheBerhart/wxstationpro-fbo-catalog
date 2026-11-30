@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K5W4",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Raeford Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "155 Airport Drive, Raeford, NC 28376",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Raeford",
+      "state": "NC",
+      "airport_name": "P K Airpark",
+      "icao": "K5W4",
+      "iata": "5W4",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); World Fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"595afa5e8123d80f\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLKR",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lancaster County Airport",
+      "phone": "803-285-1513",
+      "website": "https://www.lancastercountysc.gov/168/Airport",
+      "email": null,
+      "street_address": "286 Aviation Blvd, Lancaster, SC 29720",
+      "hours": "Self-serve fuel 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Lancaster",
+      "state": "SC",
+      "airport_name": "Lancaster County Airport-McWhirter Field",
+      "icao": "KLKR",
+      "iata": "LKR",
+      "region": "US",
+      "services": "Jet A and 100LL (self-serve 24/7); Titan; courtesy car; hangars; maintenance on field",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"45727b9e55a0a726\""
+}

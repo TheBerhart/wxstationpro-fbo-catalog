@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K5A9",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Roosevelt Memorial Airport",
+      "phone": "706-672-1314",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Unattended; self-service 24 hrs",
+      "freq": null,
+      "plus_code": null,
+      "city": "Warm Springs",
+      "state": "GA",
+      "airport_name": "Roosevelt Memorial Airport",
+      "icao": "K5A9",
+      "iata": "5A9",
+      "region": "US",
+      "services": "100LL (self-service 24 hrs)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2287dcf3c5d4f97f\""
+}

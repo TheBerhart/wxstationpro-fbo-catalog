@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K6J4",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Saluda County Airport",
+      "phone": null,
+      "website": "https://saludacounty.sc.gov/departments/airport",
+      "email": null,
+      "street_address": "180 Saluda Airport Road, Saluda, SC 29138",
+      "hours": "Self-serve fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Saluda",
+      "state": "SC",
+      "airport_name": "Saluda County Airport",
+      "icao": "K6J4",
+      "iata": "6J4",
+      "region": "US",
+      "services": "100LL (self-serve 24 hr); Titan; tie-downs; T-hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b58f842eb1b5be01\""
+}

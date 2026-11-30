@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRKW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Rockwood Aviation",
+      "phone": "865-354-3023",
+      "website": "https://rockwoodaviation.com/",
+      "email": null,
+      "street_address": "258 Rockwood Airport Drive, Rockwood, TN 37854",
+      "hours": "Mon-Thu 8:00 am-4:00 pm; Fri-Sun 8:00 am-6:00 pm (ET)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Rockwood",
+      "state": "TN",
+      "airport_name": "Rockwood Municipal Airport",
+      "icao": "KRKW",
+      "iata": "RKW",
+      "region": "US",
+      "services": "Jet A and 100LL full service; Titan; aircraft management",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"919aa7a81b0cd68c\""
+}

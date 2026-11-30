@@ -3,7 +3,7 @@
   "airport_ident": "KJYO",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:01:27.231Z",
+  "generated_at": "2026-11-30T21:07:22.081Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"c3bb79c78a756e75\""
+  "etag": "\"eb8aef93d7aa4d4b\""
 }

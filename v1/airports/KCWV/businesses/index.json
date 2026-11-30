@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCWV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Claxton-Evans County Airport",
+      "phone": "912-739-0124",
+      "website": null,
+      "email": null,
+      "street_address": "389 Airport Road, Claxton, GA 30417",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Claxton",
+      "state": "GA",
+      "airport_name": "Claxton-Evans County Airport",
+      "icao": "KCWV",
+      "iata": "CWV",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b5e3fa1fcfa79012\""
+}

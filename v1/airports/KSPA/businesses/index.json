@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSPA",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Spartanburg Downtown Memorial Airport",
+      "phone": "864-574-8552",
+      "website": "https://www.cityofspartanburg.org/282/Airport",
+      "email": null,
+      "street_address": "500 Ammons Road, Spartanburg, SC",
+      "hours": null,
+      "freq": null,
+      "plus_code": "866WW29V+F4P",
+      "city": "Spartanburg",
+      "state": "SC",
+      "airport_name": "Spartanburg Downtown Memorial Airport",
+      "icao": "KSPA",
+      "iata": "SPA",
+      "region": "US",
+      "services": "Jet A; 100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"eb59a08d0c6258fa\""
+}

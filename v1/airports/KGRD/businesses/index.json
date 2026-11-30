@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGRD",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Aeronautical Services of Greenwood",
+      "phone": "864-942-9634",
+      "website": "https://www.greenwoodcounty-sc.gov/airport",
+      "email": null,
+      "street_address": "322 Terminal Road, Greenwood, SC",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Greenwood",
+      "state": "SC",
+      "airport_name": "Greenwood County Airport",
+      "icao": "KGRD",
+      "iata": "GRD",
+      "region": "US",
+      "services": "100LL; Jet A; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"221d3093c6557be7\""
+}

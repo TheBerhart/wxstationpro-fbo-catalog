@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K43A",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Montgomery County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "262 Airport Rd, Star, NC 27356",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Star",
+      "state": "NC",
+      "airport_name": "Montgomery County Airport",
+      "icao": "K43A",
+      "iata": "43A",
+      "region": "US",
+      "services": "100LL (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"cb3d99a133c6941b\""
+}

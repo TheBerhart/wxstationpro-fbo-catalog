@@ -3,7 +3,7 @@
   "airport_ident": "K9N3",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:01:27.231Z",
+  "generated_at": "2026-11-30T21:07:22.081Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"bb6e018d8ead576a\""
+  "etag": "\"6e82dfe07d95a303\""
 }

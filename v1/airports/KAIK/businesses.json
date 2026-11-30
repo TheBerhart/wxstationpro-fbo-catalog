@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAIK",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Aiken Aviation",
+      "phone": "803-648-7803",
+      "website": "https://aikenaviation.com/",
+      "email": "customerservice@aikenaviation.com",
+      "street_address": "129 Aviation Blvd, Aiken, SC 29805",
+      "hours": "FBO 7:00 AM-7:00 PM; after-hours fueling 803-640-6891",
+      "freq": "122.8",
+      "plus_code": "865WJ8XC+RR5",
+      "city": "Aiken",
+      "state": "SC",
+      "airport_name": "Aiken Regional Airport",
+      "icao": "KAIK",
+      "iata": "AIK",
+      "region": "US",
+      "services": "Jet A (premixed); 100LL; Titan; flight line services; transportation, hotel and catering arrangements",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f39177b41d59fc78\""
+}

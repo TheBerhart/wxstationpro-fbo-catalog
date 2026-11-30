@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDKX",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Knoxville Downtown Island Airport",
+      "phone": "865-577-4461",
+      "website": "https://dkxairport.com/",
+      "email": null,
+      "street_address": "2701 Spence Pl, Knoxville, TN 37920",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Knoxville",
+      "state": "TN",
+      "airport_name": "Knoxville Downtown Island Airport",
+      "icao": "KDKX",
+      "iata": "DKX",
+      "region": "US",
+      "services": "100LL and Jet A; Titan; hangars; tie-downs; rental car arrangements",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"69b1c738c0c365bc\""
+}

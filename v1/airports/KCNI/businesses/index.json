@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCNI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "S & S Aviation",
+      "phone": "678-454-2090",
+      "website": "http://www.ssaviation.us/",
+      "email": null,
+      "street_address": "1351 Bishop Rd, Ball Ground, GA 30107",
+      "hours": "FBO 0800-1800",
+      "freq": null,
+      "plus_code": null,
+      "city": "Canton",
+      "state": "GA",
+      "airport_name": "Cherokee County Regional Airport",
+      "icao": "KCNI",
+      "iata": "CNI",
+      "region": "US",
+      "services": "100LL (self-serve); Jet A w/ Prist; FBO lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"61aaf85dd9c30b63\""
+}

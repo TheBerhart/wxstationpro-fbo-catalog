@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAYS",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Waycross-Ware County Airport",
+      "phone": "912-287-4400",
+      "website": null,
+      "email": null,
+      "street_address": "3098 Keen Drive, Waycross, GA 31503",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Waycross",
+      "state": "GA",
+      "airport_name": "Waycross-Ware County Airport",
+      "icao": "KAYS",
+      "iata": "AYS",
+      "region": "US",
+      "services": "100LL; Jet A (per GDOT); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4945d9ef1f31282c\""
+}

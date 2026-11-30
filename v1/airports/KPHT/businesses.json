@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPHT",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Henry County Airport",
+      "phone": "731-644-7933",
+      "website": "https://henrycountytn.org/henry-county-airport/",
+      "email": null,
+      "street_address": "1949 Diggs Rd, Paris, TN 38242",
+      "hours": "Mon-Fri 8:00 am-4:30 pm; weekends and holidays self-serve",
+      "freq": null,
+      "plus_code": "868H8JRC+7MV",
+      "city": "Paris",
+      "state": "TN",
+      "airport_name": "Henry County Airport",
+      "icao": "KPHT",
+      "iata": "PHT",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24/7; full service weekdays; Titan; courtesy car; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"70b15fd803fd9074\""
+}

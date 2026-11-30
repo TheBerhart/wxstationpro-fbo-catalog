@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEOE",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Newberry County Airport",
+      "phone": "803-321-2180",
+      "website": "https://www.newberrycounty.net/departments/airport",
+      "email": null,
+      "street_address": "1239 Airport Rd, Newberry, SC 29108",
+      "hours": "Self-serve fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Newberry",
+      "state": "SC",
+      "airport_name": "Newberry County Airport",
+      "icao": "KEOE",
+      "iata": "EOE",
+      "region": "US",
+      "services": "100LL (self-serve 24 hr, credit card); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a1e6cd491f414643\""
+}

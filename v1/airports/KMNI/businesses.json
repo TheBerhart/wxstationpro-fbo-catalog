@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMNI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Precision Air",
+      "phone": "803-478-4764",
+      "website": "https://pa-mni.aero/our-fbo/",
+      "email": null,
+      "street_address": "1636 Wyboo Ave, Manning, SC 29102",
+      "hours": "Self-serve fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Manning",
+      "state": "SC",
+      "airport_name": "Santee Cooper Regional Airport",
+      "icao": "KMNI",
+      "iata": "MNI",
+      "region": "US",
+      "services": "100LL and Jet A (self-serve 24 hr); Phillips 66; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e79c059d4658ee43\""
+}

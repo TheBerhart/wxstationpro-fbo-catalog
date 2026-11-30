@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KARW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Beaufort Executive Airport",
+      "phone": "843-255-2972",
+      "website": "https://beaufortcountyairport.com/",
+      "email": null,
+      "street_address": "39 Airport Circle, Beaufort, SC",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Beaufort",
+      "state": "SC",
+      "airport_name": "Beaufort Executive Airport",
+      "icao": "KARW",
+      "iata": "ARW",
+      "region": "US",
+      "services": "100LL; Jet A; Phillips 66; ground transportation and hotel arrangements; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"60ad1088efc5eb5d\""
+}

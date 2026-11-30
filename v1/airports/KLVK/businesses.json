@@ -3,7 +3,7 @@
   "airport_ident": "KLVK",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:01:27.231Z",
+  "generated_at": "2026-11-30T21:07:22.081Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"ee839a7f5ef7572b\""
+  "etag": "\"e07aad666f1e540a\""
 }

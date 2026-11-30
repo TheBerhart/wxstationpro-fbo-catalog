@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM91",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Springfield-Robertson County Airport",
+      "phone": "615-985-4432",
+      "website": "https://www.srcairport.com/",
+      "email": null,
+      "street_address": "4432 Airport Road, Springfield, TN 37172",
+      "hours": "Terminal Mon-Sat 8:00 am-4:00 pm (Nov-Mar), 8:00 am-5:00 pm (Apr-Oct); self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Springfield",
+      "state": "TN",
+      "airport_name": "Springfield-Robertson County Airport",
+      "icao": "KM91",
+      "iata": "M91",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24/7 and full service; Titan; concierge; event space",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"414048d9fdc57402\""
+}

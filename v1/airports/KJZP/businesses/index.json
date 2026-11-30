@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJZP",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pickens County Airport",
+      "phone": "706-253-8830",
+      "website": "https://www.pickenscountyairport.com/",
+      "email": null,
+      "street_address": "193 Airport Rd, Jasper, GA 30143",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Jasper",
+      "state": "GA",
+      "airport_name": "Pickens County Airport",
+      "icao": "KJZP",
+      "iata": "JZP",
+      "region": "US",
+      "services": "100LL (24 hr self-serve with card); Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"17ad9a2038c2ec87\""
+}

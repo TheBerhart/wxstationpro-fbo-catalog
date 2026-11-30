@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAFP",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Anson County Airport",
+      "phone": "704-389-0633",
+      "website": "http://www.co.anson.nc.us/153/Airport",
+      "email": null,
+      "street_address": "2980 Airport Road, Wadesboro, NC 28170",
+      "hours": "Mon-Fri 8:30 am-5:00 pm; 100LL self-serve 24 hours",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Wadesboro",
+      "state": "NC",
+      "airport_name": "Anson County Airport-Jeff Cloud Field",
+      "icao": "KAFP",
+      "iata": "AFP",
+      "region": "US",
+      "services": "100LL self-service 24 hours; Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"760c0ec6c30c1b3b\""
+}

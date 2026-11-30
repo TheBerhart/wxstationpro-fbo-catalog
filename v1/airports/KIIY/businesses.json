@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIIY",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Washington-Wilkes County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Washington",
+      "state": "GA",
+      "airport_name": "Washington/Wilkes County Airport",
+      "icao": "KIIY",
+      "iata": "IIY",
+      "region": "US",
+      "services": "100LL; Jet A+ (self service 24 hrs)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"dab5961df6b28b33\""
+}

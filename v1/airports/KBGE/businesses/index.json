@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBGE",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T21:07:22.081Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Decatur County Industrial Air Park",
+      "phone": "229-248-2103",
+      "website": "https://www.decaturcountyga.gov/departments-agencies/decatur-county-airport/",
+      "email": null,
+      "street_address": "415 Fourth Ramp, Bainbridge, GA 39817",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Bainbridge",
+      "state": "GA",
+      "airport_name": "Decatur County Industrial Air Park",
+      "icao": "KBGE",
+      "iata": "BGE",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR/GDOT); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"7e0db7ed4ea3dd35\""
+}
