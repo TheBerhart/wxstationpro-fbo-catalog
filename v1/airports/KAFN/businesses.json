@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAFN",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Silver Ranch Airpark",
+      "phone": "603-532-8870",
+      "website": "https://www.silverranchairpark.com/",
+      "email": null,
+      "street_address": "190 Turnpike Rd, Jaffrey, NH 03452",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Jaffrey",
+      "state": "NH",
+      "airport_name": "Jaffrey Airfield-Silver Ranch",
+      "icao": "KAFN",
+      "iata": "AFN",
+      "region": "US",
+      "services": "100LL (per NASR); charter and scenic flights",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"3191e189848c6d6e\""
+}

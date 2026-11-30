@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOWK",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Central Maine Airport of Norridgewock",
+      "phone": null,
+      "website": "https://www.norridgewock.gov/1289/Airport-Fuel-Prices",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve fuel 24 hr (credit card)",
+      "freq": null,
+      "plus_code": "87PGP49P+4PP",
+      "city": "Norridgewock",
+      "state": "ME",
+      "airport_name": "Central Maine/Norridgewock Airport",
+      "icao": "KOWK",
+      "iata": "OWK",
+      "region": "US",
+      "services": "100LL and 91-octane non-ethanol mogas (self-serve 24 hr)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"244604b66f4f2005\""
+}

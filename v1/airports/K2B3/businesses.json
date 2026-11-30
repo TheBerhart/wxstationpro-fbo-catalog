@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K2B3",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Parlin Field",
+      "phone": "603-863-1220",
+      "website": "https://www.newportnh.gov/1214/Parlin-Field-Airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Newport",
+      "state": "NH",
+      "airport_name": "Parlin Field",
+      "icao": "K2B3",
+      "iata": "2B3",
+      "region": "US",
+      "services": "100LL self-serve 24 hours by credit card; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a954b1620700796e\""
+}

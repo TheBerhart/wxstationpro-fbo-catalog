@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFSO",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Border Air",
+      "phone": "(802) 868-2822",
+      "website": "https://borderair.com/",
+      "email": "Borderairltd@gmail.com",
+      "street_address": "629 Airport Rd, Swanton, VT 05488",
+      "hours": "Self-serve fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Highgate",
+      "state": "VT",
+      "airport_name": "Franklin County State Airport",
+      "icao": "KFSO",
+      "iata": "FSO",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24 hours; maintenance (major airframe/powerplant); hangars and tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"58e68ed9422e1a82\""
+}

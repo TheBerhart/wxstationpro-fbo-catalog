@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIJD",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Windham Air Services",
+      "phone": "860-548-9334",
+      "website": "https://ctairports.org/airports/windham/",
+      "email": null,
+      "street_address": "15 Airport Road, North Windham, CT 06256",
+      "hours": "Self-serve fuel",
+      "freq": null,
+      "plus_code": null,
+      "city": "Willimantic",
+      "state": "CT",
+      "airport_name": "Windham Airport",
+      "icao": "KIJD",
+      "iata": "IJD",
+      "region": "US",
+      "services": "100LL and Jet A (Jet A+ per NASR) self-serve by credit card",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"c2d045f2cdccf7d9\""
+}

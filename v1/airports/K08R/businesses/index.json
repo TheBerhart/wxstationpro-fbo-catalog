@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K08R",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Richmond Airport",
+      "phone": "401-783-1498",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Attended 0900-1700 (NASR); irregular, call ahead for fuel",
+      "freq": null,
+      "plus_code": null,
+      "city": "West Kingston",
+      "state": "RI",
+      "airport_name": "Richmond Airport",
+      "icao": "K08R",
+      "iata": "08R",
+      "region": "US",
+      "services": "100LL (call ahead; irregular hours per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"84c981d354d4f906\""
+}

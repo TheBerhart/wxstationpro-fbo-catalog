@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCNH",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Claremont Municipal Airport",
+      "phone": "603-542-5156",
+      "website": "https://www.claremontnh.com/municipal-airport",
+      "email": null,
+      "street_address": "448 Sullivan St, Claremont, NH 03743",
+      "hours": "Self-serve 24/7",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Claremont",
+      "state": "NH",
+      "airport_name": "Claremont Municipal Airport",
+      "icao": "KCNH",
+      "iata": "CNH",
+      "region": "US",
+      "services": "100LL self-serve 24/7 by credit card; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"851773cc6c0504cd\""
+}

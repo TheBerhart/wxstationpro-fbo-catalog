@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1B0",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Dexter Regional Airport",
+      "phone": null,
+      "website": "https://www.dextermaine.org/dexter-municipal-airport",
+      "email": null,
+      "street_address": "430 Airport Rd, Dexter, ME",
+      "hours": "Self-serve fuel 24/7 (credit card)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Dexter",
+      "state": "ME",
+      "airport_name": "Dexter Regional Airport",
+      "icao": "K1B0",
+      "iata": "1B0",
+      "region": "US",
+      "services": "100LL and 91-octane ethanol-free mogas (self-serve 24/7)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"7a8b60a606c01104\""
+}

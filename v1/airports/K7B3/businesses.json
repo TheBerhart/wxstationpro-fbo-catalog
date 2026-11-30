@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K7B3",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hampton Airfield",
+      "phone": "(603) 964-6749",
+      "website": "https://www.hamptonairfield.com/",
+      "email": null,
+      "street_address": "9A Lafayette Road, North Hampton, NH 03862",
+      "hours": "Self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "North Hampton",
+      "state": "NH",
+      "airport_name": "Hampton Airfield",
+      "icao": "K7B3",
+      "iata": "7B3",
+      "region": "US",
+      "services": "100LL and ethanol-free mogas; assisted and self-serve 24 hours by credit card",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4126ae8f1458b4cc\""
+}

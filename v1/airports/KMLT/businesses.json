@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMLT",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Millinocket Municipal Airport",
+      "phone": "207-723-6649",
+      "website": "https://millinocket.org/government/public-works/airport/",
+      "email": null,
+      "street_address": "16 Medway Rd, Millinocket, ME 04462",
+      "hours": "8 am-5 pm (or later) daily in summer; 8 am-5 pm Mon-Fri in winter; self-serve fuel 24 hr",
+      "freq": null,
+      "plus_code": null,
+      "city": "Millinocket",
+      "state": "ME",
+      "airport_name": "Millinocket Municipal Airport",
+      "icao": "KMLT",
+      "iata": "MLT",
+      "region": "US",
+      "services": "100LL (self-serve 24 hr); Jet A; aviation oils; pilot supplies; rental cars; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"419eac7dba0c127a\""
+}

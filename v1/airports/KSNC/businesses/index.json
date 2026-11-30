@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSNC",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Chester Charter",
+      "phone": "860-526-4321",
+      "website": "https://www.chester-charter.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Chester",
+      "state": "CT",
+      "airport_name": "Chester Airport",
+      "icao": "KSNC",
+      "iata": "SNC",
+      "region": "US",
+      "services": "100LL self-serve by credit card (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"9c55e16d4a56c102\""
+}

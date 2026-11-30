@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDDH",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Avid Aviation",
+      "phone": "(866) 649-5296",
+      "website": "https://avidaviationvt.com/",
+      "email": "info@avidaviationvt.com",
+      "street_address": "1563 Walloomsac Rd, Bennington, VT 05201",
+      "hours": "Self-serve fuel 24 hours; 24/7 on call",
+      "freq": null,
+      "plus_code": "87J8VQQ3+VC7",
+      "city": "Bennington",
+      "state": "VT",
+      "airport_name": "William H. Morse State Airport",
+      "icao": "KDDH",
+      "iata": "DDH",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24 hours; ramp, tie-downs, hangars, preheat; maintenance; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"20d8a86be839f64f\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIZG",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "White Mountain Regional Airport",
+      "phone": "207-935-4711",
+      "website": "https://whitemountainairport.com/",
+      "email": "info@whitemountainairport.com",
+      "street_address": "210 Lyman Drive, Fryeburg, ME 04037",
+      "hours": "Self-serve 100LL 24 hr; Jet A on request",
+      "freq": null,
+      "plus_code": null,
+      "city": "Fryeburg",
+      "state": "ME",
+      "airport_name": "White Mountain Regional Airport",
+      "icao": "KIZG",
+      "iata": "IZG",
+      "region": "US",
+      "services": "100LL (self-serve 24 hr); Jet A (full service on request); tie-downs; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"95583c03201d81fb\""
+}

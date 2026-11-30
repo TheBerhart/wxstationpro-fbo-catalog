@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K2B7",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Curtis Air",
+      "phone": "207-487-5213",
+      "website": "https://www.curtisair.com/",
+      "email": "fly@curtisair.com",
+      "street_address": "176 Harrison Street, Pittsfield, ME 04967",
+      "hours": "Mon-Fri 7:00 am-5:00 pm",
+      "freq": null,
+      "plus_code": "87PGQJFC+QXH",
+      "city": "Pittsfield",
+      "state": "ME",
+      "airport_name": "Pittsfield Municipal Airport",
+      "icao": "K2B7",
+      "iata": "2B7",
+      "region": "US",
+      "services": "100LL and Jet A (full service); maintenance; hangars; supplies",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"9407b2d6c2d61a51\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KWVL",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Waterville Regional Airport",
+      "phone": "207-861-8013",
+      "website": "https://www.waterville-me.gov/183/Airport",
+      "email": "airport@waterville-me.gov",
+      "street_address": "2 LaFleur Road, Waterville, ME 04901",
+      "hours": "Self-serve 100LL 24 hr; Jet A after hours on request",
+      "freq": null,
+      "plus_code": "87PGG8M9+CX4",
+      "city": "Waterville",
+      "state": "ME",
+      "airport_name": "Waterville Regional Airport",
+      "icao": "KWVL",
+      "iata": "WVL",
+      "region": "US",
+      "services": "100LL (self-serve 24 hr); Jet A+; Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"c907be573728f784\""
+}

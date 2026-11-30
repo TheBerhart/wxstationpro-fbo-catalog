@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMVM",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Machias Valley Airport",
+      "phone": "207-255-6621",
+      "website": "https://machiasme.gov/community/machias-valley-airport/",
+      "email": null,
+      "street_address": "52 Airport Road, Machias, ME 04654",
+      "hours": "Self-serve fuel 24 hr",
+      "freq": null,
+      "plus_code": null,
+      "city": "Machias",
+      "state": "ME",
+      "airport_name": "Machias Valley Airport",
+      "icao": "KMVM",
+      "iata": "MVM",
+      "region": "US",
+      "services": "100LL (self-serve 24 hr)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"cf64a89e7b4550d6\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4MB",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Moultonborough Airport",
+      "phone": "603-636-7310",
+      "website": null,
+      "email": null,
+      "street_address": "39 Airport Rd, Moultonborough, NH 03254",
+      "hours": "Self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Moultonborough",
+      "state": "NH",
+      "airport_name": "Moultonborough Airport",
+      "icao": "K4MB",
+      "iata": "4MB",
+      "region": "US",
+      "services": "100LL self-serve 24 hours by credit card; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b8c575f4782486b7\""
+}

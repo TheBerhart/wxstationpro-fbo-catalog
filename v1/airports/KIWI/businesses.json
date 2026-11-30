@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIWI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wiscasset Municipal Airport",
+      "phone": "207-882-5475",
+      "website": "https://www.wiscassetairport.com/",
+      "email": "airport@wiscasset.org",
+      "street_address": "96 Chewonki Neck Road, Wiscasset, ME 04578",
+      "hours": "Self-serve fuel 24 hr",
+      "freq": null,
+      "plus_code": "87MGX77Q+HQV",
+      "city": "Wiscasset",
+      "state": "ME",
+      "airport_name": "Wiscasset Municipal Airport",
+      "icao": "KIWI",
+      "iata": "IWI",
+      "region": "US",
+      "services": "100LL and Jet A (self-serve 24 hr); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"8dba7fa9fe7fc458\""
+}

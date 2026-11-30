@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBID",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "FlightLevel Aviation",
+      "phone": "401-466-5511",
+      "website": "https://www.flightlevelaviation.com/block-island-state-airport/",
+      "email": null,
+      "street_address": "1 Center Road, Block Island, RI 02807",
+      "hours": "Monday-Sunday 0700-1700; after-hours with prior arrangement",
+      "freq": null,
+      "plus_code": "87HC5C99+PW8",
+      "city": "Block Island",
+      "state": "RI",
+      "airport_name": "Block Island State Airport",
+      "icao": "KBID",
+      "iata": "BID",
+      "region": "US",
+      "services": "No fuel (none listed by RIAC, FlightLevel or NASR); aircraft marshalling; parking and tie-downs (up to Pilatus PC-12); passenger terminal and lounge; baggage handling",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"842f1b0141bac586\""
+}

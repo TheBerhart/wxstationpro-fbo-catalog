@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSFM",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Southern Maine Aviation",
+      "phone": "207-324-8919",
+      "website": "https://www.flyingsma.com/",
+      "email": "fly@flyingsma.com",
+      "street_address": "199 Airport Road, Sanford, ME 04073",
+      "hours": "7:00 am-5:00 pm daily; self-serve fuel 24 hr",
+      "freq": null,
+      "plus_code": "87MFC72Q+FQJ",
+      "city": "Sanford",
+      "state": "ME",
+      "airport_name": "Sanford Seacoast Regional Airport",
+      "icao": "KSFM",
+      "iata": "SFM",
+      "region": "US",
+      "services": "Jet A and 100LL (full service and self-serve); mogas (self-serve); Phillips 66; maintenance; corporate arrivals; GPU; oxygen",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"16d3b0d1dbb9828d\""
+}

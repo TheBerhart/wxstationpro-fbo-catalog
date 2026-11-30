@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KPWM",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:32:28.206Z",
-  "count": 1,
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 2,
   "businesses": [
+    {
+      "name": "MAC Jets",
+      "phone": "207-780-1811",
+      "website": "https://macairgroup.com/fbo-services",
+      "email": "info@macairgroup.com",
+      "street_address": null,
+      "hours": null,
+      "freq": "130.925",
+      "plus_code": null,
+      "city": "Portland",
+      "state": "ME",
+      "airport_name": "Portland International Jetport",
+      "icao": "KPWM",
+      "iata": "PWM",
+      "region": "US",
+      "services": "Fuel (Avfuel contract fuel); line service; maintenance (FAA repair station); charter; overnight hangar; catering; crew cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    },
     {
       "name": "Northeast Air",
       "phone": "(207) 774-6318",
@@ -29,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"dc88bc6e5d184f2b\""
+  "etag": "\"9060bab6683b711a\""
 }

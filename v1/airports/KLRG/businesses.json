@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLRG",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lincoln Regional Airport",
+      "phone": null,
+      "website": "https://www.lincolnmaine.org/departments/airport/",
+      "email": "airport.director@lincolnmaine.org",
+      "street_address": null,
+      "hours": "Self-serve fuel 24 hr (credit card)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Lincoln",
+      "state": "ME",
+      "airport_name": "Lincoln Regional Airport",
+      "icao": "KLRG",
+      "iata": "LRG",
+      "region": "US",
+      "services": "100LL (self-serve 24 hr)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"22de1472d5a2d68e\""
+}

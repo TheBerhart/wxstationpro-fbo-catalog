@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEFK",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lakeview Aviation",
+      "phone": "(802) 334-5001",
+      "website": "https://lakeviewaviation.com/",
+      "email": null,
+      "street_address": "2628 Airport Rd, Coventry, VT 05855",
+      "hours": "Self-serve fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Newport",
+      "state": "VT",
+      "airport_name": "Northeast Kingdom International Airport",
+      "icao": "KEFK",
+      "iata": "EFK",
+      "region": "US",
+      "services": "100LL and Jet A; 24-hour self-serve, truck when attended; maintenance; hangars; preheat; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"82f6d762061ee5b2\""
+}

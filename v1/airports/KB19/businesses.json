@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KB19",
+  "updated_at": "2026-03-24T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Biddeford Municipal Airport",
+      "phone": "207-282-1893",
+      "website": "https://www.biddefordmaine.org/2246/Municipal-Airport",
+      "email": "airportmanager@biddefordmaine.org",
+      "street_address": "88 Landry Street, Biddeford, ME 04005",
+      "hours": "Self-serve fuel 24 hr (NASR)",
+      "freq": null,
+      "plus_code": "87MFFG7G+P9G",
+      "city": "Biddeford",
+      "state": "ME",
+      "airport_name": "Biddeford Municipal Airport",
+      "icao": "KB19",
+      "iata": "B19",
+      "region": "US",
+      "services": "100LL (self-serve); Phillips 66; hangars; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-03-24"
+    }
+  ],
+  "etag": "\"8d3c5da3c000452a\""
+}

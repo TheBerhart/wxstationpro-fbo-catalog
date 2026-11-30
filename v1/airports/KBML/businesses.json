@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBML",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Berlin Regional Airport",
+      "phone": "603-449-2168",
+      "website": "https://www.berlinnh.gov/205/Berlin-Regional-Airport",
+      "email": null,
+      "street_address": "800 Eastside River Road, Milan, NH 03588",
+      "hours": "Attended 8:00 am-4:00 pm daily; 100LL self-serve 24 hours",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Berlin",
+      "state": "NH",
+      "airport_name": "Berlin Regional Airport",
+      "icao": "KBML",
+      "iata": "BML",
+      "region": "US",
+      "services": "100LL self-serve 24 hours by credit card; Jet A (per NASR); Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"61dd40565e7ec9f6\""
+}

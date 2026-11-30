@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4B8",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Interstate Aviation",
+      "phone": "(800) 573-5519",
+      "website": "https://interstateaviation.com/",
+      "email": "info@interstateaviation.com",
+      "street_address": "62 Johnson Ave, Plainville, CT 06062",
+      "hours": "8:00 am-6:00 pm daily",
+      "freq": "122.8",
+      "plus_code": "87H9M4VM+FFQ",
+      "city": "Plainville",
+      "state": "CT",
+      "airport_name": "Robertson Field",
+      "icao": "K4B8",
+      "iata": "4B8",
+      "region": "US",
+      "services": "Jet A with Prist and 100LL full service; Phillips 66; flight training; maintenance; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"564d858254f409ad\""
+}

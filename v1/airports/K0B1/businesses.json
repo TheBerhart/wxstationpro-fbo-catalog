@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0B1",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bethel Regional Airport",
+      "phone": "207-512-5552",
+      "website": "https://www.bethelregionalairport.com/",
+      "email": null,
+      "street_address": "113 North Road, Bethel, ME 04217",
+      "hours": "Self-serve fuel 24/7; unattended field",
+      "freq": null,
+      "plus_code": "87PFC5CV+J2H",
+      "city": "Bethel",
+      "state": "ME",
+      "airport_name": "Bethel Regional Airport",
+      "icao": "K0B1",
+      "iata": "0B1",
+      "region": "US",
+      "services": "100LL (self-serve 24/7); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"d9bcface7596b512\""
+}

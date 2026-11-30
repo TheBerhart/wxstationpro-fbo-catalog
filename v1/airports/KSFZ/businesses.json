@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSFZ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "FlightLevel Aviation",
+      "phone": "401-333-8503",
+      "website": "https://www.flightlevelaviation.com/north-central-state-airport-2/",
+      "email": null,
+      "street_address": "300 Jenckes Hill Road, Smithfield, RI 02917",
+      "hours": "Monday-Sunday 0700-1700; outside hours on request",
+      "freq": null,
+      "plus_code": null,
+      "city": "Smithfield",
+      "state": "RI",
+      "airport_name": "North Central State Airport",
+      "icao": "KSFZ",
+      "iata": "SFZ",
+      "region": "US",
+      "services": "100LL and Jet A full service; Titan contract fuel; heated hangar storage; deicing (Type 1); GPU; crew cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"290f22594cfe0391\""
+}

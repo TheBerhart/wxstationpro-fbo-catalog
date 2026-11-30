@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K5B9",
+  "updated_at": "2022-06-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Dean Memorial Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "North Haverhill",
+      "state": "NH",
+      "airport_name": "Dean Memorial Airport",
+      "icao": "K5B9",
+      "iata": "5B9",
+      "region": "US",
+      "services": "100LL (town fuel farm; NASR: available 24 hours)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2022-06-01"
+    }
+  ],
+  "etag": "\"6508c48e8ea2b658\""
+}

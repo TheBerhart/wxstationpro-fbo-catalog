@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOLD",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Old Town Municipal Airport",
+      "phone": "207-827-7175",
+      "website": "https://old-town.org/airport",
+      "email": "airport@old-town.org",
+      "street_address": "100 Airport Road, Old Town, ME 04468",
+      "hours": "Self-serve fuel 24 hr; office closed Sundays",
+      "freq": null,
+      "plus_code": null,
+      "city": "Old Town",
+      "state": "ME",
+      "airport_name": "Dewitt Field/Old Town Municipal Airport",
+      "icao": "KOLD",
+      "iata": "OLD",
+      "region": "US",
+      "services": "100LL and Jet A (self-serve 24 hr); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f1959b9c305594f5\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KVSF",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:39:17.115Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Springfield Aviation",
+      "phone": "(802) 886-2647",
+      "website": null,
+      "email": "springfield.aviation@gmail.com",
+      "street_address": "15 Airport Rd, North Springfield, VT 05150",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Springfield",
+      "state": "VT",
+      "airport_name": "Hartness State Airport",
+      "icao": "KVSF",
+      "iata": "VSF",
+      "region": "US",
+      "services": "100LL and Jet A, full and self-serve (per NASR); maintenance; aircraft rental; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e319f2cb9fb420c6\""
+}
