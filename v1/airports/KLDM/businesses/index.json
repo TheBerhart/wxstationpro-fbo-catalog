@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLDM",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mason County Airport",
+      "phone": "231-843-2049",
+      "website": "https://www.masoncounty.net/departments/airport.php",
+      "email": null,
+      "street_address": "5300 W. US-10, Ludington, MI 49431",
+      "hours": "Apr 16-Oct 15 9:00 am-5:00 pm daily; self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Ludington",
+      "state": "MI",
+      "airport_name": "Mason County Airport",
+      "icao": "KLDM",
+      "iata": "LDM",
+      "region": "US",
+      "services": "100LL and Jet A with additive (self-serve, major cards, Avfuel)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"647fb51a6191e404\""
+}

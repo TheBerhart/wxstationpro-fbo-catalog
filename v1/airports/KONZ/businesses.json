@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KONZ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Grosse Ile Municipal Airport",
+      "phone": "734-692-6424",
+      "website": "https://www.grosseileairport.com/",
+      "email": null,
+      "street_address": "9601 Groh Road, Grosse Ile, MI 48138",
+      "hours": "Mon-Fri 9:00 am-6:00 pm; self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Grosse Ile",
+      "state": "MI",
+      "airport_name": "Grosse Ile Municipal Airport",
+      "icao": "KONZ",
+      "iata": "ONZ",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66 (24-hour automated self-serve); hangars; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"1c44e46cdcbab2dd\""
+}

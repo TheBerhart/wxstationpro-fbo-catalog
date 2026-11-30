@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN98",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Boyne City Municipal Airport",
+      "phone": "231-582-6597",
+      "website": "https://www.boynecity.gov/services/airport.php",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Boyne City",
+      "state": "MI",
+      "airport_name": "Boyne City Municipal Airport",
+      "icao": "KN98",
+      "iata": "N98",
+      "region": "US",
+      "services": "100LL (24/7 self-serve); courtesy car; terminal with WiFi",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a5b713861635ddd2\""
+}

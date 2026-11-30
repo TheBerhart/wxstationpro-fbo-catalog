@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHYX",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Saginaw County H.W. Browne Airport",
+      "phone": "989-295-0675",
+      "website": "https://www.khyx.org/",
+      "email": null,
+      "street_address": "4821 Janes Rd., Saginaw, MI 48601",
+      "hours": "0730-1800 Mon-Fri, 0800-1530 Sat-Sun",
+      "freq": null,
+      "plus_code": null,
+      "city": "Saginaw",
+      "state": "MI",
+      "airport_name": "Saginaw County H.W. Browne Airport",
+      "icao": "KHYX",
+      "iata": "HYX",
+      "region": "US",
+      "services": "100LL and Jet A (Jet A full service on call); hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e648681964ef622b\""
+}

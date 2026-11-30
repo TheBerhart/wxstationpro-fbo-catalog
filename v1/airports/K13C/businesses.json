@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K13C",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "R. M. Aviation",
+      "phone": "989-352-7306",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "0800-dusk",
+      "freq": null,
+      "plus_code": null,
+      "city": "Lakeview",
+      "state": "MI",
+      "airport_name": "Lakeview Airport-Griffith Field",
+      "icao": "K13C",
+      "iata": "13C",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"726707f5fed62aa8\""
+}

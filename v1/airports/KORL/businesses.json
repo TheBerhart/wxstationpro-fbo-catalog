@@ -3,7 +3,7 @@
   "airport_ident": "KORL",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:14:34.423Z",
+  "generated_at": "2026-11-30T20:32:28.206Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"166db8cf831e8ba0\""
+  "etag": "\"5285209840b72dfa\""
 }

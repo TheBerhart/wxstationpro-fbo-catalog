@@ -3,7 +3,7 @@
   "airport_ident": "KPNA",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:14:34.423Z",
+  "generated_at": "2026-11-30T20:32:28.206Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"bf2b524a873bb7aa\""
+  "etag": "\"dfc607ddd7994927\""
 }

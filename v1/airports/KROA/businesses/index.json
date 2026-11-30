@@ -3,7 +3,7 @@
   "airport_ident": "KROA",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:14:34.423Z",
+  "generated_at": "2026-11-30T20:32:28.206Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"5dc3e9bb9e20d9b5\""
+  "etag": "\"133702d003c4e499\""
 }

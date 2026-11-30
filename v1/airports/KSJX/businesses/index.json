@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSJX",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fresh Air Aviation",
+      "phone": "231-448-2089",
+      "website": "https://freshairaviation.net/",
+      "email": null,
+      "street_address": null,
+      "hours": "0800-1700",
+      "freq": null,
+      "plus_code": null,
+      "city": "Beaver Island",
+      "state": "MI",
+      "airport_name": "Beaver Island Township Airport",
+      "icao": "KSJX",
+      "iata": "SJX",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e2e0772e87f756ee\""
+}

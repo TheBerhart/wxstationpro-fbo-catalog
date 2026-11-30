@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGOV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Crawford County Air Terminal",
+      "phone": null,
+      "website": "https://crawfordco.org/offices-departments/airport-terminal/",
+      "email": null,
+      "street_address": null,
+      "hours": "Unmanned",
+      "freq": null,
+      "plus_code": "86PQM7RH+8H6",
+      "city": "Grayling",
+      "state": "MI",
+      "airport_name": "Grayling Army Airfield",
+      "icao": "KGOV",
+      "iata": "GOV",
+      "region": "US",
+      "services": "100LL and Jet A; tie-downs; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b33aa759f56984f7\""
+}

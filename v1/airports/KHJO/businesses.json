@@ -3,7 +3,7 @@
   "airport_ident": "KHJO",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:14:34.423Z",
+  "generated_at": "2026-11-30T20:32:28.206Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"2ee8dcae8a1f4c18\""
+  "etag": "\"2a6406c8d998cd04\""
 }

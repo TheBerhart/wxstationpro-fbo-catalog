@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGLR",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gaylord Regional Airport",
+      "phone": "989-732-4218",
+      "website": "https://www.otsegocountymi.gov/159/Airport---Gaylord-Regional",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": "86QQ2885+J7H",
+      "city": "Gaylord",
+      "state": "MI",
+      "airport_name": "Gaylord Regional Airport",
+      "icao": "KGLR",
+      "iata": "GLR",
+      "region": "US",
+      "services": "100LL and Jet A; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"9a26b3f719166171\""
+}

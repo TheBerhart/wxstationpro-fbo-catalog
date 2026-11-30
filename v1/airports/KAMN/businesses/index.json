@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAMN",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Three Point Aviation",
+      "phone": "989-463-5500",
+      "website": "https://www.threepointaviation.com/?page_id=8",
+      "email": null,
+      "street_address": null,
+      "hours": "Terminal 8:30 am-8:30 pm daily; self-serve fuel 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Alma",
+      "state": "MI",
+      "airport_name": "Gratiot Community Airport",
+      "icao": "KAMN",
+      "iata": "AMN",
+      "region": "US",
+      "services": "100LL and Jet A with Prist (24/7 self-serve, credit card); courtesy car; hangars; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"84ba0aa11f456bbf\""
+}

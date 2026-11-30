@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K83D",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Great Lakes Air, Inc.",
+      "phone": "906-643-7165",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Dawn-dusk",
+      "freq": null,
+      "plus_code": null,
+      "city": "St. Ignace",
+      "state": "MI",
+      "airport_name": "Mackinac County Airport",
+      "icao": "K83D",
+      "iata": "83D",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f561102ea8b8f4dc\""
+}

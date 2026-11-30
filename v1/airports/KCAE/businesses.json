@@ -3,7 +3,7 @@
   "airport_ident": "KCAE",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:14:34.423Z",
+  "generated_at": "2026-11-30T20:32:28.206Z",
   "count": 3,
   "businesses": [
     {
@@ -73,5 +73,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"31b1ea0e1bcf8c65\""
+  "etag": "\"b352317a2f48fb0c\""
 }

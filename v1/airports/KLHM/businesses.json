@@ -3,7 +3,7 @@
   "airport_ident": "KLHM",
   "updated_at": "2026-11-09T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:14:34.423Z",
+  "generated_at": "2026-11-30T20:32:28.206Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-09"
     }
   ],
-  "etag": "\"9c1937b9ad643144\""
+  "etag": "\"696dcd11e7400555\""
 }

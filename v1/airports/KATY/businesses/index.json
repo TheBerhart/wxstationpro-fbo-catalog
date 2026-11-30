@@ -3,7 +3,7 @@
   "airport_ident": "KATY",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:14:34.423Z",
+  "generated_at": "2026-11-30T20:32:28.206Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"55fc9ea1f4d0235c\""
+  "etag": "\"06aea692e0ef7358\""
 }

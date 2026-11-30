@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPZQ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Presque Isle County Airport",
+      "phone": null,
+      "website": "https://presqueislecounty.org/airport/",
+      "email": null,
+      "street_address": null,
+      "hours": "Unattended; fuel on call",
+      "freq": null,
+      "plus_code": "86QRC54H+7P2",
+      "city": "Rogers City",
+      "state": "MI",
+      "airport_name": "Presque Isle County Airport",
+      "icao": "KPZQ",
+      "iata": "PZQ",
+      "region": "US",
+      "services": "100LL (full service, on call); courtesy car; terminal with WiFi",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"6d70f76b5e5bd5d0\""
+}

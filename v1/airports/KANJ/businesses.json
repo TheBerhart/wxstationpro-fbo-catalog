@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KANJ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sanderson Field",
+      "phone": "906-632-5734",
+      "website": "https://www.sandersonfield.com/fbo",
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Sun 8:00 am-5:00 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Sault Ste. Marie",
+      "state": "MI",
+      "airport_name": "Sault Ste. Marie Municipal Airport-Sanderson Field",
+      "icao": "KANJ",
+      "iata": "ANJ",
+      "region": "US",
+      "services": "100LL and Jet A (city-operated FBO)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b661d4a8aedbcd25\""
+}

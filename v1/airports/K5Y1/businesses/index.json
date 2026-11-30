@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K5Y1",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Albert J. Lindberg Airport",
+      "phone": "906-484-2672",
+      "website": "https://clarktwpmi.gov/a-j-lindberg-airport/",
+      "email": null,
+      "street_address": null,
+      "hours": "Unattended",
+      "freq": null,
+      "plus_code": null,
+      "city": "Hessel",
+      "state": "MI",
+      "airport_name": "Albert J. Lindberg Airport",
+      "icao": "K5Y1",
+      "iata": "5Y1",
+      "region": "US",
+      "services": "100LL (township-managed; monthly fuel accounts available)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"49c1338315858d4c\""
+}

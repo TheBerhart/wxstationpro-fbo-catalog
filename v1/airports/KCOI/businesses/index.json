@@ -3,7 +3,7 @@
   "airport_ident": "KCOI",
   "updated_at": "2026-11-27T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:14:34.423Z",
+  "generated_at": "2026-11-30T20:32:28.206Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-27"
     }
   ],
-  "etag": "\"4ab2f987de1479a6\""
+  "etag": "\"6ac13a798b3499f4\""
 }

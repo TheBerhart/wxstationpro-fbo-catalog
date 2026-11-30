@@ -3,7 +3,7 @@
   "airport_ident": "KSKF",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:14:34.423Z",
+  "generated_at": "2026-11-30T20:32:28.206Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"2e6fd132a2246d17\""
+  "etag": "\"b983e46fe31eed19\""
 }

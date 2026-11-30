@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMNM",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Menominee Regional Airport",
+      "phone": "906-863-8408",
+      "website": "https://www.menomineecountymi.gov/departments/menominee-regional-airport/",
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Fri 8:00 am-4:00 pm; fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Menominee",
+      "state": "MI",
+      "airport_name": "Menominee-Marinette Twin County Airport",
+      "icao": "KMNM",
+      "iata": "MNM",
+      "region": "US",
+      "services": "100LL and Jet A; Titan (24-hour pump service); GPU; courtesy car; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"8efaac39eacb70ed\""
+}

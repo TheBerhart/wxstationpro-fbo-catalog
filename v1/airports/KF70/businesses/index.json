@@ -3,7 +3,7 @@
   "airport_ident": "KF70",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:14:34.423Z",
+  "generated_at": "2026-11-30T20:32:28.206Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"42c48ddb71b38a27\""
+  "etag": "\"0535d35be9e14b0d\""
 }

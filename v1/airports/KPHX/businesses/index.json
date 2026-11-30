@@ -3,7 +3,7 @@
   "airport_ident": "KPHX",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:14:34.423Z",
+  "generated_at": "2026-11-30T20:32:28.206Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"bee3f2d088e5203f\""
+  "etag": "\"f2c6b5f02c57d302\""
 }

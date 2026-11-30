@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDUH",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Suburban Aviation",
+      "phone": "734-856-6103",
+      "website": "https://suburbanaviation.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "0800-1700",
+      "freq": null,
+      "plus_code": null,
+      "city": "Lambertville",
+      "state": "MI",
+      "airport_name": "Toledo Suburban Airport",
+      "icao": "KDUH",
+      "iata": "DUH",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b28865999b25ff72\""
+}

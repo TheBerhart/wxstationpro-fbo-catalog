@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3GM",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Grand Haven Memorial Airpark",
+      "phone": "616-842-4430",
+      "website": "https://grandhaven.org/departments/airport/",
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Fri 9:00 am-5:00 pm; self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Grand Haven",
+      "state": "MI",
+      "airport_name": "Grand Haven Memorial Airpark",
+      "icao": "K3GM",
+      "iata": "3GM",
+      "region": "US",
+      "services": "100LL and Jet A (24/7 self-serve)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f9cf7a63923e108e\""
+}

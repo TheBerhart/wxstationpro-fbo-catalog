@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFKS",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Frankfort Dow Memorial Field",
+      "phone": "(231) 352-9118",
+      "website": "https://frankfortdowmemorial.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve",
+      "freq": null,
+      "plus_code": null,
+      "city": "Frankfort",
+      "state": "MI",
+      "airport_name": "Frankfort Dow Memorial Field",
+      "icao": "KFKS",
+      "iata": "FKS",
+      "region": "US",
+      "services": "100LL (self-serve; no jet fuel)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"033ac85cd870f19d\""
+}

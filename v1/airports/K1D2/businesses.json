@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1D2",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Canton-Plymouth-Mettetal Airport",
+      "phone": "734-459-0012",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Fri 0700-1600",
+      "freq": null,
+      "plus_code": null,
+      "city": "Plymouth",
+      "state": "MI",
+      "airport_name": "Canton-Plymouth-Mettetal Airport",
+      "icao": "K1D2",
+      "iata": "1D2",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"bb2499fea4cd88f2\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K9G2",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Linden Airport Services",
+      "phone": "248-872-8297",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Irregular",
+      "freq": null,
+      "plus_code": null,
+      "city": "Linden",
+      "state": "MI",
+      "airport_name": "Price's Airport",
+      "icao": "K9G2",
+      "iata": "9G2",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"7537157b47b2375e\""
+}

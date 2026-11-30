@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCFS",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tuscola Area Airport",
+      "phone": "989-670-2441",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Irregular",
+      "freq": null,
+      "plus_code": null,
+      "city": "Caro",
+      "state": "MI",
+      "airport_name": "Tuscola Area Airport",
+      "icao": "KCFS",
+      "iata": "CFS",
+      "region": "US",
+      "services": "100LL and Jet A (self-serve, credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"8f0fc7b82c3a528a\""
+}

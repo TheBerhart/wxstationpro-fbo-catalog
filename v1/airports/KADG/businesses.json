@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KADG",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lenawee County Airport",
+      "phone": "517-265-8993",
+      "website": "https://www.lenawee.mi.us/425/Airport",
+      "email": null,
+      "street_address": "2667 W. Cadmus Rd, Adrian, MI 49221",
+      "hours": "Days; weekends and major holidays by prior arrangement; self-serve 100LL 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Adrian",
+      "state": "MI",
+      "airport_name": "Lenawee County Airport",
+      "icao": "KADG",
+      "iata": "ADG",
+      "region": "US",
+      "services": "100LL (24-hour self-serve, credit card) and full service; Jet A; pilot supplies; lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2964798cac2b9e80\""
+}

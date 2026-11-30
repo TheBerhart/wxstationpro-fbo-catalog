@@ -3,7 +3,7 @@
   "airport_ident": "KTOP",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:14:34.423Z",
+  "generated_at": "2026-11-30T20:32:28.206Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"8a35be5f1fd01bee\""
+  "etag": "\"1602d0e4792b7069\""
 }

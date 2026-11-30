@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGDW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gladwin Zettel Memorial Airport",
+      "phone": "989-426-4201",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "0900-1700",
+      "freq": null,
+      "plus_code": null,
+      "city": "Gladwin",
+      "state": "MI",
+      "airport_name": "Gladwin Zettel Memorial Airport",
+      "icao": "KGDW",
+      "iata": "GDW",
+      "region": "US",
+      "services": "100LL (24-hour self-serve, credit card); Jet A (full service in regular hours)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2b56161486b09766\""
+}

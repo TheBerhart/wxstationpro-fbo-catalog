@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIKW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jack Barstow Airport",
+      "phone": "989-835-3231",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Fri 0800-1800, Sat-Sun 0800-1600",
+      "freq": null,
+      "plus_code": "86MQMP6Q+59P",
+      "city": "Midland",
+      "state": "MI",
+      "airport_name": "Jack Barstow Airport",
+      "icao": "KIKW",
+      "iata": "IKW",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"399a3aaef37ff622\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIWD",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gogebic-Iron County Airport",
+      "phone": "906-932-3121",
+      "website": "https://flyfromironwood.com/fbo/",
+      "email": null,
+      "street_address": "E5560 Airport Rd, Ironwood, MI 49938",
+      "hours": "5:00 am-9:00 pm daily",
+      "freq": null,
+      "plus_code": null,
+      "city": "Ironwood",
+      "state": "MI",
+      "airport_name": "Gogebic-Iron County Airport",
+      "icao": "KIWD",
+      "iata": "IWD",
+      "region": "US",
+      "services": "100LL and Jet A with additive; Titan; heated hangar; courtesy car; conference room",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e7ce2668d6b259b7\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K57D",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ray Community Airport",
+      "phone": "586-749-9558",
+      "website": "https://go2ray.us/",
+      "email": null,
+      "street_address": null,
+      "hours": "Unattended; self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Ray",
+      "state": "MI",
+      "airport_name": "Ray Community Airport",
+      "icao": "K57D",
+      "iata": "57D",
+      "region": "US",
+      "services": "100LL (24-hour self-serve; card reader in terminal)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"8fcdb0226be405c7\""
+}

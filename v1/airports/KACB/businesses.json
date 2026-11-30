@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KACB",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Antrim County Airport",
+      "phone": "231-533-8524",
+      "website": "https://www.antrimcountymi.gov/departments___services_/airport/index.php",
+      "email": null,
+      "street_address": null,
+      "hours": "7:00 am-5:00 pm daily",
+      "freq": null,
+      "plus_code": null,
+      "city": "Bellaire",
+      "state": "MI",
+      "airport_name": "Antrim County Airport",
+      "icao": "KACB",
+      "iata": "ACB",
+      "region": "US",
+      "services": "100LL and Jet A (full service); hangars; tie-downs; rental cars; conference rooms",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"884a98a6bad86f2c\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KY31",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "West Branch Community Airport",
+      "phone": "989-329-8594",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Fri 0800-1700",
+      "freq": null,
+      "plus_code": null,
+      "city": "West Branch",
+      "state": "MI",
+      "airport_name": "West Branch Community Airport",
+      "icao": "KY31",
+      "iata": "Y31",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e179cca35d8a0c22\""
+}

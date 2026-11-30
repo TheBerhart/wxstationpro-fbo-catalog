@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRMY",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Brooks Field Airport",
+      "phone": "269-213-6746",
+      "website": "https://www.cityofmarshall.com/161/Brooks-Field-Airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Marshall",
+      "state": "MI",
+      "airport_name": "Brooks Field",
+      "icao": "KRMY",
+      "iata": "RMY",
+      "region": "US",
+      "services": "100LL and UL94 (24/7 self-serve)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"0c5ea9557bdfef3c\""
+}

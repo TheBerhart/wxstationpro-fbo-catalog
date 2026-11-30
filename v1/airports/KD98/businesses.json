@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KD98",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "JDS Pump-N-Go",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Fri 0800-1600",
+      "freq": null,
+      "plus_code": null,
+      "city": "Romeo",
+      "state": "MI",
+      "airport_name": "Romeo State Airport",
+      "icao": "KD98",
+      "iata": "D98",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"10d2ae885c3fc887\""
+}

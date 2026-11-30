@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMOP",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mount Pleasant Municipal Airport",
+      "phone": "989-779-5475",
+      "website": "https://www.mt-pleasant.org/departments/airport/index.php",
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Fri 8:00 am-4:30 pm; self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Mount Pleasant",
+      "state": "MI",
+      "airport_name": "Mount Pleasant Municipal Airport",
+      "icao": "KMOP",
+      "iata": "MOP",
+      "region": "US",
+      "services": "100LL and Jet A with FSII (24-hour credit-card self-serve); GPU; tug",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2b4a8f218f1459e5\""
+}

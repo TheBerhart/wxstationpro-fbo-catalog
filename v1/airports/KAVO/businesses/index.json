@@ -3,7 +3,7 @@
   "airport_ident": "KAVO",
   "updated_at": "2026-09-18T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:14:34.423Z",
+  "generated_at": "2026-11-30T20:32:28.206Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-18"
     }
   ],
-  "etag": "\"5f0ccd47cde47fac\""
+  "etag": "\"ed937e1b2f39d60a\""
 }

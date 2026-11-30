@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHTL",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Roscommon County-Blodgett Memorial Airport",
+      "phone": null,
+      "website": "https://www.roscommoncounty.net/158/Airport",
+      "email": null,
+      "street_address": null,
+      "hours": "0900-1700; self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Houghton Lake",
+      "state": "MI",
+      "airport_name": "Roscommon County-Blodgett Memorial Airport",
+      "icao": "KHTL",
+      "iata": "HTL",
+      "region": "US",
+      "services": "100LL (24-hour self-serve, credit card); Jet A listed on county page",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"dba7f26a8eb5ed28\""
+}

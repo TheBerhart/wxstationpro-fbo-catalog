@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOSC",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Phoenix Flight Services",
+      "phone": "989-739-8486",
+      "website": "https://www.fly-pfs.com/",
+      "email": null,
+      "street_address": "4073 E Van Ettan, Oscoda, MI 48750",
+      "hours": "Mon-Fri 8:00 am-5:00 pm; self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Oscoda",
+      "state": "MI",
+      "airport_name": "Oscoda-Wurtsmith Airport",
+      "icao": "KOSC",
+      "iata": "OSC",
+      "region": "US",
+      "services": "100LL and Jet A (full and self service, 24/7); maintenance; flight training; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"d4d0c2328377239f\""
+}

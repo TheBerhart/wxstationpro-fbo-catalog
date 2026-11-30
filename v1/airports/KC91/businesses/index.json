@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC91",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:32:28.206Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Dowagiac Municipal Airport",
+      "phone": "269-591-0054",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Dowagiac",
+      "state": "MI",
+      "airport_name": "Dowagiac Municipal Airport",
+      "icao": "KC91",
+      "iata": "C91",
+      "region": "US",
+      "services": "100LL (24-hour self-serve)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ab6748e079e66f11\""
+}
