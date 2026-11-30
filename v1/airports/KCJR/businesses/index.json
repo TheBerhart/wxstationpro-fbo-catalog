@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCJR",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Culpeper Regional Airport",
+      "phone": "(540) 825-8280",
+      "website": "https://culpeperairport.com/services/",
+      "email": "airport@culpepercounty.gov",
+      "street_address": "12517 Beverly Ford Rd, Brandy Station, VA 22714",
+      "hours": "Fueling 8:00 am-6:00 pm daily",
+      "freq": null,
+      "plus_code": null,
+      "city": "Brandy Station",
+      "state": "VA",
+      "airport_name": "Culpeper Regional Airport",
+      "icao": "KCJR",
+      "iata": "CJR",
+      "region": "US",
+      "services": "100LL and Jet A (Avfuel, two refueler trucks); courtesy car; passenger shuttle; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"7640c51e19d39626\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRMN",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Stafford Regional Airport",
+      "phone": "(540) 288-3838",
+      "website": "https://staffordairport.com/",
+      "email": null,
+      "street_address": "95 Aviation Way, Fredericksburg, VA 22406",
+      "hours": "FBO daily 8:00 am-6:00 pm",
+      "freq": null,
+      "plus_code": "87C49HW2+V2Q",
+      "city": "Fredericksburg",
+      "state": "VA",
+      "airport_name": "Washington Executive/Stafford Regional Airport",
+      "icao": "KRMN",
+      "iata": "RMN",
+      "region": "US",
+      "services": "100LL (full service); Jet A (full service); Titan; government contract fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"08358ceb0d024a0b\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOKV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Winchester Regional Airport",
+      "phone": "(540) 662-5786",
+      "website": "https://www.flyokv.com/pilot-resources/airfield-information",
+      "email": null,
+      "street_address": "491 Airport Rd, Winchester, VA 22602",
+      "hours": "Attended 0600-2200 Monday-Friday, 0600-2000 weekends; self-serve 100LL 24/7",
+      "freq": "122.975",
+      "plus_code": null,
+      "city": "Winchester",
+      "state": "VA",
+      "airport_name": "Winchester Regional Airport",
+      "icao": "KOKV",
+      "iata": "OKV",
+      "region": "US",
+      "services": "100LL (self-serve 24/7 and full service); Jet A (full service); Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2f6a6d52c4ee96a0\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOMH",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Orange County Airport",
+      "phone": "(540) 672-2158",
+      "website": "https://orangecountyva.gov/150/Airport",
+      "email": null,
+      "street_address": "11275 Aviation Way, Orange, VA 22960",
+      "hours": "Office 8:00 am-5:00 pm daily; self-service fuel 24/7",
+      "freq": "122.800",
+      "plus_code": null,
+      "city": "Orange",
+      "state": "VA",
+      "airport_name": "Orange County Airport",
+      "icao": "KOMH",
+      "iata": "OMH",
+      "region": "US",
+      "services": "Jet A and 100LL (self-service 24/7; assistance during business hours); pilot lounge; conference room",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"dcb6859c0c6af1e0\""
+}

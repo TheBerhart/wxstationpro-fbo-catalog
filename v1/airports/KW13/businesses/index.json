@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KW13",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Eagle's Nest Flight Services",
+      "phone": "540-943-4447",
+      "website": "https://eaglesnestfbo.weebly.com/fbo-services.html",
+      "email": "flightservices@eaglesnest.aero",
+      "street_address": "249 Aero Drive, Waynesboro, VA 22980",
+      "hours": "Fuel 0800-1700, 365 days a year",
+      "freq": null,
+      "plus_code": null,
+      "city": "Waynesboro",
+      "state": "VA",
+      "airport_name": "Eagle's Nest Airport",
+      "icao": "KW13",
+      "iata": "W13",
+      "region": "US",
+      "services": "100LL (during working hours; after hours on request); pilot lounge; courtesy vehicle; maintenance; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"9bb053fd0b6274d0\""
+}

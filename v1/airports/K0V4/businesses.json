@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0V4",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Freedom Aviation",
+      "phone": null,
+      "website": "https://www.campbellcountyva.gov/1031/Brookneal-Campbell-County-Airport",
+      "email": null,
+      "street_address": "133 Runway Rd, Gladys, VA 24554",
+      "hours": "Self-service",
+      "freq": null,
+      "plus_code": null,
+      "city": "Brookneal",
+      "state": "VA",
+      "airport_name": "Brookneal-Campbell County Airport",
+      "icao": "K0V4",
+      "iata": "0V4",
+      "region": "US",
+      "services": "100LL (self-service)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"0c00112c4294a2f3\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KW75",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hummel Field Airport",
+      "phone": "804-758-0538",
+      "website": "https://www.co.middlesex.va.us/285/Hummel-Field-Airport",
+      "email": null,
+      "street_address": "310 Plainview Road, Topping, VA 23169",
+      "hours": "Terminal 8:00 am-4:00 pm daily",
+      "freq": null,
+      "plus_code": null,
+      "city": "Topping",
+      "state": "VA",
+      "airport_name": "Hummel Field",
+      "icao": "KW75",
+      "iata": "W75",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"527a1c3d0fd1c71b\""
+}

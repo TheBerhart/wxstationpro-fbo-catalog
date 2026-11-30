@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KW96",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "New Kent County Airport",
+      "phone": "(804) 932-3984",
+      "website": "https://www.newkent-va.us/177/Airport",
+      "email": null,
+      "street_address": "6901 Terminal Road, Quinton, VA 23141",
+      "hours": "0800-1700; 100LL 24/7",
+      "freq": "122.8",
+      "plus_code": "8794GV2F+MCM",
+      "city": "Quinton",
+      "state": "VA",
+      "airport_name": "New Kent County Airport",
+      "icao": "KW96",
+      "iata": "W96",
+      "region": "US",
+      "services": "100LL (24/7, credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"218bfec2e1268cf0\""
+}

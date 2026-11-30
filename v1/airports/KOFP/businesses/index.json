@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOFP",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "HOVA Flight Services",
+      "phone": "(804) 798-6500",
+      "website": "https://www.hovaflightservices.com/",
+      "email": "customerservice@hovafs.com",
+      "street_address": "9500 Sliding Hill Rd, Ashland, VA 23005",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Ashland",
+      "state": "VA",
+      "airport_name": "Hanover County Municipal Airport",
+      "icao": "KOFP",
+      "iata": "OFP",
+      "region": "US",
+      "services": "Fuel; line service; hangar storage; transient parking; maintenance; avionics; crew car; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"592d1a4d0f45f26c\""
+}

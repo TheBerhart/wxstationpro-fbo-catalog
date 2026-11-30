@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMKJ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mountain Empire Airport",
+      "phone": "(276) 783-8805",
+      "website": "https://mtnempireairport.com/index.html",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Marion",
+      "state": "VA",
+      "airport_name": "Mountain Empire Airport",
+      "icao": "KMKJ",
+      "iata": "MKJ",
+      "region": "US",
+      "services": "100LL and Jet A (full service); terminal lounge; conference room",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"1e9b6e19f80e269c\""
+}

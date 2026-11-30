@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLNP",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lonesome Pine Airport",
+      "phone": "(276) 328-5300",
+      "website": "https://lonesomepineairport.com/",
+      "email": null,
+      "street_address": "6225 Airport Road, Wise, VA 24293",
+      "hours": "Monday-Saturday 9:00 am-6:00 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Wise",
+      "state": "VA",
+      "airport_name": "Lonesome Pine Airport",
+      "icao": "KLNP",
+      "iata": "LNP",
+      "region": "US",
+      "services": "100LL; Jet A+",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"67ea1c4b7e10d250\""
+}

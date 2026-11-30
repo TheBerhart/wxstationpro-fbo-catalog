@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBCB",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Virginia Tech Montgomery Executive Airport",
+      "phone": "540-231-4444",
+      "website": "https://vtmea.com/our-services-and-fees/",
+      "email": null,
+      "street_address": "1601 Research Center Drive, Blacksburg, VA 24060",
+      "hours": null,
+      "freq": null,
+      "plus_code": "869X6H4R+CCQ",
+      "city": "Blacksburg",
+      "state": "VA",
+      "airport_name": "Virginia Tech/Montgomery Executive Airport",
+      "icao": "KBCB",
+      "iata": "BCB",
+      "region": "US",
+      "services": "100LL and Jet A with FSII (full service only); GPU; battery cart; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4c85e63e0064ed22\""
+}

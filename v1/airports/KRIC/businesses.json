@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KRIC",
-  "updated_at": "2026-09-10T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-03T17:32:32.931Z",
-  "count": 1,
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Million Air Richmond",
@@ -27,7 +27,29 @@
       "confidence": "high",
       "source": "operator_website",
       "source_updated_at": "2026-09-10"
+    },
+    {
+      "name": "Richmond Jet Center",
+      "phone": "804-226-7200",
+      "website": "https://www.ricjet.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "Fueling 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Richmond",
+      "state": "VA",
+      "airport_name": "Richmond International Airport",
+      "icao": "KRIC",
+      "iata": "RIC",
+      "region": "US",
+      "services": "100LL (full service); Jet A (full service); hangars; parts; maintenance; aircraft parking; rental cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"655333909b74fa2b\""
+  "etag": "\"02156ba52250ddca\""
 }

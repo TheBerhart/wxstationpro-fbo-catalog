@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFVX",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Farmville Regional Airport",
+      "phone": "434-392-5686",
+      "website": "https://www.farmvilleva.com/166/Farmville-Regional-Airport",
+      "email": null,
+      "street_address": "130 Wedgewood Drive, Farmville, VA 23901",
+      "hours": "Fuel 24 hours, 7 days",
+      "freq": null,
+      "plus_code": "87939H47+364",
+      "city": "Farmville",
+      "state": "VA",
+      "airport_name": "Farmville Regional Airport",
+      "icao": "KFVX",
+      "iata": "FVX",
+      "region": "US",
+      "services": "100LL (24/7, pay at the pump); courtesy transportation; pilot lounge; conference room",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"c36618f9f86f1f31\""
+}

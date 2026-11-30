@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KPHF",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-03T17:32:32.931Z",
-  "count": 1,
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Atlantic Aviation Newport News",
@@ -27,7 +27,29 @@
       "confidence": "high",
       "source": "operator_website",
       "source_updated_at": "2026-10-20"
+    },
+    {
+      "name": "Rick Aviation",
+      "phone": "757-874-6415",
+      "website": "https://www.rickaviation.com/",
+      "email": "fbo@rickaviation.com",
+      "street_address": "902-D Bland Blvd, Newport News, VA 23602",
+      "hours": "7 days a week, 6:00 am-midnight",
+      "freq": null,
+      "plus_code": null,
+      "city": "Newport News",
+      "state": "VA",
+      "airport_name": "Newport News/Williamsburg International Airport",
+      "icao": "KPHF",
+      "iata": "PHF",
+      "region": "US",
+      "services": "Jet A; 100LL; maintenance (Part 145); flight school (Part 141)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"e0750523c666d4d3\""
+  "etag": "\"28ae73539c15dd82\""
 }

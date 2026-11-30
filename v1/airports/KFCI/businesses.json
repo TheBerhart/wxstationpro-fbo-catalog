@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFCI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:30:15.969Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Vantage Aviation",
+      "phone": "804.271.7793",
+      "website": "https://vantageair.com/fbo/richmond-executive-chesterfield-county-airport-fci/",
+      "email": "fci@vantageair.com",
+      "street_address": "7511 Airfield Dr, Richmond, VA 23237",
+      "hours": "6:00 am-9:00 pm",
+      "freq": "123.05",
+      "plus_code": "8794CF4H+XGF",
+      "city": "Richmond",
+      "state": "VA",
+      "airport_name": "Richmond Executive-Chesterfield County Airport",
+      "icao": "KFCI",
+      "iata": "FCI",
+      "region": "US",
+      "services": "Jet A; 100LL; hangars; tie-downs; GPU; crew cars; rental cars; maintenance (Part 145); charter; flight school",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"5624ece1893df958\""
+}
