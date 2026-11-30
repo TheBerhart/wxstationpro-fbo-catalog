@@ -3,7 +3,7 @@
   "airport_ident": "KCPR",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:39:20.781Z",
+  "generated_at": "2026-11-30T19:13:08.471Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"d9cb0f7e5bc79bdb\""
+  "etag": "\"d25cbc7d2e0477ed\""
 }

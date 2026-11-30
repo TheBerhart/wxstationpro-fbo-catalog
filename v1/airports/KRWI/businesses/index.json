@@ -3,7 +3,7 @@
   "airport_ident": "KRWI",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:39:20.781Z",
+  "generated_at": "2026-11-30T19:13:08.471Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"4e3ad9b53c45f3bf\""
+  "etag": "\"a2d4e1b3697a4e7b\""
 }

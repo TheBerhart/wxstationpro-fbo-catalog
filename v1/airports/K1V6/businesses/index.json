@@ -3,7 +3,7 @@
   "airport_ident": "K1V6",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:39:20.781Z",
+  "generated_at": "2026-11-30T19:13:08.471Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"d433c91f936f2e96\""
+  "etag": "\"b3924ec9038a02a2\""
 }

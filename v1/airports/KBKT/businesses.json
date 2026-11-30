@@ -3,7 +3,7 @@
   "airport_ident": "KBKT",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:39:20.781Z",
+  "generated_at": "2026-11-30T19:13:08.471Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"f390568af7935fb0\""
+  "etag": "\"a612a36b53cdf5b0\""
 }

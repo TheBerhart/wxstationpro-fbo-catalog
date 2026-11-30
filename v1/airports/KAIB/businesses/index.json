@@ -3,7 +3,7 @@
   "airport_ident": "KAIB",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:39:20.781Z",
+  "generated_at": "2026-11-30T19:13:08.471Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"18cfd0add2e4c346\""
+  "etag": "\"f2e5fd9bffe2a3df\""
 }

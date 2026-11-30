@@ -3,7 +3,7 @@
   "airport_ident": "KMVY",
   "updated_at": "2026-11-24T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:39:20.781Z",
+  "generated_at": "2026-11-30T19:13:08.471Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-24"
     }
   ],
-  "etag": "\"fd3edcfaf39273b2\""
+  "etag": "\"0bd6d77d9010b97b\""
 }

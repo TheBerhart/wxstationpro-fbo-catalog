@@ -3,7 +3,7 @@
   "airport_ident": "KHYA",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:39:20.781Z",
+  "generated_at": "2026-11-30T19:13:08.471Z",
   "count": 3,
   "businesses": [
     {
@@ -36,7 +36,7 @@
       "street_address": "125 Mary Dunn Way, Hyannis, MA 02601",
       "hours": "24/7",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "87HFMP7C+QQM",
       "city": "Hyannis",
       "state": "MA",
       "airport_name": "Cape Cod Gateway Airport",
@@ -73,5 +73,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"b6254938bfe2984e\""
+  "etag": "\"10407228539e173d\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KRIC",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:39:20.781Z",
+  "generated_at": "2026-11-30T19:13:08.471Z",
   "count": 2,
   "businesses": [
     {
@@ -36,7 +36,7 @@
       "street_address": null,
       "hours": "Fueling 24 hours",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "8794GM9C+5FH",
       "city": "Richmond",
       "state": "VA",
       "airport_name": "Richmond International Airport",
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"3c2b19fe525b9da4\""
+  "etag": "\"1b04997cc7eef8a3\""
 }

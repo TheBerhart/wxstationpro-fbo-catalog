@@ -3,7 +3,7 @@
   "airport_ident": "KTVC",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:39:20.781Z",
+  "generated_at": "2026-11-30T19:13:08.471Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"bac2737e2a62adf8\""
+  "etag": "\"ac04f8df19400eb7\""
 }

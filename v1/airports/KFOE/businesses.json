@@ -3,7 +3,7 @@
   "airport_ident": "KFOE",
   "updated_at": "2026-09-10T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:39:20.781Z",
+  "generated_at": "2026-11-30T19:13:08.471Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-10"
     }
   ],
-  "etag": "\"7ba12fd7c555d2f0\""
+  "etag": "\"feb52f1ff184dea7\""
 }

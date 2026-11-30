@@ -3,7 +3,7 @@
   "airport_ident": "KEAU",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:39:20.781Z",
+  "generated_at": "2026-11-30T19:13:08.471Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"2b52c48a4baa2303\""
+  "etag": "\"ae6ff6b5ef03c93b\""
 }
