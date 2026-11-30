@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOBI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Woodbine Municipal Airport",
+      "phone": "609-861-1300",
+      "website": "https://www.woodbine-airport.online/",
+      "email": null,
+      "street_address": "660 Henry Decinque Blvd, Woodbine, NJ 08270",
+      "hours": null,
+      "freq": "123.05",
+      "plus_code": null,
+      "city": "Woodbine",
+      "state": "NJ",
+      "airport_name": "Woodbine Municipal Airport",
+      "icao": "KOBI",
+      "iata": "OBI",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"89eaaba51be395dc\""
+}

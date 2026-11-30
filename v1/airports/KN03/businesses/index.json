@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN03",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cortland County Airport",
+      "phone": "607-745-5872",
+      "website": "https://www.cortlandcountyny.gov/261/Airport",
+      "email": null,
+      "street_address": "922 Route 222, Cortland, NY 13045",
+      "hours": "Self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Cortland",
+      "state": "NY",
+      "airport_name": "Cortland County Airport-Chase Field",
+      "icao": "KN03",
+      "iata": "N03",
+      "region": "US",
+      "services": "100LL self-service 24 hours (credit card); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"1333b0da0b758e4a\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KFRR",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:32:28.206Z",
+  "generated_at": "2026-11-30T20:53:04.611Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"feeb2c7a3e870078\""
+  "etag": "\"333efe782751deb0\""
 }

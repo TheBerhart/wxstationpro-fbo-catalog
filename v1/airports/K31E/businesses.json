@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K31E",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Eagles Nest Airport",
+      "phone": "609-296-1229",
+      "website": "https://eaglesnestairport.com/",
+      "email": null,
+      "street_address": "100 Airport Rd, West Creek, NJ 08092",
+      "hours": "Self-serve 24/7",
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "West Creek",
+      "state": "NJ",
+      "airport_name": "Eagles Nest Airport",
+      "icao": "K31E",
+      "iata": "31E",
+      "region": "US",
+      "services": "100LL self-serve 24/7; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ea92a24ca0a93da9\""
+}

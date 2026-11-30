@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KELZ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wellsville Municipal Airport",
+      "phone": "(585) 593-3350",
+      "website": "https://www.wellsvilleairport.com/fuel.php",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Wellsville",
+      "state": "NY",
+      "airport_name": "Wellsville Municipal Airport/Tarantine Field",
+      "icao": "KELZ",
+      "iata": "ELZ",
+      "region": "US",
+      "services": "Avgas 100LL and Jet A with additive; self-serve; Shell",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b41c8dd4f2cf495a\""
+}

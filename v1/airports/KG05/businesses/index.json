@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KG05",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Finleyville Airport",
+      "phone": "724-348-7202",
+      "website": "https://finleyvilleairport.com/",
+      "email": null,
+      "street_address": "196 Airport Road, Finleyville, PA 15332",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Finleyville",
+      "state": "PA",
+      "airport_name": "Finleyville Airpark",
+      "icao": "KG05",
+      "iata": "G05",
+      "region": "US",
+      "services": "100LL self-serve (card reader); flight instruction; hangars; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"fea6b0966056420d\""
+}

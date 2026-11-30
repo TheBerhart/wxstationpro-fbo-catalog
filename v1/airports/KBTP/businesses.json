@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBTP",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "AirQuest Aviation",
+      "phone": "724-586-6023",
+      "website": "https://www.airquestaviation.com/",
+      "email": null,
+      "street_address": "485 Airport Road, Butler, PA 16002",
+      "hours": null,
+      "freq": null,
+      "plus_code": "87G2Q2HW+8PW",
+      "city": "Butler",
+      "state": "PA",
+      "airport_name": "Pittsburgh-Butler Regional Airport",
+      "icao": "KBTP",
+      "iata": "BTP",
+      "region": "US",
+      "services": "100LL and Jet A full service; Prist; maintenance; charter; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"79f0efc596bf6c35\""
+}

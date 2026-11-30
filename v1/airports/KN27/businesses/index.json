@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN27",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bradford County Airport",
+      "phone": "570-265-4900",
+      "website": "https://bradfordcountyairport.com/",
+      "email": null,
+      "street_address": "415 Airport Rd, Towanda, PA 18848",
+      "hours": "Self-serve 24 hr",
+      "freq": null,
+      "plus_code": null,
+      "city": "Towanda",
+      "state": "PA",
+      "airport_name": "Bradford County Airport",
+      "icao": "KN27",
+      "iata": "N27",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24 hr; courtesy cars; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"33217f8230ab2dd4\""
+}

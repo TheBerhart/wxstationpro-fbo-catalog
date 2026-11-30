@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN72",
+  "updated_at": "2020-02-15T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Warwick Municipal Airport",
+      "phone": null,
+      "website": "https://www.warwickairport.com/airport-services",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Warwick",
+      "state": "NY",
+      "airport_name": "Warwick Municipal Airport",
+      "icao": "KN72",
+      "iata": "N72",
+      "region": "US",
+      "services": "100LL self-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2020-02-15"
+    }
+  ],
+  "etag": "\"f256f7aa174d75dc\""
+}

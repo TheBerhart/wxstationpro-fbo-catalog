@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KWAY",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Greene County Airport",
+      "phone": "724-852-5323",
+      "website": "https://www.co.greene.pa.us/airport",
+      "email": null,
+      "street_address": "417 Roy E Furman Hwy, Waynesburg, PA 15370",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Waynesburg",
+      "state": "PA",
+      "airport_name": "Greene County Airport",
+      "icao": "KWAY",
+      "iata": "WAY",
+      "region": "US",
+      "services": "100LL self-serve (credit card); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"6dc131976379bff5\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCXY",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Skyport Aviation",
+      "phone": "717-525-9999",
+      "website": "https://www.flycxy.com/skyport/",
+      "email": null,
+      "street_address": "112 Airport Road, New Cumberland, PA 17070",
+      "hours": "Mon-Fri 6 am-10 pm; Sat-Sun 7 am-9 pm; after hours on request",
+      "freq": null,
+      "plus_code": null,
+      "city": "New Cumberland",
+      "state": "PA",
+      "airport_name": "Capital City Airport",
+      "icao": "KCXY",
+      "iata": "CXY",
+      "region": "US",
+      "services": "100LL and Jet A (World Fuel); deicing; hangars; GPU; catering; rental and crew cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a29cc96d2dfadf3e\""
+}

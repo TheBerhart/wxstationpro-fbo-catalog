@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K7N1",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Costa Air Service",
+      "phone": "607-962-0053",
+      "website": "https://www.costaairservice.com/",
+      "email": null,
+      "street_address": "10 Costa Drive, Painted Post, NY 14870",
+      "hours": null,
+      "freq": null,
+      "plus_code": "87J45VHJ+4F6",
+      "city": "Corning",
+      "state": "NY",
+      "airport_name": "Corning-Painted Post Airport",
+      "icao": "K7N1",
+      "iata": "7N1",
+      "region": "US",
+      "services": "100LL and Jet A self-service; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b439f61226a35a0a\""
+}

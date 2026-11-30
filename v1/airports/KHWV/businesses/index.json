@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHWV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "The Northeast Aviation",
+      "phone": null,
+      "website": "https://www.thenortheastaviation.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Shirley",
+      "state": "NY",
+      "airport_name": "Brookhaven Calabro Airport",
+      "icao": "KHWV",
+      "iata": "HWV",
+      "region": "US",
+      "services": "Jet A and 100LL full service; 100LL self-serve 24 hours; hot fueling; Titan; hangar",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"c6a5a14bd4b02d62\""
+}

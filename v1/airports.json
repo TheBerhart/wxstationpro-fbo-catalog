@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T20:39:17.115Z",
+  "updated_at": "2026-11-30T20:53:04.611Z",
   "source": "thin-seed",
-  "airport_count": 1150,
+  "airport_count": 1277,
   "airports": [
     {
       "ident": "6N5",
@@ -15,6 +15,11 @@
       "path": "/v1/airports/K00C/businesses"
     },
     {
+      "ident": "K00N",
+      "count": 1,
+      "path": "/v1/airports/K00N/businesses"
+    },
+    {
       "ident": "K01J",
       "count": 1,
       "path": "/v1/airports/K01J/businesses"
@@ -23,6 +28,11 @@
       "ident": "K08C",
       "count": 1,
       "path": "/v1/airports/K08C/businesses"
+    },
+    {
+      "ident": "K08N",
+      "count": 1,
+      "path": "/v1/airports/K08N/businesses"
     },
     {
       "ident": "K08R",
@@ -43,6 +53,11 @@
       "ident": "K0B7",
       "count": 1,
       "path": "/v1/airports/K0B7/businesses"
+    },
+    {
+      "ident": "K0G7",
+      "count": 1,
+      "path": "/v1/airports/K0G7/businesses"
     },
     {
       "ident": "K0Q9",
@@ -70,9 +85,19 @@
       "path": "/v1/airports/K0W3/businesses"
     },
     {
+      "ident": "K12N",
+      "count": 1,
+      "path": "/v1/airports/K12N/businesses"
+    },
+    {
       "ident": "K13C",
       "count": 1,
       "path": "/v1/airports/K13C/businesses"
+    },
+    {
+      "ident": "K17N",
+      "count": 1,
+      "path": "/v1/airports/K17N/businesses"
     },
     {
       "ident": "K18V",
@@ -80,9 +105,19 @@
       "path": "/v1/airports/K18V/businesses"
     },
     {
+      "ident": "K19N",
+      "count": 1,
+      "path": "/v1/airports/K19N/businesses"
+    },
+    {
       "ident": "K1B0",
       "count": 1,
       "path": "/v1/airports/K1B0/businesses"
+    },
+    {
+      "ident": "K1B1",
+      "count": 1,
+      "path": "/v1/airports/K1B1/businesses"
     },
     {
       "ident": "K1B2",
@@ -105,6 +140,11 @@
       "path": "/v1/airports/K1M8/businesses"
     },
     {
+      "ident": "K1N7",
+      "count": 1,
+      "path": "/v1/airports/K1N7/businesses"
+    },
+    {
       "ident": "K1O5",
       "count": 1,
       "path": "/v1/airports/K1O5/businesses"
@@ -120,9 +160,19 @@
       "path": "/v1/airports/K1V8/businesses"
     },
     {
+      "ident": "K20N",
+      "count": 1,
+      "path": "/v1/airports/K20N/businesses"
+    },
+    {
       "ident": "K20V",
       "count": 1,
       "path": "/v1/airports/K20V/businesses"
+    },
+    {
+      "ident": "K22N",
+      "count": 1,
+      "path": "/v1/airports/K22N/businesses"
     },
     {
       "ident": "K24C",
@@ -135,9 +185,24 @@
       "path": "/v1/airports/K24J/businesses"
     },
     {
+      "ident": "K26N",
+      "count": 1,
+      "path": "/v1/airports/K26N/businesses"
+    },
+    {
       "ident": "K28J",
       "count": 1,
       "path": "/v1/airports/K28J/businesses"
+    },
+    {
+      "ident": "K28N",
+      "count": 1,
+      "path": "/v1/airports/K28N/businesses"
+    },
+    {
+      "ident": "K29D",
+      "count": 1,
+      "path": "/v1/airports/K29D/businesses"
     },
     {
       "ident": "K2B1",
@@ -160,6 +225,11 @@
       "path": "/v1/airports/K2G4/businesses"
     },
     {
+      "ident": "K2G9",
+      "count": 1,
+      "path": "/v1/airports/K2G9/businesses"
+    },
+    {
       "ident": "K2IS",
       "count": 1,
       "path": "/v1/airports/K2IS/businesses"
@@ -168,6 +238,11 @@
       "ident": "K2J9",
       "count": 1,
       "path": "/v1/airports/K2J9/businesses"
+    },
+    {
+      "ident": "K2N5",
+      "count": 1,
+      "path": "/v1/airports/K2N5/businesses"
     },
     {
       "ident": "K2O3",
@@ -195,6 +270,11 @@
       "path": "/v1/airports/K2W5/businesses"
     },
     {
+      "ident": "K31E",
+      "count": 1,
+      "path": "/v1/airports/K31E/businesses"
+    },
+    {
       "ident": "K33N",
       "count": 1,
       "path": "/v1/airports/K33N/businesses"
@@ -208,6 +288,11 @@
       "ident": "K35D",
       "count": 1,
       "path": "/v1/airports/K35D/businesses"
+    },
+    {
+      "ident": "K39N",
+      "count": 1,
+      "path": "/v1/airports/K39N/businesses"
     },
     {
       "ident": "K3B0",
@@ -240,6 +325,11 @@
       "path": "/v1/airports/K3JC/businesses"
     },
     {
+      "ident": "K3N6",
+      "count": 1,
+      "path": "/v1/airports/K3N6/businesses"
+    },
+    {
       "ident": "K3TE",
       "count": 1,
       "path": "/v1/airports/K3TE/businesses"
@@ -260,6 +350,16 @@
       "path": "/v1/airports/K42J/businesses"
     },
     {
+      "ident": "K44N",
+      "count": 1,
+      "path": "/v1/airports/K44N/businesses"
+    },
+    {
+      "ident": "K47N",
+      "count": 1,
+      "path": "/v1/airports/K47N/businesses"
+    },
+    {
       "ident": "K48D",
       "count": 1,
       "path": "/v1/airports/K48D/businesses"
@@ -268,6 +368,16 @@
       "ident": "K48X",
       "count": 1,
       "path": "/v1/airports/K48X/businesses"
+    },
+    {
+      "ident": "K4B0",
+      "count": 1,
+      "path": "/v1/airports/K4B0/businesses"
+    },
+    {
+      "ident": "K4B6",
+      "count": 1,
+      "path": "/v1/airports/K4B6/businesses"
     },
     {
       "ident": "K4B8",
@@ -285,9 +395,24 @@
       "path": "/v1/airports/K4D0/businesses"
     },
     {
+      "ident": "K4G1",
+      "count": 1,
+      "path": "/v1/airports/K4G1/businesses"
+    },
+    {
+      "ident": "K4G2",
+      "count": 1,
+      "path": "/v1/airports/K4G2/businesses"
+    },
+    {
       "ident": "K4MB",
       "count": 1,
       "path": "/v1/airports/K4MB/businesses"
+    },
+    {
+      "ident": "K4N1",
+      "count": 1,
+      "path": "/v1/airports/K4N1/businesses"
     },
     {
       "ident": "K4V0",
@@ -320,9 +445,19 @@
       "path": "/v1/airports/K58M/businesses"
     },
     {
+      "ident": "K58N",
+      "count": 1,
+      "path": "/v1/airports/K58N/businesses"
+    },
+    {
       "ident": "K59B",
       "count": 1,
       "path": "/v1/airports/K59B/businesses"
+    },
+    {
+      "ident": "K5B2",
+      "count": 1,
+      "path": "/v1/airports/K5B2/businesses"
     },
     {
       "ident": "K5B6",
@@ -333,6 +468,11 @@
       "ident": "K5B9",
       "count": 1,
       "path": "/v1/airports/K5B9/businesses"
+    },
+    {
+      "ident": "K5G0",
+      "count": 1,
+      "path": "/v1/airports/K5G0/businesses"
     },
     {
       "ident": "K5Y1",
@@ -355,6 +495,11 @@
       "path": "/v1/airports/K63B/businesses"
     },
     {
+      "ident": "K69N",
+      "count": 1,
+      "path": "/v1/airports/K69N/businesses"
+    },
+    {
       "ident": "K6B0",
       "count": 1,
       "path": "/v1/airports/K6B0/businesses"
@@ -363,6 +508,11 @@
       "ident": "K6B6",
       "count": 1,
       "path": "/v1/airports/K6B6/businesses"
+    },
+    {
+      "ident": "K6B9",
+      "count": 1,
+      "path": "/v1/airports/K6B9/businesses"
     },
     {
       "ident": "K6D6",
@@ -375,6 +525,11 @@
       "path": "/v1/airports/K6D9/businesses"
     },
     {
+      "ident": "K6P7",
+      "count": 1,
+      "path": "/v1/airports/K6P7/businesses"
+    },
+    {
       "ident": "K76F",
       "count": 1,
       "path": "/v1/airports/K76F/businesses"
@@ -383,6 +538,11 @@
       "ident": "K76G",
       "count": 1,
       "path": "/v1/airports/K76G/businesses"
+    },
+    {
+      "ident": "K76N",
+      "count": 1,
+      "path": "/v1/airports/K76N/businesses"
     },
     {
       "ident": "K77G",
@@ -410,6 +570,16 @@
       "path": "/v1/airports/K7B9/businesses"
     },
     {
+      "ident": "K7G0",
+      "count": 1,
+      "path": "/v1/airports/K7G0/businesses"
+    },
+    {
+      "ident": "K7N1",
+      "count": 1,
+      "path": "/v1/airports/K7N1/businesses"
+    },
+    {
       "ident": "K7V2",
       "count": 1,
       "path": "/v1/airports/K7V2/businesses"
@@ -430,6 +600,11 @@
       "path": "/v1/airports/K8D4/businesses"
     },
     {
+      "ident": "K8G2",
+      "count": 1,
+      "path": "/v1/airports/K8G2/businesses"
+    },
+    {
       "ident": "K8V7",
       "count": 1,
       "path": "/v1/airports/K8V7/businesses"
@@ -445,6 +620,11 @@
       "path": "/v1/airports/K9A0/businesses"
     },
     {
+      "ident": "K9D4",
+      "count": 1,
+      "path": "/v1/airports/K9D4/businesses"
+    },
+    {
       "ident": "K9D9",
       "count": 1,
       "path": "/v1/airports/K9D9/businesses"
@@ -453,6 +633,26 @@
       "ident": "K9G2",
       "count": 1,
       "path": "/v1/airports/K9G2/businesses"
+    },
+    {
+      "ident": "K9G3",
+      "count": 1,
+      "path": "/v1/airports/K9G3/businesses"
+    },
+    {
+      "ident": "K9G8",
+      "count": 1,
+      "path": "/v1/airports/K9G8/businesses"
+    },
+    {
+      "ident": "K9N1",
+      "count": 1,
+      "path": "/v1/airports/K9N1/businesses"
+    },
+    {
+      "ident": "K9N3",
+      "count": 1,
+      "path": "/v1/airports/K9N3/businesses"
     },
     {
       "ident": "KA30",
@@ -550,6 +750,11 @@
       "path": "/v1/airports/KAEX/businesses"
     },
     {
+      "ident": "KAFJ",
+      "count": 1,
+      "path": "/v1/airports/KAFJ/businesses"
+    },
+    {
       "ident": "KAFN",
       "count": 1,
       "path": "/v1/airports/KAFN/businesses"
@@ -561,7 +766,7 @@
     },
     {
       "ident": "KAGC",
-      "count": 1,
+      "count": 2,
       "path": "/v1/airports/KAGC/businesses"
     },
     {
@@ -815,6 +1020,11 @@
       "path": "/v1/airports/KAXN/businesses"
     },
     {
+      "ident": "KAXQ",
+      "count": 1,
+      "path": "/v1/airports/KAXQ/businesses"
+    },
+    {
       "ident": "KAZO",
       "count": 2,
       "path": "/v1/airports/KAZO/businesses"
@@ -1025,6 +1235,11 @@
       "path": "/v1/airports/KBLI/businesses"
     },
     {
+      "ident": "KBLM",
+      "count": 1,
+      "path": "/v1/airports/KBLM/businesses"
+    },
+    {
       "ident": "KBLV",
       "count": 1,
       "path": "/v1/airports/KBLV/businesses"
@@ -1090,6 +1305,11 @@
       "path": "/v1/airports/KBQK/businesses"
     },
     {
+      "ident": "KBQR",
+      "count": 1,
+      "path": "/v1/airports/KBQR/businesses"
+    },
+    {
       "ident": "KBRD",
       "count": 1,
       "path": "/v1/airports/KBRD/businesses"
@@ -1120,6 +1340,11 @@
       "path": "/v1/airports/KBTM/businesses"
     },
     {
+      "ident": "KBTP",
+      "count": 1,
+      "path": "/v1/airports/KBTP/businesses"
+    },
+    {
       "ident": "KBTR",
       "count": 3,
       "path": "/v1/airports/KBTR/businesses"
@@ -1141,7 +1366,7 @@
     },
     {
       "ident": "KBVI",
-      "count": 1,
+      "count": 2,
       "path": "/v1/airports/KBVI/businesses"
     },
     {
@@ -1368,6 +1593,11 @@
       "ident": "KCKB",
       "count": 1,
       "path": "/v1/airports/KCKB/businesses"
+    },
+    {
+      "ident": "KCKZ",
+      "count": 1,
+      "path": "/v1/airports/KCKZ/businesses"
     },
     {
       "ident": "KCLE",
@@ -1600,9 +1830,19 @@
       "path": "/v1/airports/KCXP/businesses"
     },
     {
+      "ident": "KCXY",
+      "count": 1,
+      "path": "/v1/airports/KCXY/businesses"
+    },
+    {
       "ident": "KCYS",
       "count": 1,
       "path": "/v1/airports/KCYS/businesses"
+    },
+    {
+      "ident": "KCZG",
+      "count": 1,
+      "path": "/v1/airports/KCZG/businesses"
     },
     {
       "ident": "KD95",
@@ -1710,6 +1950,11 @@
       "path": "/v1/airports/KDJT/businesses"
     },
     {
+      "ident": "KDKK",
+      "count": 1,
+      "path": "/v1/airports/KDKK/businesses"
+    },
+    {
       "ident": "KDLH",
       "count": 2,
       "path": "/v1/airports/KDLH/businesses"
@@ -1763,6 +2008,11 @@
       "ident": "KDSM",
       "count": 2,
       "path": "/v1/airports/KDSM/businesses"
+    },
+    {
+      "ident": "KDSV",
+      "count": 1,
+      "path": "/v1/airports/KDSV/businesses"
     },
     {
       "ident": "KDTO",
@@ -1823,6 +2073,11 @@
       "ident": "KDXR",
       "count": 2,
       "path": "/v1/airports/KDXR/businesses"
+    },
+    {
+      "ident": "KDYL",
+      "count": 1,
+      "path": "/v1/airports/KDYL/businesses"
     },
     {
       "ident": "KE16",
@@ -1936,7 +2191,7 @@
     },
     {
       "ident": "KELM",
-      "count": 1,
+      "count": 2,
       "path": "/v1/airports/KELM/businesses"
     },
     {
@@ -1958,6 +2213,11 @@
       "ident": "KELY",
       "count": 1,
       "path": "/v1/airports/KELY/businesses"
+    },
+    {
+      "ident": "KELZ",
+      "count": 1,
+      "path": "/v1/airports/KELZ/businesses"
     },
     {
       "ident": "KEMT",
@@ -2130,6 +2390,11 @@
       "path": "/v1/airports/KFHU/businesses"
     },
     {
+      "ident": "KFIG",
+      "count": 1,
+      "path": "/v1/airports/KFIG/businesses"
+    },
+    {
       "ident": "KFIN",
       "count": 1,
       "path": "/v1/airports/KFIN/businesses"
@@ -2138,6 +2403,11 @@
       "ident": "KFIT",
       "count": 1,
       "path": "/v1/airports/KFIT/businesses"
+    },
+    {
+      "ident": "KFKL",
+      "count": 1,
+      "path": "/v1/airports/KFKL/businesses"
     },
     {
       "ident": "KFKS",
@@ -2280,6 +2550,16 @@
       "path": "/v1/airports/KFWA/businesses"
     },
     {
+      "ident": "KFWN",
+      "count": 1,
+      "path": "/v1/airports/KFWN/businesses"
+    },
+    {
+      "ident": "KFWQ",
+      "count": 1,
+      "path": "/v1/airports/KFWQ/businesses"
+    },
+    {
       "ident": "KFWS",
       "count": 1,
       "path": "/v1/airports/KFWS/businesses"
@@ -2293,6 +2573,16 @@
       "ident": "KFYV",
       "count": 1,
       "path": "/v1/airports/KFYV/businesses"
+    },
+    {
+      "ident": "KFZY",
+      "count": 1,
+      "path": "/v1/airports/KFZY/businesses"
+    },
+    {
+      "ident": "KG05",
+      "count": 1,
+      "path": "/v1/airports/KG05/businesses"
     },
     {
       "ident": "KGAD",
@@ -2383,6 +2673,11 @@
       "ident": "KGJT",
       "count": 1,
       "path": "/v1/airports/KGJT/businesses"
+    },
+    {
+      "ident": "KGKJ",
+      "count": 1,
+      "path": "/v1/airports/KGKJ/businesses"
     },
     {
       "ident": "KGLD",
@@ -2503,6 +2798,11 @@
       "ident": "KGUY",
       "count": 1,
       "path": "/v1/airports/KGUY/businesses"
+    },
+    {
+      "ident": "KGVQ",
+      "count": 1,
+      "path": "/v1/airports/KGVQ/businesses"
     },
     {
       "ident": "KGWS",
@@ -2650,6 +2950,11 @@
       "path": "/v1/airports/KHMT/businesses"
     },
     {
+      "ident": "KHMZ",
+      "count": 1,
+      "path": "/v1/airports/KHMZ/businesses"
+    },
+    {
       "ident": "KHNL",
       "count": 1,
       "path": "/v1/airports/KHNL/businesses"
@@ -2710,6 +3015,11 @@
       "path": "/v1/airports/KHSV/businesses"
     },
     {
+      "ident": "KHTF",
+      "count": 1,
+      "path": "/v1/airports/KHTF/businesses"
+    },
+    {
       "ident": "KHTL",
       "count": 1,
       "path": "/v1/airports/KHTL/businesses"
@@ -2750,6 +3060,11 @@
       "path": "/v1/airports/KHWO/businesses"
     },
     {
+      "ident": "KHWV",
+      "count": 1,
+      "path": "/v1/airports/KHWV/businesses"
+    },
+    {
       "ident": "KHWY",
       "count": 1,
       "path": "/v1/airports/KHWY/businesses"
@@ -2778,6 +3093,11 @@
       "ident": "KHYX",
       "count": 1,
       "path": "/v1/airports/KHYX/businesses"
+    },
+    {
+      "ident": "KHZL",
+      "count": 1,
+      "path": "/v1/airports/KHZL/businesses"
     },
     {
       "ident": "KHZY",
@@ -2813,6 +3133,11 @@
       "ident": "KIDA",
       "count": 1,
       "path": "/v1/airports/KIDA/businesses"
+    },
+    {
+      "ident": "KIDI",
+      "count": 1,
+      "path": "/v1/airports/KIDI/businesses"
     },
     {
       "ident": "KIFP",
@@ -2921,7 +3246,7 @@
     },
     {
       "ident": "KISP",
-      "count": 1,
+      "count": 2,
       "path": "/v1/airports/KISP/businesses"
     },
     {
@@ -2943,6 +3268,11 @@
       "ident": "KITR",
       "count": 1,
       "path": "/v1/airports/KITR/businesses"
+    },
+    {
+      "ident": "KIUA",
+      "count": 1,
+      "path": "/v1/airports/KIUA/businesses"
     },
     {
       "ident": "KIWA",
@@ -3045,6 +3375,11 @@
       "path": "/v1/airports/KJNX/businesses"
     },
     {
+      "ident": "KJPX",
+      "count": 1,
+      "path": "/v1/airports/KJPX/businesses"
+    },
+    {
       "ident": "KJQF",
       "count": 1,
       "path": "/v1/airports/KJQF/businesses"
@@ -3083,6 +3418,11 @@
       "ident": "KJZI",
       "count": 1,
       "path": "/v1/airports/KJZI/businesses"
+    },
+    {
+      "ident": "KK09",
+      "count": 1,
+      "path": "/v1/airports/KK09/businesses"
     },
     {
       "ident": "KKLS",
@@ -3215,6 +3555,11 @@
       "path": "/v1/airports/KLCQ/businesses"
     },
     {
+      "ident": "KLDJ",
+      "count": 1,
+      "path": "/v1/airports/KLDJ/businesses"
+    },
+    {
       "ident": "KLDM",
       "count": 1,
       "path": "/v1/airports/KLDM/businesses"
@@ -3270,6 +3615,11 @@
       "path": "/v1/airports/KLHM/businesses"
     },
     {
+      "ident": "KLHV",
+      "count": 1,
+      "path": "/v1/airports/KLHV/businesses"
+    },
+    {
       "ident": "KLHX",
       "count": 1,
       "path": "/v1/airports/KLHX/businesses"
@@ -3288,6 +3638,11 @@
       "ident": "KLIT",
       "count": 2,
       "path": "/v1/airports/KLIT/businesses"
+    },
+    {
+      "ident": "KLKP",
+      "count": 1,
+      "path": "/v1/airports/KLKP/businesses"
     },
     {
       "ident": "KLLR",
@@ -3333,6 +3688,11 @@
       "ident": "KLOL",
       "count": 1,
       "path": "/v1/airports/KLOL/businesses"
+    },
+    {
+      "ident": "KLOM",
+      "count": 1,
+      "path": "/v1/airports/KLOM/businesses"
     },
     {
       "ident": "KLOU",
@@ -3458,6 +3818,11 @@
       "ident": "KMAI",
       "count": 1,
       "path": "/v1/airports/KMAI/businesses"
+    },
+    {
+      "ident": "KMAL",
+      "count": 1,
+      "path": "/v1/airports/KMAL/businesses"
     },
     {
       "ident": "KMBL",
@@ -3610,6 +3975,11 @@
       "path": "/v1/airports/KMIV/businesses"
     },
     {
+      "ident": "KMJX",
+      "count": 1,
+      "path": "/v1/airports/KMJX/businesses"
+    },
+    {
       "ident": "KMKC",
       "count": 2,
       "path": "/v1/airports/KMKC/businesses"
@@ -3720,6 +4090,11 @@
       "path": "/v1/airports/KMPI/businesses"
     },
     {
+      "ident": "KMPO",
+      "count": 1,
+      "path": "/v1/airports/KMPO/businesses"
+    },
+    {
       "ident": "KMPV",
       "count": 1,
       "path": "/v1/airports/KMPV/businesses"
@@ -3768,6 +4143,11 @@
       "ident": "KMSS",
       "count": 1,
       "path": "/v1/airports/KMSS/businesses"
+    },
+    {
+      "ident": "KMSV",
+      "count": 1,
+      "path": "/v1/airports/KMSV/businesses"
     },
     {
       "ident": "KMSY",
@@ -3855,6 +4235,126 @@
       "path": "/v1/airports/KMYV/businesses"
     },
     {
+      "ident": "KN03",
+      "count": 1,
+      "path": "/v1/airports/KN03/businesses"
+    },
+    {
+      "ident": "KN05",
+      "count": 1,
+      "path": "/v1/airports/KN05/businesses"
+    },
+    {
+      "ident": "KN07",
+      "count": 1,
+      "path": "/v1/airports/KN07/businesses"
+    },
+    {
+      "ident": "KN12",
+      "count": 1,
+      "path": "/v1/airports/KN12/businesses"
+    },
+    {
+      "ident": "KN13",
+      "count": 1,
+      "path": "/v1/airports/KN13/businesses"
+    },
+    {
+      "ident": "KN14",
+      "count": 1,
+      "path": "/v1/airports/KN14/businesses"
+    },
+    {
+      "ident": "KN27",
+      "count": 1,
+      "path": "/v1/airports/KN27/businesses"
+    },
+    {
+      "ident": "KN30",
+      "count": 1,
+      "path": "/v1/airports/KN30/businesses"
+    },
+    {
+      "ident": "KN35",
+      "count": 1,
+      "path": "/v1/airports/KN35/businesses"
+    },
+    {
+      "ident": "KN38",
+      "count": 1,
+      "path": "/v1/airports/KN38/businesses"
+    },
+    {
+      "ident": "KN40",
+      "count": 1,
+      "path": "/v1/airports/KN40/businesses"
+    },
+    {
+      "ident": "KN43",
+      "count": 1,
+      "path": "/v1/airports/KN43/businesses"
+    },
+    {
+      "ident": "KN51",
+      "count": 1,
+      "path": "/v1/airports/KN51/businesses"
+    },
+    {
+      "ident": "KN57",
+      "count": 1,
+      "path": "/v1/airports/KN57/businesses"
+    },
+    {
+      "ident": "KN66",
+      "count": 1,
+      "path": "/v1/airports/KN66/businesses"
+    },
+    {
+      "ident": "KN68",
+      "count": 1,
+      "path": "/v1/airports/KN68/businesses"
+    },
+    {
+      "ident": "KN71",
+      "count": 1,
+      "path": "/v1/airports/KN71/businesses"
+    },
+    {
+      "ident": "KN72",
+      "count": 1,
+      "path": "/v1/airports/KN72/businesses"
+    },
+    {
+      "ident": "KN79",
+      "count": 1,
+      "path": "/v1/airports/KN79/businesses"
+    },
+    {
+      "ident": "KN81",
+      "count": 1,
+      "path": "/v1/airports/KN81/businesses"
+    },
+    {
+      "ident": "KN82",
+      "count": 1,
+      "path": "/v1/airports/KN82/businesses"
+    },
+    {
+      "ident": "KN85",
+      "count": 1,
+      "path": "/v1/airports/KN85/businesses"
+    },
+    {
+      "ident": "KN87",
+      "count": 1,
+      "path": "/v1/airports/KN87/businesses"
+    },
+    {
+      "ident": "KN96",
+      "count": 1,
+      "path": "/v1/airports/KN96/businesses"
+    },
+    {
       "ident": "KN98",
       "count": 1,
       "path": "/v1/airports/KN98/businesses"
@@ -3868,6 +4368,11 @@
       "ident": "KNQA",
       "count": 1,
       "path": "/v1/airports/KNQA/businesses"
+    },
+    {
+      "ident": "KNY0",
+      "count": 1,
+      "path": "/v1/airports/KNY0/businesses"
     },
     {
       "ident": "KNYL",
@@ -3985,6 +4490,11 @@
       "path": "/v1/airports/KOBE/businesses"
     },
     {
+      "ident": "KOBI",
+      "count": 1,
+      "path": "/v1/airports/KOBI/businesses"
+    },
+    {
       "ident": "KOCF",
       "count": 1,
       "path": "/v1/airports/KOCF/businesses"
@@ -4025,6 +4535,16 @@
       "path": "/v1/airports/KOGM/businesses"
     },
     {
+      "ident": "KOGS",
+      "count": 1,
+      "path": "/v1/airports/KOGS/businesses"
+    },
+    {
+      "ident": "KOIC",
+      "count": 1,
+      "path": "/v1/airports/KOIC/businesses"
+    },
+    {
       "ident": "KOJC",
       "count": 1,
       "path": "/v1/airports/KOJC/businesses"
@@ -4048,6 +4568,11 @@
       "ident": "KOLD",
       "count": 1,
       "path": "/v1/airports/KOLD/businesses"
+    },
+    {
+      "ident": "KOLE",
+      "count": 1,
+      "path": "/v1/airports/KOLE/businesses"
     },
     {
       "ident": "KOLF",
@@ -4113,6 +4638,11 @@
       "ident": "KOPF",
       "count": 4,
       "path": "/v1/airports/KOPF/businesses"
+    },
+    {
+      "ident": "KOQN",
+      "count": 1,
+      "path": "/v1/airports/KOQN/businesses"
     },
     {
       "ident": "KOQU",
@@ -4200,6 +4730,11 @@
       "path": "/v1/airports/KOXR/businesses"
     },
     {
+      "ident": "KOYM",
+      "count": 1,
+      "path": "/v1/airports/KOYM/businesses"
+    },
+    {
       "ident": "KOZW",
       "count": 1,
       "path": "/v1/airports/KOZW/businesses"
@@ -4258,6 +4793,11 @@
       "ident": "KPDX",
       "count": 1,
       "path": "/v1/airports/KPDX/businesses"
+    },
+    {
+      "ident": "KPEO",
+      "count": 1,
+      "path": "/v1/airports/KPEO/businesses"
     },
     {
       "ident": "KPGA",
@@ -4330,6 +4870,11 @@
       "path": "/v1/airports/KPIT/businesses"
     },
     {
+      "ident": "KPJC",
+      "count": 1,
+      "path": "/v1/airports/KPJC/businesses"
+    },
+    {
       "ident": "KPKB",
       "count": 1,
       "path": "/v1/airports/KPKB/businesses"
@@ -4356,7 +4901,7 @@
     },
     {
       "ident": "KPNE",
-      "count": 1,
+      "count": 2,
       "path": "/v1/airports/KPNE/businesses"
     },
     {
@@ -4440,6 +4985,11 @@
       "path": "/v1/airports/KPTB/businesses"
     },
     {
+      "ident": "KPTD",
+      "count": 1,
+      "path": "/v1/airports/KPTD/businesses"
+    },
+    {
       "ident": "KPTK",
       "count": 4,
       "path": "/v1/airports/KPTK/businesses"
@@ -4448,6 +4998,11 @@
       "ident": "KPTV",
       "count": 1,
       "path": "/v1/airports/KPTV/businesses"
+    },
+    {
+      "ident": "KPTW",
+      "count": 1,
+      "path": "/v1/airports/KPTW/businesses"
     },
     {
       "ident": "KPUB",
@@ -4671,7 +5226,7 @@
     },
     {
       "ident": "KROC",
-      "count": 1,
+      "count": 2,
       "path": "/v1/airports/KROC/businesses"
     },
     {
@@ -4705,6 +5260,11 @@
       "path": "/v1/airports/KRUT/businesses"
     },
     {
+      "ident": "KRVL",
+      "count": 1,
+      "path": "/v1/airports/KRVL/businesses"
+    },
+    {
       "ident": "KRVS",
       "count": 2,
       "path": "/v1/airports/KRVS/businesses"
@@ -4728,6 +5288,11 @@
       "ident": "KS27",
       "count": 1,
       "path": "/v1/airports/KS27/businesses"
+    },
+    {
+      "ident": "KS37",
+      "count": 1,
+      "path": "/v1/airports/KS37/businesses"
     },
     {
       "ident": "KSAA",
@@ -4810,6 +5375,11 @@
       "path": "/v1/airports/KSCK/businesses"
     },
     {
+      "ident": "KSDC",
+      "count": 1,
+      "path": "/v1/airports/KSDC/businesses"
+    },
+    {
       "ident": "KSDF",
       "count": 1,
       "path": "/v1/airports/KSDF/businesses"
@@ -4843,6 +5413,11 @@
       "ident": "KSEF",
       "count": 1,
       "path": "/v1/airports/KSEF/businesses"
+    },
+    {
+      "ident": "KSEG",
+      "count": 1,
+      "path": "/v1/airports/KSEG/businesses"
     },
     {
       "ident": "KSFB",
@@ -4983,6 +5558,11 @@
       "ident": "KSMO",
       "count": 1,
       "path": "/v1/airports/KSMO/businesses"
+    },
+    {
+      "ident": "KSMQ",
+      "count": 1,
+      "path": "/v1/airports/KSMQ/businesses"
     },
     {
       "ident": "KSMX",
@@ -5180,6 +5760,11 @@
       "path": "/v1/airports/KTEX/businesses"
     },
     {
+      "ident": "KTHV",
+      "count": 1,
+      "path": "/v1/airports/KTHV/businesses"
+    },
+    {
       "ident": "KTIW",
       "count": 2,
       "path": "/v1/airports/KTIW/businesses"
@@ -5335,6 +5920,11 @@
       "path": "/v1/airports/KUAO/businesses"
     },
     {
+      "ident": "KUCP",
+      "count": 1,
+      "path": "/v1/airports/KUCP/businesses"
+    },
+    {
       "ident": "KUDD",
       "count": 1,
       "path": "/v1/airports/KUDD/businesses"
@@ -5348,6 +5938,11 @@
       "ident": "KUKI",
       "count": 1,
       "path": "/v1/airports/KUKI/businesses"
+    },
+    {
+      "ident": "KUKT",
+      "count": 1,
+      "path": "/v1/airports/KUKT/businesses"
     },
     {
       "ident": "KUNV",
@@ -5375,6 +5970,11 @@
       "path": "/v1/airports/KUWL/businesses"
     },
     {
+      "ident": "KVAY",
+      "count": 1,
+      "path": "/v1/airports/KVAY/businesses"
+    },
+    {
       "ident": "KVBT",
       "count": 1,
       "path": "/v1/airports/KVBT/businesses"
@@ -5398,6 +5998,11 @@
       "ident": "KVEL",
       "count": 1,
       "path": "/v1/airports/KVEL/businesses"
+    },
+    {
+      "ident": "KVGC",
+      "count": 1,
+      "path": "/v1/airports/KVGC/businesses"
     },
     {
       "ident": "KVGT",
@@ -5465,6 +6070,11 @@
       "path": "/v1/airports/KVTN/businesses"
     },
     {
+      "ident": "KVVS",
+      "count": 1,
+      "path": "/v1/airports/KVVS/businesses"
+    },
+    {
       "ident": "KW00",
       "count": 1,
       "path": "/v1/airports/KW00/businesses"
@@ -5473,6 +6083,11 @@
       "ident": "KW03",
       "count": 1,
       "path": "/v1/airports/KW03/businesses"
+    },
+    {
+      "ident": "KW05",
+      "count": 1,
+      "path": "/v1/airports/KW05/businesses"
     },
     {
       "ident": "KW13",
@@ -5508,6 +6123,16 @@
       "ident": "KW96",
       "count": 1,
       "path": "/v1/airports/KW96/businesses"
+    },
+    {
+      "ident": "KWAY",
+      "count": 1,
+      "path": "/v1/airports/KWAY/businesses"
+    },
+    {
+      "ident": "KWBW",
+      "count": 1,
+      "path": "/v1/airports/KWBW/businesses"
     },
     {
       "ident": "KWHP",
@@ -5635,6 +6260,11 @@
       "path": "/v1/airports/KX60/businesses"
     },
     {
+      "ident": "KXLL",
+      "count": 1,
+      "path": "/v1/airports/KXLL/businesses"
+    },
+    {
       "ident": "KXSA",
       "count": 1,
       "path": "/v1/airports/KXSA/businesses"
@@ -5688,6 +6318,11 @@
       "ident": "KZ98",
       "count": 1,
       "path": "/v1/airports/KZ98/businesses"
+    },
+    {
+      "ident": "KZER",
+      "count": 1,
+      "path": "/v1/airports/KZER/businesses"
     },
     {
       "ident": "KZPH",

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN35",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Punxsutawney Municipal Airport",
+      "phone": null,
+      "website": "http://www.punxsutawneyairport.com/",
+      "email": null,
+      "street_address": "501 Helicopter Rd, Punxsutawney, PA 15767",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Punxsutawney",
+      "state": "PA",
+      "airport_name": "Punxsutawney Municipal Airport",
+      "icao": "KN35",
+      "iata": "N35",
+      "region": "US",
+      "services": "100LL self-serve (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f3aca20ae8550939\""
+}

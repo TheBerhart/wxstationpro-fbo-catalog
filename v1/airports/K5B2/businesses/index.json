@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K5B2",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "North American Flight Services",
+      "phone": "518-885-5470",
+      "website": "https://www.nafsinc.com/",
+      "email": null,
+      "street_address": "405 Greenfield Avenue, Ballston Spa, NY 12020",
+      "hours": null,
+      "freq": null,
+      "plus_code": "87M824WQ+23V",
+      "city": "Saratoga Springs",
+      "state": "NY",
+      "airport_name": "Saratoga County Airport",
+      "icao": "K5B2",
+      "iata": "5B2",
+      "region": "US",
+      "services": "Jet A and 100LL full service; Avfuel; maintenance; avionics",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"05ec41e7d60aea99\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN81",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hammonton Municipal Airport",
+      "phone": "609-567-4300",
+      "website": "https://www.townofhammonton.org/airport/",
+      "email": null,
+      "street_address": "75 Academy Dr, Hammonton, NJ 08037",
+      "hours": "Attended 8:00 am-dusk; Jet A self-serve 24/7",
+      "freq": "122.7",
+      "plus_code": "87F7M69V+2JM",
+      "city": "Hammonton",
+      "state": "NJ",
+      "airport_name": "Hammonton Municipal Airport",
+      "icao": "KN81",
+      "iata": "N81",
+      "region": "US",
+      "services": "Jet A self-service 24/7; 100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a326c30f5ddf4795\""
+}

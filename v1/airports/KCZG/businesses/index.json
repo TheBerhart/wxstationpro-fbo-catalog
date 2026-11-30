@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCZG",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tri-Cities Airport",
+      "phone": "607-785-0467",
+      "website": "https://endicottny.gov/tricities-airport",
+      "email": null,
+      "street_address": "351 Industrial Blvd, Endicott, NY 13760",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Endicott",
+      "state": "NY",
+      "airport_name": "Tri-Cities Airport",
+      "icao": "KCZG",
+      "iata": "CZG",
+      "region": "US",
+      "services": "100LL (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e5f563b68996c90f\""
+}

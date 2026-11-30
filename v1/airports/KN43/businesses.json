@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN43",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Braden Airpark",
+      "phone": "610-231-5270",
+      "website": "https://www.flyn43.com/",
+      "email": null,
+      "street_address": "3800 Sullivan Trail, Easton, PA 18040",
+      "hours": "Self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Easton",
+      "state": "PA",
+      "airport_name": "Braden Airpark",
+      "icao": "KN43",
+      "iata": "N43",
+      "region": "US",
+      "services": "100LL self-serve 24/7; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"c77590cb9ffe9501\""
+}

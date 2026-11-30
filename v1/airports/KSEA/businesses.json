@@ -3,7 +3,7 @@
   "airport_ident": "KSEA",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:32:28.206Z",
+  "generated_at": "2026-11-30T20:53:04.611Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"5367cb2835081232\""
+  "etag": "\"292aa20a2d56e00c\""
 }

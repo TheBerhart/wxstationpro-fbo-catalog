@@ -3,7 +3,7 @@
   "airport_ident": "KMKG",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:32:28.206Z",
+  "generated_at": "2026-11-30T20:53:04.611Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"974f1164141dbd57\""
+  "etag": "\"62931f44c0174c9c\""
 }

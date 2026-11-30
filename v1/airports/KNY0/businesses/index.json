@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KNY0",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fulton County Airport",
+      "phone": "(518) 928-6545",
+      "website": "https://www.fultoncountyny.gov/fulton-county-airport",
+      "email": null,
+      "street_address": "160 County Hwy. 153, Johnstown, NY 12095",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Johnstown",
+      "state": "NY",
+      "airport_name": "Fulton County Airport",
+      "icao": "KNY0",
+      "iata": "NY0",
+      "region": "US",
+      "services": "100LL (per NASR); FBO",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"636a1c29d9d385f0\""
+}

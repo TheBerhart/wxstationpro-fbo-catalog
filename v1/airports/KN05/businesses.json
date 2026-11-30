@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN05",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hackettstown Airport",
+      "phone": "908-852-4664",
+      "website": null,
+      "email": null,
+      "street_address": "115 Airport Road, Hackettstown, NJ 07840",
+      "hours": "Dawn-dusk daily",
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Hackettstown",
+      "state": "NJ",
+      "airport_name": "Hackettstown Airport",
+      "icao": "KN05",
+      "iata": "N05",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"fea963a1b9021642\""
+}

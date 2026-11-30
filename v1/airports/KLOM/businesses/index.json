@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLOM",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "flyADVANCED",
+      "phone": "855-237-6929",
+      "website": "https://flyadvanced.com/fbo-services/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Blue Bell",
+      "state": "PA",
+      "airport_name": "Wings Field",
+      "icao": "KLOM",
+      "iata": "LOM",
+      "region": "US",
+      "services": "Fueling; hangars; rental and courtesy cars; aircraft handling; maintenance; charter",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a25f0a04dfc6e7c4\""
+}

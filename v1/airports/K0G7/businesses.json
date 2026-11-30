@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0G7",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Finger Lakes Regional Airport",
+      "phone": "(315) 568-5362",
+      "website": "https://fingerlakesairport.com/",
+      "email": null,
+      "street_address": "2727 Airport Rd, Seneca Falls, NY 13148",
+      "hours": "Self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Seneca Falls",
+      "state": "NY",
+      "airport_name": "Finger Lakes Regional Airport",
+      "icao": "K0G7",
+      "iata": "0G7",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24/7; Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f4d8bbf47ff79fa6\""
+}

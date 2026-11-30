@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPTW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pitcairn Aviation",
+      "phone": "610-495-7000",
+      "website": "https://pitcairnaviation.com/",
+      "email": null,
+      "street_address": "3358 W Ridge Pike, Pottstown, PA 19464",
+      "hours": "FBO 8 am-5 pm; self-serve 100LL",
+      "freq": null,
+      "plus_code": null,
+      "city": "Pottstown",
+      "state": "PA",
+      "airport_name": "Heritage Field Airport",
+      "icao": "KPTW",
+      "iata": "PTW",
+      "region": "US",
+      "services": "100LL self and full service; Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ec4b72850871893d\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KCO4",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:32:28.206Z",
+  "generated_at": "2026-11-30T20:53:04.611Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"25f5fea7c5be7cc2\""
+  "etag": "\"760a31803cc0435e\""
 }

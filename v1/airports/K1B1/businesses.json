@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1B1",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Richmor Aviation",
+      "phone": null,
+      "website": "https://richmorflightschool.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Hudson",
+      "state": "NY",
+      "airport_name": "Columbia County Airport",
+      "icao": "K1B1",
+      "iata": "1B1",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); FBO; air taxi",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f8590648bfad0299\""
+}

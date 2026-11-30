@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSMQ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Somerset Air Service",
+      "phone": "908-722-2444",
+      "website": "https://www.somersetairport.com/",
+      "email": "smq@somersetairport.com",
+      "street_address": "150 Airport Rd, Bedminster, NJ 07921",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": "87G7J8GJ+9CX",
+      "city": "Bedminster",
+      "state": "NJ",
+      "airport_name": "Somerset Airport",
+      "icao": "KSMQ",
+      "iata": "SMQ",
+      "region": "US",
+      "services": "100LL; Jet A; Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a7efdaba8436cb2d\""
+}

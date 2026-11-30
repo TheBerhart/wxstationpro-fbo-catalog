@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIDI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Indiana County-Jimmy Stewart Airport",
+      "phone": "724-463-3883",
+      "website": "https://www.jimmystewartairport.com/",
+      "email": null,
+      "street_address": "398 Airport Rd, Indiana, PA 15701",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Indiana",
+      "state": "PA",
+      "airport_name": "Indiana County/Jimmy Stewart Field",
+      "icao": "KIDI",
+      "iata": "IDI",
+      "region": "US",
+      "services": "100LL (24 hr credit card per NASR), Jet A, Jet A+; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f9ec4701a58c3d3c\""
+}

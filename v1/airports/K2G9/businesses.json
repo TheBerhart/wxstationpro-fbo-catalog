@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K2G9",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Somerset County Airport",
+      "phone": "814-445-1599",
+      "website": "https://www.co.somerset.pa.us/airport/index.asp",
+      "email": null,
+      "street_address": "159 Airport Ln, Friedens, PA 15541",
+      "hours": "8 am-4 pm daily; self-serve 24 hr",
+      "freq": null,
+      "plus_code": null,
+      "city": "Somerset",
+      "state": "PA",
+      "airport_name": "Somerset County Airport",
+      "icao": "K2G9",
+      "iata": "2G9",
+      "region": "US",
+      "services": "100LL and Jet A; 24 hr self-serve (NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"144112af815b8657\""
+}

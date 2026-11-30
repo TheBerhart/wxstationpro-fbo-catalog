@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN96",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pleasant Valley Aviation",
+      "phone": "814-355-7407",
+      "website": "http://www.bellefonteairport.com/",
+      "email": null,
+      "street_address": "225 Snowbird Lane, Bellefonte, PA 16823",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Bellefonte",
+      "state": "PA",
+      "airport_name": "Bellefonte Airport",
+      "icao": "KN96",
+      "iata": "N96",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); flight training; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"3d01b906ec542b56\""
+}

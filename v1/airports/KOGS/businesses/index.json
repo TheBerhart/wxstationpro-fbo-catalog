@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOGS",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ogdensburg International Airport",
+      "phone": "315-393-4721",
+      "website": "https://ogsair.com/general-aviation-fbo/",
+      "email": null,
+      "street_address": "5840 Highway 812, Ogdensburg, NY 13669",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Ogdensburg",
+      "state": "NY",
+      "airport_name": "Ogdensburg International Airport",
+      "icao": "KOGS",
+      "iata": "OGS",
+      "region": "US",
+      "services": "Jet A full service; 100LL self-service 24 hours; Phillips 66; US Customs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f317012fd6a16dc9\""
+}

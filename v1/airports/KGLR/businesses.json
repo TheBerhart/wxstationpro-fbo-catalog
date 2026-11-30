@@ -3,7 +3,7 @@
   "airport_ident": "KGLR",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:32:28.206Z",
+  "generated_at": "2026-11-30T20:53:04.611Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"9a26b3f719166171\""
+  "etag": "\"ed3efae1d9ac2bc8\""
 }

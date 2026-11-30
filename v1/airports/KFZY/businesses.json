@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFZY",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Oswego County Airport",
+      "phone": "315-591-9130",
+      "website": "https://www.oswegocountyny.gov/departments/infrastructure_facilities_and_technology/airport.php",
+      "email": null,
+      "street_address": "40 Airport Dr, Fulton, NY 13069",
+      "hours": "Office Mon-Fri 8:00 am-4:00 pm; truck fueling Mon-Fri 7:30 am-4:00 pm; self-serve 100LL 24 hours",
+      "freq": null,
+      "plus_code": "87M58JX4+V8V",
+      "city": "Fulton",
+      "state": "NY",
+      "airport_name": "Oswego County Airport",
+      "icao": "KFZY",
+      "iata": "FZY",
+      "region": "US",
+      "services": "Jet A and 100LL; self-serve 100LL 24 hours; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"113d4217ab75534f\""
+}

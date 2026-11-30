@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHZL",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hazleton Regional Airport",
+      "phone": "570-455-7641",
+      "website": "http://hazletonfbo.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "8 am-4 pm daily; after-hours fuel by arrangement",
+      "freq": null,
+      "plus_code": null,
+      "city": "Hazleton",
+      "state": "PA",
+      "airport_name": "Hazleton Regional Airport",
+      "icao": "KHZL",
+      "iata": "HZL",
+      "region": "US",
+      "services": "100LL; Jet A with additive (overwing and single point); line services; charter; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2c53dd007eae163f\""
+}

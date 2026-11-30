@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMJX",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ocean Aire",
+      "phone": "732-797-1077",
+      "website": "https://www.oceanaire.net/",
+      "email": "info@oceanaire.net",
+      "street_address": null,
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Toms River",
+      "state": "NJ",
+      "airport_name": "Ocean County Airport",
+      "icao": "KMJX",
+      "iata": "MJX",
+      "region": "US",
+      "services": "100LL; Jet A; maintenance; avionics; GPU; lav service; Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a73a079d1546e85e\""
+}

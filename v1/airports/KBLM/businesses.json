@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBLM",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Monmouth Jet Center",
+      "phone": "732-751-0044",
+      "website": "https://monmouthjetcenter.com/",
+      "email": "contact@monmouthjetcenter.com",
+      "street_address": "4870 W Hurley Pond Rd, Wall Township, NJ 07719",
+      "hours": "24 hours",
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Belmar/Farmingdale",
+      "state": "NJ",
+      "airport_name": "Monmouth Executive Airport",
+      "icao": "KBLM",
+      "iata": "BLM",
+      "region": "US",
+      "services": "100LL and Jet A 24 hours (self-service available); de-icing; GPU; lav service; catering",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"bd20efe88f817deb\""
+}

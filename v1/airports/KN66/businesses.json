@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN66",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hawkeye Aviation",
+      "phone": null,
+      "website": "https://hawkeyeaviationllc.com/",
+      "email": null,
+      "street_address": "391 Airport Road, Oneonta, NY 13820",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Oneonta",
+      "state": "NY",
+      "airport_name": "Albert S. Nader Regional Airport",
+      "icao": "KN66",
+      "iata": "N66",
+      "region": "US",
+      "services": "Full-service and self-service fuel (100LL, Jet A per NASR); Titan; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"559618d2798b1c24\""
+}

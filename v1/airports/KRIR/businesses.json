@@ -3,7 +3,7 @@
   "airport_ident": "KRIR",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:32:28.206Z",
+  "generated_at": "2026-11-30T20:53:04.611Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"60ef10e2088e5dc1\""
+  "etag": "\"f7d6b4f9072b6d95\""
 }

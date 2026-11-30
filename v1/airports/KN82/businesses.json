@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN82",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wurtsboro Airport",
+      "phone": null,
+      "website": "https://www.wurtsboroairport.com/fuel-sales",
+      "email": null,
+      "street_address": "50 Barone Rd, Wurtsboro, NY 12790",
+      "hours": "By appointment, Mon-Sun 10:00 am-5:00 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Wurtsboro",
+      "state": "NY",
+      "airport_name": "Wurtsboro-Sullivan County Airport",
+      "icao": "KN82",
+      "iata": "N82",
+      "region": "US",
+      "services": "100LL (per NASR); by appointment",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"88f621c75b7b30d1\""
+}

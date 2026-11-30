@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K2N5",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Kampel Enterprises",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Wellsville",
+      "state": "PA",
+      "airport_name": "Kampel Airport",
+      "icao": "K2N5",
+      "iata": "2N5",
+      "region": "US",
+      "services": "100LL (not weekends, per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b902358361f93c34\""
+}

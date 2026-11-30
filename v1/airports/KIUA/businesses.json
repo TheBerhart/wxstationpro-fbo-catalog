@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIUA",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "VAS Operations",
+      "phone": "585-394-4780",
+      "website": "https://iuafbo.com/",
+      "email": "info@iuafbo.com",
+      "street_address": "6250 Flight Line Drive, Canandaigua, NY 14424",
+      "hours": "7:00 am-5:00 pm daily; after-hours by advance notice",
+      "freq": null,
+      "plus_code": null,
+      "city": "Canandaigua",
+      "state": "NY",
+      "airport_name": "Canandaigua Airport",
+      "icao": "KIUA",
+      "iata": "IUA",
+      "region": "US",
+      "services": "Jet A (full and self-serve), Jet A with Prist, 100LL; Phillips 66; de-icing seasonal",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"c8adb9be4408e050\""
+}

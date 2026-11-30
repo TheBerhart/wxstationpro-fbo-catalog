@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMSV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sullivan County International Airport",
+      "phone": "845-807-0325",
+      "website": "https://www.sullivanny.gov/Departments/Airport",
+      "email": null,
+      "street_address": null,
+      "hours": "07:00-17:00",
+      "freq": null,
+      "plus_code": null,
+      "city": "White Lake",
+      "state": "NY",
+      "airport_name": "Sullivan County International Airport",
+      "icao": "KMSV",
+      "iata": "MSV",
+      "region": "US",
+      "services": "100LL self-service; Jet A full-service; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"d1a5a4592da906cd\""
+}

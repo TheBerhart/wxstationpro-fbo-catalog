@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPJC",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Private Jet Center",
+      "phone": "724-452-4719",
+      "website": "http://www.pittsburghjet.com/",
+      "email": null,
+      "street_address": "1859 Route 588, Zelienople, PA 16063",
+      "hours": null,
+      "freq": null,
+      "plus_code": "86GXQRWQ+XGV",
+      "city": "Zelienople",
+      "state": "PA",
+      "airport_name": "Zelienople Municipal Airport",
+      "icao": "KPJC",
+      "iata": "PJC",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); charter; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"0ceac283d85c57ac\""
+}

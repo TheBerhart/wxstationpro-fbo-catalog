@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K44N",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sky Acres Airport",
+      "phone": "(845) 677-5010",
+      "website": "https://skyacresairport.com/pages/fbo",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Millbrook",
+      "state": "NY",
+      "airport_name": "Sky Acres Airport",
+      "icao": "K44N",
+      "iata": "44N",
+      "region": "US",
+      "services": "100LL self-service 24 hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"76f2910685469bde\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJPX",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sound Aircraft Services",
+      "phone": "(631) 537-2202",
+      "website": "https://www.soundaircraftservices.com/",
+      "email": null,
+      "street_address": "173 Daniels Hole Rd, Wainscott, NY 11975",
+      "hours": "8:00-19:00 daily",
+      "freq": "122.85",
+      "plus_code": "87G9XQ62+9RV",
+      "city": "Wainscott",
+      "state": "NY",
+      "airport_name": "East Hampton Town Airport",
+      "icao": "KJPX",
+      "iata": "JPX",
+      "region": "US",
+      "services": "Jet A and 100LL; ground handling; crew services",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"307339b77bd6bfd3\""
+}

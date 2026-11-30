@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGKJ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Port Meadville Airport",
+      "phone": "814-333-2677",
+      "website": "https://www.portmeadvilleairport.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "24-hour fuel access",
+      "freq": null,
+      "plus_code": "86HXJQGQ+7J3",
+      "city": "Meadville",
+      "state": "PA",
+      "airport_name": "Port Meadville Airport",
+      "icao": "KGKJ",
+      "iata": "GKJ",
+      "region": "US",
+      "services": "100LL and Jet A; 24-hour access; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"939d6e6e70f57e54\""
+}

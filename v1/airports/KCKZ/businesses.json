@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCKZ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pennridge Airport",
+      "phone": "215-257-0166",
+      "website": "http://www.pennridgeairport.com/fbo-services",
+      "email": null,
+      "street_address": "1100 N Ridge Rd, Perkasie, PA 18944",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Perkasie",
+      "state": "PA",
+      "airport_name": "Pennridge Airport",
+      "icao": "KCKZ",
+      "iata": "CKZ",
+      "region": "US",
+      "services": "100LL self-serve; Jet A full service (truck); pilot lounge; hangars; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4106e0e7a8cfd981\""
+}

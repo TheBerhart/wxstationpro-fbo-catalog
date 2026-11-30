@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLHV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "William T. Piper Memorial Airport",
+      "phone": "570-748-5123",
+      "website": "https://www.lockhavenpa.gov/departments/public-works/airport-operations",
+      "email": null,
+      "street_address": null,
+      "hours": "After hours by arrangement",
+      "freq": null,
+      "plus_code": null,
+      "city": "Lock Haven",
+      "state": "PA",
+      "airport_name": "William T. Piper Memorial Airport",
+      "icao": "KLHV",
+      "iata": "LHV",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); terminal; shuttle car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"93f621b2e706cd67\""
+}

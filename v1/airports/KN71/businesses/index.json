@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN71",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Donegal Springs Airpark",
+      "phone": "717-928-4360",
+      "website": "http://www.flyn71.com/",
+      "email": null,
+      "street_address": "186 Airport Road, Marietta, PA 17547",
+      "hours": "Self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Marietta",
+      "state": "PA",
+      "airport_name": "Donegal Springs Airpark",
+      "icao": "KN71",
+      "iata": "N71",
+      "region": "US",
+      "services": "100LL self-serve 24/7",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2f6f47938afd7242\""
+}

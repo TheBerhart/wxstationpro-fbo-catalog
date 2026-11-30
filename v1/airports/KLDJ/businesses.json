@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLDJ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Linden Airport",
+      "phone": "908-862-5557",
+      "website": "https://www.lindenairportnj.com/",
+      "email": "admin@lindenairportnj.com",
+      "street_address": "1101 West Edgar Road, Linden, NJ 07036",
+      "hours": "7:00 am-7:30 pm (seasonal)",
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Linden",
+      "state": "NJ",
+      "airport_name": "Linden Airport",
+      "icao": "KLDJ",
+      "iata": "LDJ",
+      "region": "US",
+      "services": "Jet A; 100LL; Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"10653691de9bf6aa\""
+}

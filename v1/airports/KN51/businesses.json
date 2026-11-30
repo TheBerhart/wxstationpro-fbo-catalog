@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN51",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Solberg Aviation",
+      "phone": "908-534-4000",
+      "website": "https://www.solbergairport.com/",
+      "email": "info@solbergairport.com",
+      "street_address": "39 Thor Solberg Road, Whitehouse Station, NJ 08889",
+      "hours": "100LL self-serve 24/7; Jet A 9:00 am-5:00 pm",
+      "freq": "122.8",
+      "plus_code": "87G7H7H8+V4P",
+      "city": "Readington",
+      "state": "NJ",
+      "airport_name": "Solberg-Hunterdon Airport",
+      "icao": "KN51",
+      "iata": "N51",
+      "region": "US",
+      "services": "100LL self-serve 24/7; Jet A 9 am-5 pm; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"09ec7bca0f7daff7\""
+}

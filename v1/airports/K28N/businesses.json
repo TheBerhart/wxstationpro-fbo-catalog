@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K28N",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Vineland-Downstown Airport",
+      "phone": "856-697-3300",
+      "website": null,
+      "email": null,
+      "street_address": "339 Harding Highway, Vineland, NJ 08360",
+      "hours": "8:00 am-4:00 pm Apr-Nov; unattended Dec-Mar",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Vineland",
+      "state": "NJ",
+      "airport_name": "Vineland-Downstown Airport",
+      "icao": "K28N",
+      "iata": "28N",
+      "region": "US",
+      "services": "100LL; Jet A (call ahead)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"88fc4d50c17b3c8b\""
+}

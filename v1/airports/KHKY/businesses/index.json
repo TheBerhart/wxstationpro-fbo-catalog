@@ -3,7 +3,7 @@
   "airport_ident": "KHKY",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:32:28.206Z",
+  "generated_at": "2026-11-30T20:53:04.611Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"d80184005cb499dc\""
+  "etag": "\"46ef97f571f4b2a8\""
 }

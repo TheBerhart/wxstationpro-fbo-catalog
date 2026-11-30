@@ -3,7 +3,7 @@
   "airport_ident": "KFYV",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:32:28.206Z",
+  "generated_at": "2026-11-30T20:53:04.611Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"e6d1007f0ee8ee54\""
+  "etag": "\"dcd76e0c3cb9a562\""
 }

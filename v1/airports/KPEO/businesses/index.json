@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPEO",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Seneca Flight Operations",
+      "phone": "(315) 536-4471",
+      "website": "https://pennyanairport.com/fbo",
+      "email": null,
+      "street_address": "2262 Airport Drive, Penn Yan, NY 14527",
+      "hours": "08:00-17:00 daily; self-serve 24/7",
+      "freq": null,
+      "plus_code": "87J4JWRV+FP3",
+      "city": "Penn Yan",
+      "state": "NY",
+      "airport_name": "Penn Yan Airport",
+      "icao": "KPEO",
+      "iata": "PEO",
+      "region": "US",
+      "services": "Jet A and 100LL self-serve 24/7 and full service; Avfuel; heated hangar",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"9ef51fb6d0e4a73a\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN57",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "New Garden Flying Field",
+      "phone": "610-268-2619",
+      "website": "https://www.newgardenflyingfield.com/",
+      "email": null,
+      "street_address": "1235 Newark Road, Toughkenamon, PA 19374",
+      "hours": "Self-serve 24/7; truck 8 am-5 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Toughkenamon",
+      "state": "PA",
+      "airport_name": "New Garden Flying Field",
+      "icao": "KN57",
+      "iata": "N57",
+      "region": "US",
+      "services": "100LL self-serve 24/7; full-service truck; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"21c0d965fb555ae7\""
+}

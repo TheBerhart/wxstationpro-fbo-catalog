@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN85",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Alexandria Field",
+      "phone": "908-730-9223",
+      "website": "https://alexandriafield.com/",
+      "email": null,
+      "street_address": "70 Airport Road, Pittstown, NJ 08867",
+      "hours": "Self-serve 24 hours; attended 8:00 am-dusk",
+      "freq": "122.975",
+      "plus_code": null,
+      "city": "Pittstown",
+      "state": "NJ",
+      "airport_name": "Alexandria Field",
+      "icao": "KN85",
+      "iata": "N85",
+      "region": "US",
+      "services": "100LL and Jet A self-service 24 hours; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"28fa7f0b1d6a727b\""
+}

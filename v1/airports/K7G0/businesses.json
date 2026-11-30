@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K7G0",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ledgedale Airpark",
+      "phone": null,
+      "website": "https://ledgedaleairpark.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Brockport",
+      "state": "NY",
+      "airport_name": "Ledgedale Airpark",
+      "icao": "K7G0",
+      "iata": "7G0",
+      "region": "US",
+      "services": "Jet A and 100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f89b5f89ca9edc52\""
+}

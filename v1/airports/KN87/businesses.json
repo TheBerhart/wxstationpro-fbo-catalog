@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN87",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T20:53:04.611Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Trenton-Robbinsville Airport",
+      "phone": "609-259-1059",
+      "website": "https://trentonrobbinsville.com/",
+      "email": null,
+      "street_address": "106b Sharon Road, Robbinsville, NJ 08691",
+      "hours": "9:00 am-5:00 pm",
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Robbinsville",
+      "state": "NJ",
+      "airport_name": "Trenton-Robbinsville Airport",
+      "icao": "KN87",
+      "iata": "N87",
+      "region": "US",
+      "services": "100LL self-serve",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a541cdd8157da44d\""
+}
