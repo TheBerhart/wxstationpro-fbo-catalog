@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAVO",
+  "updated_at": "2026-09-18T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Avon Park Executive Airport",
+      "phone": "863-453-3565",
+      "website": "https://www.avonpark.city/airport/page/fuel-prices",
+      "email": null,
+      "street_address": null,
+      "hours": "Attended Mon-Fri 0800-1600 (FDOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Avon Park",
+      "state": "FL",
+      "airport_name": "Avon Park Executive Airport",
+      "icao": "KAVO",
+      "iata": "AVO",
+      "region": "US",
+      "services": "Avgas and Jet A (self-serve and full service)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-09-18"
+    }
+  ],
+  "etag": "\"ab5f5d8d47d69c0e\""
+}

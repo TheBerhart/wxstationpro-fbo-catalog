@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K82J",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Roscoe Field",
+      "phone": "850.453.4181",
+      "website": "https://www.fly82j.com/pilot-information",
+      "email": "info@fergusonairport.com",
+      "street_address": "9750 Aileron Ave, Pensacola, FL 32506",
+      "hours": "Mon-Sat 9:00am-5:00pm, Sun 12:00pm-4:00pm; self-serve 24/7",
+      "freq": null,
+      "plus_code": "862JCM22+H4R",
+      "city": "Pensacola",
+      "state": "FL",
+      "airport_name": "Roscoe Field",
+      "icao": "K82J",
+      "iata": "82J",
+      "region": "US",
+      "services": "100LL and blended Jet A (self-serve 24/7); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"09b1026d42a11d22\""
+}

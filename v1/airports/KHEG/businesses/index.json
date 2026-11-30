@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHEG",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "First Coast Flight Center",
+      "phone": "904-783-2805",
+      "website": "https://www.flyjacksonville.com/herlong/",
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Fri 0630-1930, Sat-Sun 0700-1700 (FDOT)",
+      "freq": null,
+      "plus_code": "862W75JR+JWR",
+      "city": "Jacksonville",
+      "state": "FL",
+      "airport_name": "Herlong Recreational Airport",
+      "icao": "KHEG",
+      "iata": "HEG",
+      "region": "US",
+      "services": "100LL (self and full service); Jet A Prist (full service); Titan; crew car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a1b798d6ce761f7c\""
+}

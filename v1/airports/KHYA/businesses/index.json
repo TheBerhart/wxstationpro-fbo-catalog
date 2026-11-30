@@ -3,7 +3,7 @@
   "airport_ident": "KHYA",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
+  "generated_at": "2026-11-30T19:42:35.605Z",
   "count": 3,
   "businesses": [
     {
@@ -73,5 +73,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"10407228539e173d\""
+  "etag": "\"29f22d8bc541e6c1\""
 }

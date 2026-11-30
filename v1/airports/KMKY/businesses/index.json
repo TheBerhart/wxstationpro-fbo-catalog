@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMKY",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Marco Island Executive Airport",
+      "phone": "(239) 252-1059",
+      "website": "https://www.collier.gov/County-Development/Transportation-Management/Airport-Authority/Marco-Island-Executive-Airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Attended 0700-1900 daily (FDOT)",
+      "freq": null,
+      "plus_code": "76RW282F+6C3",
+      "city": "Marco Island",
+      "state": "FL",
+      "airport_name": "Marco Island Executive Airport",
+      "icao": "KMKY",
+      "iata": "MKY",
+      "region": "US",
+      "services": "100LL and Jet A; Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"95b5eb64879ebfe7\""
+}

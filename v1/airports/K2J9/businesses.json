@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K2J9",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Quincy Municipal Airport",
+      "phone": "850-627-2112",
+      "website": null,
+      "email": null,
+      "street_address": "1300 Airport Dr, Mt Pleasant, FL 32352",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Quincy",
+      "state": "FL",
+      "airport_name": "Quincy Municipal Airport",
+      "icao": "K2J9",
+      "iata": "2J9",
+      "region": "US",
+      "services": "100LL (self-serve); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"bcc9160a3e15ef35\""
+}

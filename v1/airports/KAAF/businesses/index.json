@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAAF",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Centric Aviation",
+      "phone": "850-290-8282",
+      "website": "https://centricaviation.com/apalachicola-florida/",
+      "email": null,
+      "street_address": "8 Airport Rd, Apalachicola, FL 32320",
+      "hours": "8:00 am-6:00/7:00 pm, 7 days",
+      "freq": null,
+      "plus_code": null,
+      "city": "Apalachicola",
+      "state": "FL",
+      "airport_name": "Apalachicola Regional Airport-Cleve Randolph Field",
+      "icao": "KAAF",
+      "iata": "AAF",
+      "region": "US",
+      "services": "Jet A and 100LL (full service, 24/7); optional self-serve 100LL; Avfuel; hangars; GPU; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"54cb538cfde77777\""
+}

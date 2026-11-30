@@ -3,7 +3,7 @@
   "airport_ident": "KRAP",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
+  "generated_at": "2026-11-30T19:42:35.605Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"a4bb002b1bee357a\""
+  "etag": "\"26a0839e7e9c68f5\""
 }

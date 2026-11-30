@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIMM",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Immokalee Regional Airport",
+      "phone": "(239) 252-6296",
+      "website": "https://www.collier.gov/County-Development/Transportation-Management/Airport-Authority/Immokalee-Regional-Airport",
+      "email": null,
+      "street_address": "165 Airpark Blvd, Immokalee, FL 34142",
+      "hours": "Attended 0800-1800 daily (FDOT)",
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Immokalee",
+      "state": "FL",
+      "airport_name": "Immokalee Regional Airport",
+      "icao": "KIMM",
+      "iata": "IMM",
+      "region": "US",
+      "services": "100LL and Jet A; Avfuel; Phillips 66 locator listing",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a98511e9bfec7d8d\""
+}

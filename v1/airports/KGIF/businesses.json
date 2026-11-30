@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGIF",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Winter Haven Regional Airport",
+      "phone": "863-298-4551",
+      "website": "https://www.mywinterhaven.com/285/Airport",
+      "email": null,
+      "street_address": "2073 Highway 92 W, Winter Haven, FL 33881",
+      "hours": "Attended 0700-1900 daily (FDOT)",
+      "freq": "123.05",
+      "plus_code": "76WW368W+6P7",
+      "city": "Winter Haven",
+      "state": "FL",
+      "airport_name": "Winter Haven Regional Airport (Gilbert Field)",
+      "icao": "KGIF",
+      "iata": "GIF",
+      "region": "US",
+      "services": "Airport-operated FBO; exclusive fuel reseller (100LL, Jet A, Mogas per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"9888951a79cdd474\""
+}

@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KVRB",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
-  "count": 1,
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 2,
   "businesses": [
+    {
+      "name": "Paris Air",
+      "phone": "772-770-2708",
+      "website": "https://parisair.com/fbo/",
+      "email": null,
+      "street_address": "3200 Airport West Drive, Vero Beach, FL 32960",
+      "hours": null,
+      "freq": "122.875",
+      "plus_code": null,
+      "city": "Vero Beach",
+      "state": "FL",
+      "airport_name": "Vero Beach Regional Airport",
+      "icao": "KVRB",
+      "iata": "VRB",
+      "region": "US",
+      "services": "FBO service; fuel (contract fuel accepted); courtesy transportation; Phillips 66; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    },
     {
       "name": "Sun Aviation",
       "phone": "772-562-9257",
@@ -29,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"b211db4fa917788a\""
+  "etag": "\"097bf301d1c89f8b\""
 }

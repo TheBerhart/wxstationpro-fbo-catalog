@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KVDF",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Skyport Aviation",
+      "phone": "(813) 626-1515",
+      "website": "https://www.tampaairport.com/business/tampa-executive-airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Fri 0700-2200, Sat-Sun 0700-1900 (FDOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Tampa",
+      "state": "FL",
+      "airport_name": "Tampa Executive Airport",
+      "icao": "KVDF",
+      "iata": "VDF",
+      "region": "US",
+      "services": "100LL and Jet A; lobby",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"539ff6e82086e973\""
+}

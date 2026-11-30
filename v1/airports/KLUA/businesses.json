@@ -3,7 +3,7 @@
   "airport_ident": "KLUA",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
+  "generated_at": "2026-11-30T19:42:35.605Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"76aa203e5c35e5fd\""
+  "etag": "\"c6b5d18fc7d81524\""
 }

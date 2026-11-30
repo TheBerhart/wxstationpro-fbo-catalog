@@ -3,7 +3,7 @@
   "airport_ident": "KTCL",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
+  "generated_at": "2026-11-30T19:42:35.605Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"5a8382c3f2364d94\""
+  "etag": "\"9c0f3f3458b94665\""
 }

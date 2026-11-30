@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K42J",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Keystone Heights Airport",
+      "phone": "(352) 473-0031",
+      "website": "https://keystoneairport.com/",
+      "email": null,
+      "street_address": "7150 Airport Rd, Starke, FL 32091",
+      "hours": "Office Mon-Fri 0800-1700 (FDOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Keystone Heights",
+      "state": "FL",
+      "airport_name": "Keystone Heights Airport",
+      "icao": "K42J",
+      "iata": "42J",
+      "region": "US",
+      "services": "Fuel (Titan); pilot lounge; tie-downs; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"6f543478f5b3d0ac\""
+}

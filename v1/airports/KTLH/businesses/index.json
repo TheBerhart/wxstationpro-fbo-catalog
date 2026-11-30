@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KTLH",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
-  "count": 1,
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 2,
   "businesses": [
+    {
+      "name": "Aero Center Tallahassee",
+      "phone": "850-597-9989",
+      "website": "https://aerocenters.com/tlh-tallahassee-fl/",
+      "email": "tlh@aerocenters.com",
+      "street_address": "3240 Capital Cir SW Suite 5, Tallahassee, FL 32310",
+      "hours": "06:00-22:00 daily",
+      "freq": "130.85",
+      "plus_code": null,
+      "city": "Tallahassee",
+      "state": "FL",
+      "airport_name": "Tallahassee International Airport",
+      "icao": "KTLH",
+      "iata": "TLH",
+      "region": "US",
+      "services": "100LL and Jet A; Prist; GPU; de-icing; hangars; customs available; Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    },
     {
       "name": "Million Air Tallahassee",
       "phone": "(850) 574-5671",
@@ -29,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"4ead757da56ef034\""
+  "etag": "\"c0d5911e7cbf7d81\""
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFPY",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Perry-Foley Airport",
+      "phone": "850-838-3519",
+      "website": "https://www.taylorcountygov.com/residents/perry_foley_airport/index.php",
+      "email": null,
+      "street_address": null,
+      "hours": "Attended Mon-Fri 0800-1700 (FDOT)",
+      "freq": null,
+      "plus_code": "862R3CHG+263",
+      "city": "Perry",
+      "state": "FL",
+      "airport_name": "Perry-Foley Airport",
+      "icao": "KFPY",
+      "iata": "FPY",
+      "region": "US",
+      "services": "100LL; Jet A; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"316f549b550205c5\""
+}

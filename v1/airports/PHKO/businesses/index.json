@@ -3,7 +3,7 @@
   "airport_ident": "PHKO",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
+  "generated_at": "2026-11-30T19:42:35.605Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"6a4974214e92932b\""
+  "etag": "\"11c7ac8b9e46aaa6\""
 }

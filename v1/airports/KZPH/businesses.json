@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KZPH",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Zephyrhills Municipal Airport",
+      "phone": "813-780-0030",
+      "website": "https://www.zephyrhills.gov/199/Airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Attended 0800-1700 (FDOT); fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Zephyrhills",
+      "state": "FL",
+      "airport_name": "Zephyrhills Municipal Airport",
+      "icao": "KZPH",
+      "iata": "ZPH",
+      "region": "US",
+      "services": "24 hour fueling (100LL, Jet A per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"8b05cd039fc5b68a\""
+}

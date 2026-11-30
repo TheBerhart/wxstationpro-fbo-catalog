@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTPF",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Atlas Aviation",
+      "phone": "(813) 251-1752",
+      "website": "https://www.tampaairport.com/business/general-aviation/peter-o-knight-airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Attended 0700-1900 daily (FDOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Tampa",
+      "state": "FL",
+      "airport_name": "Peter O Knight Airport",
+      "icao": "KTPF",
+      "iata": "TPF",
+      "region": "US",
+      "services": "Jet A and 100LL (Textron); full service maintenance; flight school",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"7e3bc7220187f709\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KLAX",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
+  "generated_at": "2026-11-30T19:42:35.605Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"2f354c630a9a1699\""
+  "etag": "\"70c20538ea6d00c4\""
 }

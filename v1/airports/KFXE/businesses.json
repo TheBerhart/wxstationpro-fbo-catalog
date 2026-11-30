@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KFXE",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
-  "count": 3,
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 4,
   "businesses": [
     {
       "name": "Atlantic Aviation Fort Lauderdale",
@@ -27,6 +27,28 @@
       "confidence": "high",
       "source": "operator_website",
       "source_updated_at": "2026-10-20"
+    },
+    {
+      "name": "Banyan Air Service",
+      "phone": "954.491.3170",
+      "website": "https://www.banyanair.com/",
+      "email": null,
+      "street_address": "5360 NW 20th Terrace, Ft Lauderdale, FL 33309",
+      "hours": "24 hours, 365 days",
+      "freq": null,
+      "plus_code": "76RX5RVH+HWW",
+      "city": "Fort Lauderdale",
+      "state": "FL",
+      "airport_name": "Fort Lauderdale Executive Airport",
+      "icao": "KFXE",
+      "iata": "FXE",
+      "region": "US",
+      "services": "Fuel and ground services 24/7; maintenance; avionics; pilot shop; Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
     },
     {
       "name": "Signature Fort Lauderdale Exec",
@@ -73,5 +95,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"f4891e235f97ea43\""
+  "etag": "\"b885536cc16b5c86\""
 }

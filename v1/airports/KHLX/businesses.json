@@ -3,7 +3,7 @@
   "airport_ident": "KHLX",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
+  "generated_at": "2026-11-30T19:42:35.605Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"368dd52f83aa1a53\""
+  "etag": "\"0a253cfe3e84f3ec\""
 }

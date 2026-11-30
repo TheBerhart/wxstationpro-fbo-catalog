@@ -3,7 +3,7 @@
   "airport_ident": "KTTD",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
+  "generated_at": "2026-11-30T19:42:35.605Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"f727a66402ba61ab\""
+  "etag": "\"4d948b19cc5f9106\""
 }

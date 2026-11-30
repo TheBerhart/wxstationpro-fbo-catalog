@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCOI",
+  "updated_at": "2026-11-27T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Space Coast Aviation",
+      "phone": "(321) 453-2222",
+      "website": "https://www.spacecoastaviation.com/",
+      "email": "Desk@SpaceCoastAviation.com",
+      "street_address": "900 Airport Road, Merritt Island, FL 32952",
+      "hours": "Attended 0800-2000 daily (FDOT)",
+      "freq": "122.975",
+      "plus_code": null,
+      "city": "Merritt Island",
+      "state": "FL",
+      "airport_name": "Merritt Island Airport",
+      "icao": "KCOI",
+      "iata": "COI",
+      "region": "US",
+      "services": "100LL (self and full service); Jet A; maintenance; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-27"
+    }
+  ],
+  "etag": "\"bc796192fa54e853\""
+}

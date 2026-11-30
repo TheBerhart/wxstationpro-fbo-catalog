@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBCR",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tri-County Airport",
+      "phone": "(850) 703-6808",
+      "website": "https://www.kbcr.gov/",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24x7; manager Mon-Fri business hours",
+      "freq": null,
+      "plus_code": "862PR9XW+6J8",
+      "city": "Bonifay",
+      "state": "FL",
+      "airport_name": "Tri-County Airport",
+      "icao": "KBCR",
+      "iata": "BCR",
+      "region": "US",
+      "services": "100LL and Jet A (self-serve only, 24x7); terminal open 24x7",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"1d8662275f6e7c9b\""
+}

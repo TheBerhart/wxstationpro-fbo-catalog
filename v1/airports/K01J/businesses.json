@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K01J",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hilliard Aviation",
+      "phone": "904-675-9120",
+      "website": "https://www.hilliardairpark.com/",
+      "email": null,
+      "street_address": "37792 Eastwood Rd, Hilliard, FL 32046",
+      "hours": "Self-serve 100LL 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Hilliard",
+      "state": "FL",
+      "airport_name": "Hilliard Airpark",
+      "icao": "K01J",
+      "iata": "01J",
+      "region": "US",
+      "services": "100LL (self-serve 24/7); FBO lounge; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4a18bb845ef9ccbd\""
+}

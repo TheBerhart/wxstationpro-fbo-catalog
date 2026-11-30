@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPCM",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Atlas Aviation",
+      "phone": "(813) 752-4710",
+      "website": "https://www.tampaairport.com/business/general-aviation/plant-city-airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Attended 0700-1900 daily (FDOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Plant City",
+      "state": "FL",
+      "airport_name": "Plant City Airport",
+      "icao": "KPCM",
+      "iata": "PCM",
+      "region": "US",
+      "services": "Full service fuel - Avgas and Jet A; hangars and tie-downs; flight school",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a914734f0727b11f\""
+}

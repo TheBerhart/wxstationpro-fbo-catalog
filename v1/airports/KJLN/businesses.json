@@ -3,7 +3,7 @@
   "airport_ident": "KJLN",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
+  "generated_at": "2026-11-30T19:42:35.605Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"0ab5fb940e6b4b3a\""
+  "etag": "\"d23e12f51daf6b12\""
 }

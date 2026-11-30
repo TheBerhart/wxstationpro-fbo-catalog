@@ -3,7 +3,7 @@
   "airport_ident": "KANP",
   "updated_at": "2025-01-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
+  "generated_at": "2026-11-30T19:42:35.605Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-01-01"
     }
   ],
-  "etag": "\"4324aaf8cf90f6ca\""
+  "etag": "\"f1ce04f31758b510\""
 }

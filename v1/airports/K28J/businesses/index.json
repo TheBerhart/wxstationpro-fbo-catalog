@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K28J",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Palatka-Kay Larkin Airport",
+      "phone": "386-329-0148",
+      "website": "https://palatka-fl.gov/356/Palatka-Kay-Larkin-Airport",
+      "email": "airport28j@palatka-fl.gov",
+      "street_address": null,
+      "hours": "FBO 8am-7pm daily; self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Palatka",
+      "state": "FL",
+      "airport_name": "Palatka Municipal Airport - Lt. Kay Larkin Field",
+      "icao": "K28J",
+      "iata": "28J",
+      "region": "US",
+      "services": "100LL and Jet A/Prist (self-serve 24/7); full-service Jet A by truck and 100LL pump service in business hours; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"cac56b239b69ae9b\""
+}

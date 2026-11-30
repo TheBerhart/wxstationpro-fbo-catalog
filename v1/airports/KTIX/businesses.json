@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTIX",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Space Coast Executive Jet Center",
+      "phone": "(321) 267-8355",
+      "website": "https://www.spacecoastfbo.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "Attended 0700-2100 daily (FDOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Titusville",
+      "state": "FL",
+      "airport_name": "Space Coast Regional Airport",
+      "icao": "KTIX",
+      "iata": "TIX",
+      "region": "US",
+      "services": "FBO; fuel (100LL, Jet A per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"96552e0a6aab02ba\""
+}

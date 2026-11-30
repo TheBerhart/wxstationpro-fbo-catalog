@@ -1,11 +1,55 @@
 {
   "schema_version": 1,
   "airport_ident": "KFLL",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
-  "count": 2,
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 4,
   "businesses": [
+    {
+      "name": "Fontainebleau Aviation Fort Lauderdale",
+      "phone": "305-685-4646",
+      "website": "https://fontainebleauaviation.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Fort Lauderdale",
+      "state": "FL",
+      "airport_name": "Fort Lauderdale/Hollywood International Airport",
+      "icao": "KFLL",
+      "iata": "FLL",
+      "region": "US",
+      "services": "FBO; fuel; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    },
+    {
+      "name": "National Jets",
+      "phone": "954.359.9900",
+      "website": "https://www.nationaljets.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Fort Lauderdale",
+      "state": "FL",
+      "airport_name": "Fort Lauderdale/Hollywood International Airport",
+      "icao": "KFLL",
+      "iata": "FLL",
+      "region": "US",
+      "services": "FBO; contract fuel; hangar and ramp; air center",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    },
     {
       "name": "Sheltair Fort Lauderdale",
       "phone": "954-359-3200",
@@ -51,5 +95,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"10438b73cab388e9\""
+  "etag": "\"ede535db8207ebc4\""
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLNA",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Stellar Aviation of South Palm Beach",
+      "phone": "(561) 656-9815",
+      "website": "https://stellaraviationgroup.com/locations/stellar-aviation-of-south-palm-beach/",
+      "email": "LNAFBO@stellaraviationgroup.com",
+      "street_address": "2633 Lantana Road, #18, Lake Worth, FL 33462",
+      "hours": "Attended 0800-1830 daily (FDOT)",
+      "freq": null,
+      "plus_code": "76RXHWQ7+JX7",
+      "city": "West Palm Beach",
+      "state": "FL",
+      "airport_name": "Palm Beach County Park Airport",
+      "icao": "KLNA",
+      "iata": "LNA",
+      "region": "US",
+      "services": "Jet A and Avgas; full line service; hangars; crew car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2234c3eb39275bcf\""
+}

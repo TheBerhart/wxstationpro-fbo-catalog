@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K48X",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Airport Manatee",
+      "phone": "941-722-9296",
+      "website": "https://www.airportmanatee.org/",
+      "email": null,
+      "street_address": "14108 US Hwy 41 N, Palmetto, FL 34221",
+      "hours": "Attended Mon-Fri 0900-1700 (FDOT)",
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Palmetto",
+      "state": "FL",
+      "airport_name": "Airport Manatee",
+      "icao": "K48X",
+      "iata": "48X",
+      "region": "US",
+      "services": "Avgas; hangar rental; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f896782b86717bfc\""
+}

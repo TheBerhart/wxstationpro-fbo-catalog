@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMAI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Marianna Municipal Airport",
+      "phone": "850-482-2281",
+      "website": "https://www.mariannaairport.com/page/marianna-municipal-airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Attended Mon-Fri 0800-1700 (FDOT); self-fueling 24/7",
+      "freq": null,
+      "plus_code": "862PRRP9+43G",
+      "city": "Marianna",
+      "state": "FL",
+      "airport_name": "Marianna Municipal Airport",
+      "icao": "KMAI",
+      "iata": "MAI",
+      "region": "US",
+      "services": "100LL and Jet A (full service and On-The-Fly self-fueling stations)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"d1b2a4b9648fd11f\""
+}

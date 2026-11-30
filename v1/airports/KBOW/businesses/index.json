@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBOW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bartow Flying Service",
+      "phone": "863-533-1195",
+      "website": "https://www.bartow-airport.com/27/Flight-Service-School",
+      "email": null,
+      "street_address": null,
+      "hours": "Attended 0600-1800 daily (FDOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Bartow",
+      "state": "FL",
+      "airport_name": "Bartow Executive Airport",
+      "icao": "KBOW",
+      "iata": "BOW",
+      "region": "US",
+      "services": "Fuel (100LL, Jet A per NASR); flight school; aircraft rental",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"946da6b11aa3bdb0\""
+}

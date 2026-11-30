@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDED",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "DeLand Aviation",
+      "phone": "386-740-1955",
+      "website": "https://www.deland.org/175/FBO",
+      "email": "info@delandaviation.com",
+      "street_address": "1210 Flightline Boulevard, DeLand, FL 32724",
+      "hours": "Mon-Fri 8 am-6 pm; Sat-Sun 9 am-5 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "DeLand",
+      "state": "FL",
+      "airport_name": "DeLand Municipal Airport - Sidney H Taylor Field",
+      "icao": "KDED",
+      "iata": "DED",
+      "region": "US",
+      "services": "100LL; UL94; Jet A; self-serve 100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"fb5606441fb06530\""
+}

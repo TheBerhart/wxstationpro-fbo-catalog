@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KX23",
+  "updated_at": "2026-11-11T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Umatilla Municipal Airport",
+      "phone": "(352) 669-2290",
+      "website": "https://umatillaairport.org/",
+      "email": null,
+      "street_address": null,
+      "hours": "FBO Mon-Sat 08:00 AM-4:00 PM; self-service 24 hr",
+      "freq": null,
+      "plus_code": null,
+      "city": "Umatilla",
+      "state": "FL",
+      "airport_name": "Umatilla Municipal Airport",
+      "icao": "KX23",
+      "iata": "X23",
+      "region": "US",
+      "services": "Titan 100LL (self-service 24 hr); oil; courtesy cars; tie-downs; hangars; flight instruction",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-11"
+    }
+  ],
+  "etag": "\"105493b36a23b34b\""
+}

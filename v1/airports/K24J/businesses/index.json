@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K24J",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Suwannee County Airport",
+      "phone": "(386) 362-4200",
+      "website": "https://suwanneeairport.com/",
+      "email": null,
+      "street_address": "13302 80th Terrace, Live Oak, FL 32060",
+      "hours": "8am-5pm Mon-Fri (FDOT: attended Mon-Fri 0800-1700)",
+      "freq": null,
+      "plus_code": "862R8X3H+67R",
+      "city": "Live Oak",
+      "state": "FL",
+      "airport_name": "Suwannee County Airport",
+      "icao": "K24J",
+      "iata": "24J",
+      "region": "US",
+      "services": "100LL; Jet A; FBO terminal",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"86c3b938218906e0\""
+}

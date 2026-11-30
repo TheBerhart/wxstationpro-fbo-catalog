@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLCQ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lake City Gateway FBO",
+      "phone": "386-752-1066",
+      "website": "https://www.lcfla.com/183/Airport",
+      "email": null,
+      "street_address": "3524 East U.S. Highway 90, Lake City, FL 32055",
+      "hours": "8 am-6 pm, seven days",
+      "freq": null,
+      "plus_code": null,
+      "city": "Lake City",
+      "state": "FL",
+      "airport_name": "Lake City Gateway Airport",
+      "icao": "KLCQ",
+      "iata": "LCQ",
+      "region": "US",
+      "services": "100LL and Jet A (full service only); ground service; terminal",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4c48683241f0bfb5\""
+}

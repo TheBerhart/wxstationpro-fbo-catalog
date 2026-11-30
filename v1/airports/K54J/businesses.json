@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K54J",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "DeFuniak Springs Municipal Airport",
+      "phone": "(850) 892-2000",
+      "website": "https://www.defuniaksprings.net/1316/Municipal-Airport-54J",
+      "email": null,
+      "street_address": null,
+      "hours": "Staffed Mon-Fri 9 am-4 pm; self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "DeFuniak Springs",
+      "state": "FL",
+      "airport_name": "DeFuniak Springs Airport",
+      "icao": "K54J",
+      "iata": "54J",
+      "region": "US",
+      "services": "100LL and Jet A+ Prist (self-serve digital kiosk 24/7); full service on request in staffed hours; courtesy car; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"433663a6aee8de20\""
+}

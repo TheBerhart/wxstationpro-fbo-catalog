@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KF95",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Calhoun County Airport",
+      "phone": "850-674-2499",
+      "website": "https://www.flyfoxtrot95.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-service 24 hours; attended Mon-Fri 0700-1700 (FDOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Blountstown",
+      "state": "FL",
+      "airport_name": "Calhoun County Airport",
+      "icao": "KF95",
+      "iata": "F95",
+      "region": "US",
+      "services": "100LL and Jet A (self-service 24 hours); Jet A truck on request",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b1c817621ca3014d\""
+}

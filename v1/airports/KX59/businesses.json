@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KX59",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Valkaria Airport",
+      "phone": "(321) 952-4590",
+      "website": "https://www.brevardfl.gov/ValkariaAirport",
+      "email": "valkaria.airport@brevardfl.gov",
+      "street_address": "1 Pilots Place, Valkaria, FL 32950",
+      "hours": "Office Mon-Fri 0800-1700 (FDOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Valkaria",
+      "state": "FL",
+      "airport_name": "Valkaria Airport",
+      "icao": "KX59",
+      "iata": "X59",
+      "region": "US",
+      "services": "100LL (self-serve); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"fa7872a21a834fd6\""
+}

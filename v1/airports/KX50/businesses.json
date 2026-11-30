@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KX50",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Airpark Aviation Center",
+      "phone": "386-427-7708",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Attended Mon-Fri 0900-1700 (FDOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "New Smyrna Beach",
+      "state": "FL",
+      "airport_name": "Massey Ranch Airpark",
+      "icao": "KX50",
+      "iata": "X50",
+      "region": "US",
+      "services": "Fuel (100LL, Jet A per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"708ee20ae5c36e8a\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCLW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "FlyUSA",
+      "phone": "(727) 325-5957",
+      "website": "https://www.myclearwater.com/My-Government/0-City-Departments/Marine-Aviation/Clearwater-Executive-Airport",
+      "email": null,
+      "street_address": "1000 N Hercules Ave, Clearwater, FL 33765",
+      "hours": "FBO 7 a.m.-9 p.m. daily",
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Clearwater",
+      "state": "FL",
+      "airport_name": "Clearwater Executive Airport",
+      "icao": "KCLW",
+      "iata": "CLW",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66; FBO",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f7da8e089a26dbb7\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KRCV",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
+  "generated_at": "2026-11-30T19:42:35.605Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"a5b7cf8de67601c5\""
+  "etag": "\"2ab3e59f5a5ca77b\""
 }

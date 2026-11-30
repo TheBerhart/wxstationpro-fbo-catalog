@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFHB",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bent Wing Flight Services",
+      "phone": "(904) 849-4321",
+      "website": "https://bentwingflightservices.com/fbo-services",
+      "email": "info@bentwingflightservices.com",
+      "street_address": "680 Airport Road, Fernandina Beach, FL 32034",
+      "hours": "0700-1900 every day",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Fernandina Beach",
+      "state": "FL",
+      "airport_name": "Fernandina Beach Municipal Airport",
+      "icao": "KFHB",
+      "iata": "FHB",
+      "region": "US",
+      "services": "Full-service fueling; self-service 100LL; Avfuel; hangar; GPU; crew cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b131f35ad558c98c\""
+}

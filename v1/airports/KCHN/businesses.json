@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCHN",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wauchula Municipal Airport",
+      "phone": "863-773-3115",
+      "website": null,
+      "email": null,
+      "street_address": "1202 Maurice Sonny Clavel Rd, Wauchula, FL 33873",
+      "hours": "Unattended (FDOT)",
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Wauchula",
+      "state": "FL",
+      "airport_name": "Wauchula Municipal Airport",
+      "icao": "KCHN",
+      "iata": "CHN",
+      "region": "US",
+      "services": "100LL (self-serve); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2b6c0c1feac5a0ab\""
+}

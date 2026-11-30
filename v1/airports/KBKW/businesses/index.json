@@ -3,7 +3,7 @@
   "airport_ident": "KBKW",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T19:13:08.471Z",
+  "generated_at": "2026-11-30T19:42:35.605Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"5066be3394c739d1\""
+  "etag": "\"6acd2d7e845a6f91\""
 }

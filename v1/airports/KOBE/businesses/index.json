@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOBE",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T19:42:35.605Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Okeechobee County Airport",
+      "phone": "863-467-5505",
+      "website": "https://www.okeechobeecountyfl.gov/departments/airport-industrial-park/fixed-based-operator-fbo",
+      "email": null,
+      "street_address": null,
+      "hours": "8am-5pm daily; self-service 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Okeechobee",
+      "state": "FL",
+      "airport_name": "Okeechobee County Airport",
+      "icao": "KOBE",
+      "iata": "OBE",
+      "region": "US",
+      "services": "100LL and Jet A (self-service 24/7); Titan; after-hours fueling on call; courtesy vehicle",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4e5a6b77f54f513f\""
+}
