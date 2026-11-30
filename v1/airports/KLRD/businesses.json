@@ -3,7 +3,7 @@
   "airport_ident": "KLRD",
   "updated_at": "2026-10-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-03T17:32:32.931Z",
+  "generated_at": "2026-11-30T18:31:47.459Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-01"
     }
   ],
-  "etag": "\"84ae012c8e62f849\""
+  "etag": "\"e8bbcf2d152b029e\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KOJC",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-03T17:32:32.931Z",
+  "generated_at": "2026-11-30T18:31:47.459Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"00b3a3e429c09c0a\""
+  "etag": "\"58be37cf9bf7d1a7\""
 }

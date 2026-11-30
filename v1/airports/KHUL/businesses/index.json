@@ -3,7 +3,7 @@
   "airport_ident": "KHUL",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T16:33:44.894Z",
+  "generated_at": "2026-11-30T18:31:47.459Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"db2bc16f5a0ef101\""
+  "etag": "\"ab2ec8de21d08b63\""
 }

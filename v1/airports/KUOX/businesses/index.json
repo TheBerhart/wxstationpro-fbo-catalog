@@ -3,7 +3,7 @@
   "airport_ident": "KUOX",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-03T17:32:32.931Z",
+  "generated_at": "2026-11-30T18:31:47.459Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"3690ee5e3a2acb3f\""
+  "etag": "\"8902c46c4d5c4e0c\""
 }

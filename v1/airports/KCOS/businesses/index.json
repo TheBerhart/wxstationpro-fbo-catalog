@@ -3,7 +3,7 @@
   "airport_ident": "KCOS",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T16:33:44.894Z",
+  "generated_at": "2026-11-30T18:31:47.459Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"1bafc097fe215c4d\""
+  "etag": "\"3cb4521b112c815f\""
 }

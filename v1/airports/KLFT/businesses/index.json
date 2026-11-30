@@ -3,7 +3,7 @@
   "airport_ident": "KLFT",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T16:33:44.894Z",
+  "generated_at": "2026-11-30T18:31:47.459Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"b1cc808be70f7b59\""
+  "etag": "\"454811a3a251e1e2\""
 }

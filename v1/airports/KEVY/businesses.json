@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEVY",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:31:47.459Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Summit Aviation",
+      "phone": "302-449-1040",
+      "website": "https://summit-aviation.com/company/airport-fbo/",
+      "email": null,
+      "street_address": "4200 Summit Bridge Road, Middletown, DE 19709",
+      "hours": "Attended Mon-Fri 6:00 am-6:00 pm; Sat 7:00 am-5:30 pm; Sun unattended; 100LL self-serve 24/7",
+      "freq": "122.725",
+      "plus_code": null,
+      "city": "Middletown",
+      "state": "DE",
+      "airport_name": "Summit Airport",
+      "icao": "KEVY",
+      "iata": "EVY",
+      "region": "US",
+      "services": "100LL (self-serve 24/7); Jet A (full service); oil, oxygen and nitrogen; aircraft cleaning and detailing; ramp and hangar storage; T-hangars; tie-downs; courtesy cars; maintenance (MRO)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ca37c1431379b625\""
+}

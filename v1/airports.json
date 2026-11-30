@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T18:30:15.969Z",
+  "updated_at": "2026-11-30T18:31:47.459Z",
   "source": "thin-seed",
-  "airport_count": 808,
+  "airport_count": 811,
   "airports": [
     {
       "ident": "6N5",
@@ -48,6 +48,11 @@
       "ident": "K2B1",
       "count": 1,
       "path": "/v1/airports/K2B1/businesses"
+    },
+    {
+      "ident": "K33N",
+      "count": 1,
+      "path": "/v1/airports/K33N/businesses"
     },
     {
       "ident": "K3B0",
@@ -1265,6 +1270,11 @@
       "path": "/v1/airports/KEVW/businesses"
     },
     {
+      "ident": "KEVY",
+      "count": 1,
+      "path": "/v1/airports/KEVY/businesses"
+    },
+    {
       "ident": "KEWB",
       "count": 1,
       "path": "/v1/airports/KEWB/businesses"
@@ -1488,6 +1498,11 @@
       "ident": "KGDV",
       "count": 1,
       "path": "/v1/airports/KGDV/businesses"
+    },
+    {
+      "ident": "KGED",
+      "count": 1,
+      "path": "/v1/airports/KGED/businesses"
     },
     {
       "ident": "KGEG",
@@ -1891,7 +1906,7 @@
     },
     {
       "ident": "KILG",
-      "count": 1,
+      "count": 2,
       "path": "/v1/airports/KILG/businesses"
     },
     {

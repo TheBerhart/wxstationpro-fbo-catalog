@@ -3,7 +3,7 @@
   "airport_ident": "KOTH",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-03T17:32:32.931Z",
+  "generated_at": "2026-11-30T18:31:47.459Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"46e54bcf1d1c5909\""
+  "etag": "\"62a5009ffa9a4338\""
 }

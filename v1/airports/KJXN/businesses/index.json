@@ -3,7 +3,7 @@
   "airport_ident": "KJXN",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T16:33:44.894Z",
+  "generated_at": "2026-11-30T18:31:47.459Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"2422b5d6a1d78b6c\""
+  "etag": "\"f0d60e3b0b8ae3be\""
 }

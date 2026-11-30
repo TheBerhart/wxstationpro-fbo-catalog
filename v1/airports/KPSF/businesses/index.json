@@ -3,7 +3,7 @@
   "airport_ident": "KPSF",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T17:49:57.019Z",
+  "generated_at": "2026-11-30T18:31:47.459Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"66b34c0376a40cd4\""
+  "etag": "\"caf57b08ef92360e\""
 }
