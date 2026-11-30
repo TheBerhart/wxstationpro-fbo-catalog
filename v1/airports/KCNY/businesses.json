@@ -3,7 +3,7 @@
   "airport_ident": "KCNY",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:53:04.611Z",
+  "generated_at": "2026-11-30T21:01:27.231Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"4fe580b4e7afe3dc\""
+  "etag": "\"3b5101aae0a9804c\""
 }

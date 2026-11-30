@@ -3,7 +3,7 @@
   "airport_ident": "KFAR",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:53:04.611Z",
+  "generated_at": "2026-11-30T21:01:27.231Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"8d94f3f6a2e52cee\""
+  "etag": "\"9f30e711411a2cb9\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KHOU",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:53:04.611Z",
+  "generated_at": "2026-11-30T21:01:27.231Z",
   "count": 6,
   "businesses": [
     {
@@ -139,5 +139,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"268da7d597b26176\""
+  "etag": "\"0ed2667a622e4def\""
 }

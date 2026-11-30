@@ -3,7 +3,7 @@
   "airport_ident": "KERY",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:53:04.611Z",
+  "generated_at": "2026-11-30T21:01:27.231Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"ef867797f4ef702a\""
+  "etag": "\"677bcd4bc361b0fa\""
 }

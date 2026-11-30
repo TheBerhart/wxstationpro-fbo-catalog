@@ -3,7 +3,7 @@
   "airport_ident": "KLEW",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:53:04.611Z",
+  "generated_at": "2026-11-30T21:01:27.231Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"0c28dea52dedbce0\""
+  "etag": "\"e0838d24a444d8f8\""
 }

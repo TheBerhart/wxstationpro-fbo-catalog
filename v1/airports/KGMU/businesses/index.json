@@ -3,7 +3,7 @@
   "airport_ident": "KGMU",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:53:04.611Z",
+  "generated_at": "2026-11-30T21:01:27.231Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"67b91bc3e92e2b0d\""
+  "etag": "\"dfdf1b63d87d44b8\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KDAB",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T20:53:04.611Z",
+  "generated_at": "2026-11-30T21:01:27.231Z",
   "count": 3,
   "businesses": [
     {
@@ -73,5 +73,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"2bc38dfedd6e9c74\""
+  "etag": "\"f5a38173d0d40782\""
 }
