@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K20V",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Grand River Aviation",
+      "phone": "970-724-0611",
+      "website": "https://www.co.grand.co.us/1092/Kremmling-Airport-20V",
+      "email": null,
+      "street_address": "450 Airport Road, Kremmling, CO 80459",
+      "hours": "Self-serve 24/7; staffed hours per FBO",
+      "freq": null,
+      "plus_code": null,
+      "city": "Kremmling",
+      "state": "CO",
+      "airport_name": "McElroy Airfield",
+      "icao": "K20V",
+      "iata": "20V",
+      "region": "US",
+      "services": "100LL and Jet A (24/7 self-serve; full-service Jet A); Phillips 66; deicing; GPU; line service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e6cee39a40babad9\""
+}

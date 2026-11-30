@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLMO",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fly Elite Aviation",
+      "phone": "303-774-8081",
+      "website": "http://www.flyeliteaero.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 100LL 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Longmont",
+      "state": "CO",
+      "airport_name": "Vance Brand Airport",
+      "icao": "KLMO",
+      "iata": "LMO",
+      "region": "US",
+      "services": "100LL (self-serve 24/7 and full service); Jet A; mogas; Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"fa548888f25da928\""
+}

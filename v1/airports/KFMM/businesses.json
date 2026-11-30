@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFMM",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fort Morgan Aviation Services",
+      "phone": "970-867-8414",
+      "website": "https://www.cityoffortmorgan.com/83/Fort-Morgan-Municipal-Airport-Informatio",
+      "email": null,
+      "street_address": "23101 Hwy. 52, Fort Morgan, CO 80701",
+      "hours": "Self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Fort Morgan",
+      "state": "CO",
+      "airport_name": "Fort Morgan Municipal Airport",
+      "icao": "KFMM",
+      "iata": "FMM",
+      "region": "US",
+      "services": "100LL and Jet A (24/7 self-serve); Jet A truck during business hours; Avfuel; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"7484686541ca0ade\""
+}

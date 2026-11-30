@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCAG",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mountain Air Spray",
+      "phone": "(970) 824-6335",
+      "website": "https://moffatcounty.colorado.gov/government/departments/craig-moffat-county-airport/contact-information",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Craig",
+      "state": "CO",
+      "airport_name": "Craig-Moffat County Airport",
+      "icao": "KCAG",
+      "iata": "CAG",
+      "region": "US",
+      "services": "100LL and Jet A (full service); Avfuel; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"7cddf9176566d739\""
+}

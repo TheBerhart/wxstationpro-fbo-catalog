@@ -3,7 +3,7 @@
   "airport_ident": "KCPK",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:33:36.322Z",
+  "generated_at": "2026-11-30T18:36:16.356Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"cc3749977755b043\""
+  "etag": "\"fb00f2e1f901dae3\""
 }

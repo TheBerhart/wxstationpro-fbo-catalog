@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K00C",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gregg Flying Service",
+      "phone": "(970) 247-4632",
+      "website": "https://www.greggflyingservice.com/aircraft-services",
+      "email": "greggflying@gmail.com",
+      "street_address": "163 Flight Line Rd, Durango, CO 81303",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Durango",
+      "state": "CO",
+      "airport_name": "Animas Air Park",
+      "icao": "K00C",
+      "iata": "00C",
+      "region": "US",
+      "services": "100LL (full service and self-serve); Phillips 66; maintenance; tie-downs; aircraft rental",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"34d669d4235eca0e\""
+}

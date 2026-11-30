@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAEJ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Central Colorado Regional Airport",
+      "phone": "719-395-3496",
+      "website": "https://www.buenavistaco.gov/2665/Current-Fees-Fuel-Prices",
+      "email": "bvairport@buenavistaco.gov",
+      "street_address": null,
+      "hours": "Fuel farm 24/7 self-serve",
+      "freq": null,
+      "plus_code": null,
+      "city": "Buena Vista",
+      "state": "CO",
+      "airport_name": "Central Colorado Regional Airport",
+      "icao": "KAEJ",
+      "iata": "AEJ",
+      "region": "US",
+      "services": "100LL (assisted service and 24/7 self-serve kiosk); Jet A (full service); Avfuel; Prist; GPU",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b5df56e7aaaf085f\""
+}

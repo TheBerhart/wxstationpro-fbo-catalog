@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCO4",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Colorado Springs East Airport",
+      "phone": "719-306-3021",
+      "website": "https://springseastairport.org/services.html",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Ellicott",
+      "state": "CO",
+      "airport_name": "Colorado Springs East Airport",
+      "icao": "KCO4",
+      "iata": "CO4",
+      "region": "US",
+      "services": "100LL (self-serve)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b7d06a3288034220\""
+}

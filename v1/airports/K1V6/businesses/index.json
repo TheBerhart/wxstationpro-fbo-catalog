@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1V6",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fremont County Airport",
+      "phone": "(719) 784-3816",
+      "website": "https://fremontcountyco.gov/airport/fremont-county-airport",
+      "email": null,
+      "street_address": "60298 Highway 50, Penrose, CO 81240",
+      "hours": "8:00 am-5:00 pm daily",
+      "freq": null,
+      "plus_code": null,
+      "city": "Canon City",
+      "state": "CO",
+      "airport_name": "Fremont County Airport",
+      "icao": "K1V6",
+      "iata": "1V6",
+      "region": "US",
+      "services": "100LL; Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"52e3e967fc73efc9\""
+}

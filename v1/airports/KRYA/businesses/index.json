@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRYA",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "G2G Aviation",
+      "phone": "(970) 279-1870",
+      "website": "https://www.g2gaviation.com/fbo/",
+      "email": "info@g2gaviation.com",
+      "street_address": "1615 D Street Hangar #33, Wray, CO 80758",
+      "hours": "Mon-Fri 8:00 am-5:00 pm; 24/7 callout (970) 630-1676",
+      "freq": null,
+      "plus_code": null,
+      "city": "Wray",
+      "state": "CO",
+      "airport_name": "Wray Municipal Airport",
+      "icao": "KRYA",
+      "iata": "RYA",
+      "region": "US",
+      "services": "Jet A and 100LL (full service; self-serve 24/7); maintenance; hangar; tie-downs; GPU",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"96e0f297bc640e8b\""
+}

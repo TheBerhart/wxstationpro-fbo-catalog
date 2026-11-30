@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPSO",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Blackhawk Aviation",
+      "phone": "970-731-2127",
+      "website": "https://blackhawkaviation.net/",
+      "email": "info@blackhawkaviation.net",
+      "street_address": "61 Aviation Ct., Pagosa Springs, CO 81147",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Pagosa Springs",
+      "state": "CO",
+      "airport_name": "Stevens Field",
+      "icao": "KPSO",
+      "iata": "PSO",
+      "region": "US",
+      "services": "100LL and Jet A; Avfuel; oxygen; GPU; hangars; catering; rental and crew cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"343559b84d6e3073\""
+}

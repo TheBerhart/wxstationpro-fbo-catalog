@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRCV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Astronaut Kent Rominger Airport",
+      "phone": "719-221-6677",
+      "website": "https://visitriograndecounty.com/astronaut-kent-rominger-airport/",
+      "email": null,
+      "street_address": null,
+      "hours": "100LL self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Del Norte",
+      "state": "CO",
+      "airport_name": "Astronaut Kent Rominger Airport",
+      "icao": "KRCV",
+      "iata": "RCV",
+      "region": "US",
+      "services": "100LL (self-serve 24/7); Jet A+ (by arrangement); Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"06169a561d3f6c34\""
+}

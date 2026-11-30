@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KAPA",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:33:36.322Z",
-  "count": 4,
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 5,
   "businesses": [
+    {
+      "name": "Centennial Vertiport",
+      "phone": "720-619-9061",
+      "website": "https://www.theheliplex.com/",
+      "email": "info@centennialvertiport.com",
+      "street_address": "12951 E Control Tower Road, Englewood, CO 80112",
+      "hours": "7 days a week",
+      "freq": null,
+      "plus_code": null,
+      "city": "Englewood",
+      "state": "CO",
+      "airport_name": "Centennial Airport",
+      "icao": "KAPA",
+      "iata": "APA",
+      "region": "US",
+      "services": "Jet A; 100LL (limited, call ahead); helicopter and VTOL line service; hangar; maintenance; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    },
     {
       "name": "jetCenters of Colorado Denver",
       "phone": "(303) 790-4321",
@@ -95,5 +117,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"9d48e7be63ae079d\""
+  "etag": "\"27a350f22d1a4194\""
 }

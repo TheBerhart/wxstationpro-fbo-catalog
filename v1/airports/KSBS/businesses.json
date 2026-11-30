@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSBS",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Steamboat Springs Airport",
+      "phone": "(970) 879-1204",
+      "website": "https://www.steamboatsprings.net/336/Fixed-Base-Operations-FBO",
+      "email": "airportfbo@steamboatsprings.net",
+      "street_address": "3499 Airport Circle, Steamboat Springs, CO 80487",
+      "hours": null,
+      "freq": null,
+      "plus_code": "85GMG48P+V57",
+      "city": "Steamboat Springs",
+      "state": "CO",
+      "airport_name": "Steamboat Springs/Bob Adams Field",
+      "icao": "KSBS",
+      "iata": "SBS",
+      "region": "US",
+      "services": "100LL and Jet A; Avfuel; heated hangars; preheating; courtesy vehicles",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ac796a98fdfa6293\""
+}

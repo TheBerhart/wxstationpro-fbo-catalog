@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLHX",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "La Junta Municipal Airport",
+      "phone": "719-384-8407",
+      "website": "https://www.lajuntacolorado.org/209/Airport",
+      "email": null,
+      "street_address": "30267 1st Avenue, La Junta, CO 81050",
+      "hours": "FBO 7:00 am-4:00 pm; self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "La Junta",
+      "state": "CO",
+      "airport_name": "La Junta Municipal Airport",
+      "icao": "KLHX",
+      "iata": "LHX",
+      "region": "US",
+      "services": "100LL (self-serve 24/7 and full service); Jet A (full service); Phillips 66; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"df9b1544fae92561\""
+}

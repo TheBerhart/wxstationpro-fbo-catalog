@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBDU",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Journeys Aviation",
+      "phone": "(303) 449-4210",
+      "website": "https://www.journeysaviation.com/fbo-services.html",
+      "email": null,
+      "street_address": "3335 Airport Road, Suite A, Boulder, CO 80301",
+      "hours": "8:00 am-5:00 pm daily",
+      "freq": null,
+      "plus_code": "85GP2QP9+XQ7",
+      "city": "Boulder",
+      "state": "CO",
+      "airport_name": "Boulder Municipal Airport",
+      "icao": "KBDU",
+      "iata": "BDU",
+      "region": "US",
+      "services": "100LL (truck and self-serve); Jet A (truck); Avfuel; hangar; tie-downs; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"28b76776f6ee93c6\""
+}

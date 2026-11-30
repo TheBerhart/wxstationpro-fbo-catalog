@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGWS",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sumers Airpark",
+      "phone": "970-987-5916",
+      "website": "https://glenwoodspringsairport.com/about/",
+      "email": "kgwsairport@gmail.com",
+      "street_address": "1172 Airport Center Road, Glenwood Springs, CO 81601",
+      "hours": "Self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Glenwood Springs",
+      "state": "CO",
+      "airport_name": "Sumers Airpark",
+      "icao": "KGWS",
+      "iata": "GWS",
+      "region": "US",
+      "services": "100LL and Jet A (24/7 self-serve, credit card); Avfuel; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2a0b6356398ae20c\""
+}

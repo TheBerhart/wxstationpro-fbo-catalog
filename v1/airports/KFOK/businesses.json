@@ -3,7 +3,7 @@
   "airport_ident": "KFOK",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:33:36.322Z",
+  "generated_at": "2026-11-30T18:36:16.356Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"04c9085350179f83\""
+  "etag": "\"ba74a34145f89571\""
 }

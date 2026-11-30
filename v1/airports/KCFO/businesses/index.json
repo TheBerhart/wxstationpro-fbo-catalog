@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCFO",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Colorado Air and Space Port",
+      "phone": "303-261-9103",
+      "website": "https://adamscountyco.gov/our-county/casp/pilot-services/",
+      "email": null,
+      "street_address": null,
+      "hours": "FBO terminal 7:00 am-5:00 pm daily; 100LL self-serve 24/7",
+      "freq": null,
+      "plus_code": "85FQQFR2+972",
+      "city": "Denver",
+      "state": "CO",
+      "airport_name": "Colorado Air and Space Port",
+      "icao": "KCFO",
+      "iata": "CFO",
+      "region": "US",
+      "services": "100LL (self-serve 24/7 and truck); Jet A; World Fuel dealer; heated hangars; GPU; lav service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b5cadbe60263fbec\""
+}

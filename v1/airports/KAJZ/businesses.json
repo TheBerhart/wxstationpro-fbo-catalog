@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAJZ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Smiling Aviation",
+      "phone": "(970) 874-5181",
+      "website": "https://www.smilingaviation.com/services.html",
+      "email": null,
+      "street_address": "870 15.75 Rd, Delta, CO 81416",
+      "hours": "Self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Delta",
+      "state": "CO",
+      "airport_name": "Blake Field",
+      "icao": "KAJZ",
+      "iata": "AJZ",
+      "region": "US",
+      "services": "100LL and Jet A (self-serve 24/7; full service during business hours); Avfuel; maintenance; hangars; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a7e97065c9c33e22\""
+}

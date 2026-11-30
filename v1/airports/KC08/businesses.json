@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC08",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "SilverWest Airport",
+      "phone": "719-792-2452",
+      "website": "https://flysilverwest.com/fuel-and-services/",
+      "email": null,
+      "street_address": "850 Citation Drive, Westcliffe, CO 81252",
+      "hours": "Unattended; self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Westcliffe",
+      "state": "CO",
+      "airport_name": "Silver West Airport",
+      "icao": "KC08",
+      "iata": "C08",
+      "region": "US",
+      "services": "100LL and Jet A (24-hour self-serve); Phillips 66; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"0605c459853e1476\""
+}

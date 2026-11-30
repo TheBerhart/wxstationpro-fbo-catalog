@@ -3,7 +3,7 @@
   "airport_ident": "KFRG",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:33:36.322Z",
+  "generated_at": "2026-11-30T18:36:16.356Z",
   "count": 4,
   "businesses": [
     {
@@ -95,5 +95,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"35a32bb6735cf1b7\""
+  "etag": "\"f8826ad29286e5f1\""
 }

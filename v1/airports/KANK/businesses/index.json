@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KANK",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Harriet Alexander Field",
+      "phone": "719-539-3720",
+      "website": "https://www.chaffeecounty.org/departments/airport/salida_airport.php",
+      "email": null,
+      "street_address": "9255 County Road 140, Salida, CO 81201",
+      "hours": "Pilot assistance 8:00 am-5:00 pm daily; fuel 24/7",
+      "freq": null,
+      "plus_code": "85CMGWPX+8QQ",
+      "city": "Salida",
+      "state": "CO",
+      "airport_name": "Harriet Alexander Field",
+      "icao": "KANK",
+      "iata": "ANK",
+      "region": "US",
+      "services": "100LL and Jet A+ (24/7 credit card self-serve; full service); Phillips 66; courtesy cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"86084c206878a0e5\""
+}

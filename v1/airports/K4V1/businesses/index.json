@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4V1",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Spanish Peaks Airfield",
+      "phone": "719-738-3000 ext. 105",
+      "website": "https://huerfano.us/departments/road-bridge/spanish-peaks-regional-airport/",
+      "email": null,
+      "street_address": "County Road 101, Walsenburg, CO 81089",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Walsenburg",
+      "state": "CO",
+      "airport_name": "Spanish Peaks Airfield",
+      "icao": "K4V1",
+      "iata": "4V1",
+      "region": "US",
+      "services": "100LL and Jet A (self-serve)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ce1114d6e51a0dfb\""
+}

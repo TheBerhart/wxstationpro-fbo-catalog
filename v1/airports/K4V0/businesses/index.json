@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4V0",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Rangely Airport",
+      "phone": "(970) 675-2316",
+      "website": "https://www.rbc.us/departments/operations/airports.php",
+      "email": "rangelyairport@co.rio-blanco.co.us",
+      "street_address": null,
+      "hours": "Self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Rangely",
+      "state": "CO",
+      "airport_name": "Rangely Airport",
+      "icao": "K4V0",
+      "iata": "4V0",
+      "region": "US",
+      "services": "100LL (24-hour self-serve, credit card); Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4fcf60cf7fdb8913\""
+}

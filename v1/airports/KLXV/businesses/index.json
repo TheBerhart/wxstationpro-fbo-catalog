@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLXV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:36:16.356Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Leadville-Lake County Airport",
+      "phone": "719-486-0307",
+      "website": "https://www.klxvairport.com/",
+      "email": "lxv9934@co.lake.co.us",
+      "street_address": "915 County Road 23, Leadville, CO 80461",
+      "hours": "FBO 7:00 am-5:00 pm daily; on call after hours; self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Leadville",
+      "state": "CO",
+      "airport_name": "Lake County Airport",
+      "icao": "KLXV",
+      "iata": "LXV",
+      "region": "US",
+      "services": "100LL and Jet A (self-serve 24/7); Avfuel; courtesy vans; short-term hangar",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"018efdf728574fe0\""
+}
