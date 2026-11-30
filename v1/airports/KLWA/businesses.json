@@ -3,7 +3,7 @@
   "airport_ident": "KLWA",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:07:22.081Z",
+  "generated_at": "2026-11-30T23:41:43.272Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"4f9ee6d36d00625d\""
+  "etag": "\"477e3afc2da7539c\""
 }

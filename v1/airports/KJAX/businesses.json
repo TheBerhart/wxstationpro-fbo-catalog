@@ -3,7 +3,7 @@
   "airport_ident": "KJAX",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:07:22.081Z",
+  "generated_at": "2026-11-30T23:41:43.272Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"beb0b8d0a8daf12f\""
+  "etag": "\"f7ae4ca045c4ffc5\""
 }

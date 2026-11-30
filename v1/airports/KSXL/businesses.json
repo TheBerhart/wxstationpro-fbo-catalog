@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSXL",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T23:41:43.272Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Summersville Airport",
+      "phone": "304-881-1600",
+      "website": null,
+      "email": null,
+      "street_address": "2506 Airport Rd, Summersville, WV 26651",
+      "hours": "Self-serve",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Summersville",
+      "state": "WV",
+      "airport_name": "Summersville Airport",
+      "icao": "KSXL",
+      "iata": "SXL",
+      "region": "US",
+      "services": "100LL self-serve (per NASR); Jet A per Titan; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f1cd486d2c342fe4\""
+}

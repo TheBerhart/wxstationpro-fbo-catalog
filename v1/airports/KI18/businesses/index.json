@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KI18",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T23:41:43.272Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jackson County Airport",
+      "phone": "304-273-8114",
+      "website": "https://www.jacksoncountyairport.com/",
+      "email": "jacksoncountyairport@outlook.com",
+      "street_address": "912 Airport Rd, Millwood, WV 25262",
+      "hours": "Terminal 8:00 am-4:00 pm daily; 100LL self-serve after hours",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Ravenswood",
+      "state": "WV",
+      "airport_name": "Jackson County Airport",
+      "icao": "KI18",
+      "iata": "I18",
+      "region": "US",
+      "services": "100LL self-serve and full service; Jet A and Jet A+ full service during business hours; Titan; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2be71d59f0127a57\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KW99",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T23:41:43.272Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Touch N Go",
+      "phone": "304-257-4435",
+      "website": null,
+      "email": null,
+      "street_address": "440 Airport Rd, Petersburg, WV 26847",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Petersburg",
+      "state": "WV",
+      "airport_name": "Grant County Airport",
+      "icao": "KW99",
+      "iata": "W99",
+      "region": "US",
+      "services": "100LL self-serve 24/7 and Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"7f8b74a59ec49062\""
+}

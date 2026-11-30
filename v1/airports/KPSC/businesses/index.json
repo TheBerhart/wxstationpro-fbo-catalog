@@ -3,7 +3,7 @@
   "airport_ident": "KPSC",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:07:22.081Z",
+  "generated_at": "2026-11-30T23:41:43.272Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"fc4ad850eb81fa0e\""
+  "etag": "\"f8e1d1632fdbb613\""
 }

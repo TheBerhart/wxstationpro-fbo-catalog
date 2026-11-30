@@ -3,7 +3,7 @@
   "airport_ident": "KPTK",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:07:22.081Z",
+  "generated_at": "2026-11-30T23:41:43.272Z",
   "count": 4,
   "businesses": [
     {
@@ -95,5 +95,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"98374f3ec68163de\""
+  "etag": "\"55fb76939caa82c5\""
 }

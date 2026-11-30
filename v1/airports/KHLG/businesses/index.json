@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHLG",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T23:41:43.272Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wheeling-Ohio County Airport",
+      "phone": "304-277-3499",
+      "website": "https://www.ohiocountywv.gov/government/wheeling---ohio-county-airport/108",
+      "email": null,
+      "street_address": "115 Skyway Lane, Wheeling, WV 26003",
+      "hours": null,
+      "freq": "122.95",
+      "plus_code": null,
+      "city": "Wheeling",
+      "state": "WV",
+      "airport_name": "Wheeling Ohio County Airport",
+      "icao": "KHLG",
+      "iata": "HLG",
+      "region": "US",
+      "services": "100LL and Jet A+ (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4c7e9d7eeeb6a467\""
+}

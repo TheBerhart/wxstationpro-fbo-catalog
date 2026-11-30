@@ -3,7 +3,7 @@
   "airport_ident": "K1M8",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:07:22.081Z",
+  "generated_at": "2026-11-30T23:41:43.272Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"8388cd9e1d1ce98e\""
+  "etag": "\"039f7e2752a193ca\""
 }

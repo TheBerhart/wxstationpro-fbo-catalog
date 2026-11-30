@@ -3,7 +3,7 @@
   "airport_ident": "KOGG",
   "updated_at": "2026-09-10T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:07:22.081Z",
+  "generated_at": "2026-11-30T23:41:43.272Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-10"
     }
   ],
-  "etag": "\"d5a1f252509945a2\""
+  "etag": "\"60d7dc334937d5cd\""
 }

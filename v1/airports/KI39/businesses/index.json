@@ -3,7 +3,7 @@
   "airport_ident": "KI39",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:07:22.081Z",
+  "generated_at": "2026-11-30T23:41:43.272Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"11a8b9c9621f83f0\""
+  "etag": "\"4be9cc79af9ebd2f\""
 }

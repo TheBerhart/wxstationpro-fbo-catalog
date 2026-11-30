@@ -3,7 +3,7 @@
   "airport_ident": "KDJT",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T21:07:22.081Z",
+  "generated_at": "2026-11-30T23:41:43.272Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"f7ee996f9537ccca\""
+  "etag": "\"3b852047e999d2b8\""
 }
