@@ -3,7 +3,7 @@
   "airport_ident": "KVJI",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:36:16.356Z",
+  "generated_at": "2026-11-30T18:39:20.781Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"1e40320cbb6e41fb\""
+  "etag": "\"b884a78c3a2414cd\""
 }

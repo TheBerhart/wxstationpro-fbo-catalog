@@ -3,7 +3,7 @@
   "airport_ident": "KKOA",
   "updated_at": "2026-09-10T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:36:16.356Z",
+  "generated_at": "2026-11-30T18:39:20.781Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-10"
     }
   ],
-  "etag": "\"0c0ca10767fa8879\""
+  "etag": "\"85eb42f80867b9a6\""
 }

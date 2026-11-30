@@ -3,7 +3,7 @@
   "airport_ident": "KGPI",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:36:16.356Z",
+  "generated_at": "2026-11-30T18:39:20.781Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"38f9626e8aee305c\""
+  "etag": "\"01346251f31883ec\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KPRC",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:36:16.356Z",
+  "generated_at": "2026-11-30T18:39:20.781Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"3bca76d19dfd07f9\""
+  "etag": "\"3758f6de067f26e3\""
 }

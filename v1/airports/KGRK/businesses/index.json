@@ -3,7 +3,7 @@
   "airport_ident": "KGRK",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:36:16.356Z",
+  "generated_at": "2026-11-30T18:39:20.781Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"7cb86a3d36e33a2f\""
+  "etag": "\"828ea6d5dc79fed2\""
 }

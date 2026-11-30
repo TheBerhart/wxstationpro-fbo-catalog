@@ -3,7 +3,7 @@
   "airport_ident": "KOTM",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T18:36:16.356Z",
+  "generated_at": "2026-11-30T18:39:20.781Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"6cd00048032fafe7\""
+  "etag": "\"ff9cc91c7b7f933f\""
 }

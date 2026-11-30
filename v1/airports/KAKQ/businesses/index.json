@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAKQ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-11-30T18:39:20.781Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wakefield Municipal Airport",
+      "phone": "(757) 899-2361",
+      "website": "https://wakefieldva.org/wakefield-airport/",
+      "email": "wakefieldtown3@verizon.net",
+      "street_address": "10163 General Mahone Hwy, Wakefield, VA 23888",
+      "hours": "Open 24 hours; self-service 100LL",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Wakefield",
+      "state": "VA",
+      "airport_name": "Wakefield Municipal Airport",
+      "icao": "KAKQ",
+      "iata": "AKQ",
+      "region": "US",
+      "services": "100LL (self-service); hangar rentals; conference room",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ef2048a6256cdbac\""
+}
