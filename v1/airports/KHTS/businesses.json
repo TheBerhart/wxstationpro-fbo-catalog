@@ -3,7 +3,7 @@
   "airport_ident": "KHTS",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T23:41:43.272Z",
+  "generated_at": "2026-12-01T18:03:32.080Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"c155c8477a6e5bf4\""
+  "etag": "\"a87fa209edb8a3d9\""
 }

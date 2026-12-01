@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTOL",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Grand Aire",
+      "phone": "800-704-7263",
+      "website": "https://www.grandaire.com/fbo-services/",
+      "email": null,
+      "street_address": "11777 W Airport Service Rd, Swanton, OH 43558",
+      "hours": "24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Toledo",
+      "state": "OH",
+      "airport_name": "Eugene F. Kranz Toledo Express Airport",
+      "icao": "KTOL",
+      "iata": "TOL",
+      "region": "US",
+      "services": "100LL; Jet A; Jet A w/ Prist; Avfuel; de-icing; GPU; customs assistance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"28a4eead328746c3\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KDHN",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T23:41:43.272Z",
+  "generated_at": "2026-12-01T18:03:32.080Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"51fa3558843d6436\""
+  "etag": "\"8a8561272a9f71e4\""
 }

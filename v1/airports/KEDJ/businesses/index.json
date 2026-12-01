@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEDJ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Midwest Corporate Air",
+      "phone": "937-729-3217",
+      "website": "https://midwestcorporateair.com/bellefontaine-fbo/",
+      "email": "fbo@midwestcorporateair.com",
+      "street_address": "3100 W State Route 47, Bellefontaine, OH 43311",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": "86GR95CJ+3R4",
+      "city": "Bellefontaine",
+      "state": "OH",
+      "airport_name": "Bellefontaine Regional Airport",
+      "icao": "KEDJ",
+      "iata": "EDJ",
+      "region": "US",
+      "services": "100LL full service; Jet A by truck; line service; maintenance; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"20d4117bc15d8f72\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPOV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Portage County Regional Airport",
+      "phone": "330-297-4575",
+      "website": "https://www.portagecounty-oh.gov/airport",
+      "email": "kpov@portageco.com",
+      "street_address": "4039 Nanway Blvd, Ravenna, OH 44266",
+      "hours": "Mon-Fri 8 am-4 pm; self-serve fuel 24/7",
+      "freq": "123.05",
+      "plus_code": "86HW6Q52+M7Q",
+      "city": "Ravenna",
+      "state": "OH",
+      "airport_name": "Portage County Regional Airport",
+      "icao": "KPOV",
+      "iata": "POV",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24/7; Phillips 66; FBO terminal; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4a3c7a8eac3061dc\""
+}

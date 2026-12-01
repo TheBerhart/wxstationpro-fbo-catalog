@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KVNW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Van Wert County Regional Airport",
+      "phone": "419-232-4500",
+      "website": "https://vwairport.com/",
+      "email": null,
+      "street_address": "1400 Leeson Ave, Van Wert, OH 45891",
+      "hours": "Fuel and terminal 24/7",
+      "freq": "123.0",
+      "plus_code": "86GQV97R+6V5",
+      "city": "Van Wert",
+      "state": "OH",
+      "airport_name": "Van Wert County Regional Airport",
+      "icao": "KVNW",
+      "iata": "VNW",
+      "region": "US",
+      "services": "100LL self-serve; Jet A+ self/full service; Titan; 24/7 terminal",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"fc87228346b0c506\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFZI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fostoria Metropolitan Airport",
+      "phone": "419-435-0157",
+      "website": "https://www.fostoriaohio.gov/1205/Airport",
+      "email": null,
+      "street_address": "4495 N County Road 25, Fostoria, OH 44830",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": "86HR5JQ3+V79",
+      "city": "Fostoria",
+      "state": "OH",
+      "airport_name": "Donald P. Miller Fostoria Metropolitan Airport",
+      "icao": "KFZI",
+      "iata": "FZI",
+      "region": "US",
+      "services": "100LL and Jet A self-service 24/7; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b96f105c443d2727\""
+}

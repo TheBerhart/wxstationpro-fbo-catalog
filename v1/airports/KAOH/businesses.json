@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAOH",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lima Allen County Airport",
+      "phone": "419-227-3225",
+      "website": "https://www.allencountyairport.com/",
+      "email": null,
+      "street_address": "700 Airport Dr, Lima, OH 45804",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": "86GQPX3F+W7G",
+      "city": "Lima",
+      "state": "OH",
+      "airport_name": "Lima Allen County Airport",
+      "icao": "KAOH",
+      "iata": "AOH",
+      "region": "US",
+      "services": "100LL and Jet A (Epic); full service and self-serve; line service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"5546ba0f5804b690\""
+}

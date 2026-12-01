@@ -3,7 +3,7 @@
   "airport_ident": "KART",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T23:41:43.272Z",
+  "generated_at": "2026-12-01T18:03:32.080Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"a9698787f09d5739\""
+  "etag": "\"7b9af8fb51f2de89\""
 }

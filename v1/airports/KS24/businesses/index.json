@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS24",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sandusky County Regional Airport",
+      "phone": "419-547-0131",
+      "website": "https://www.sanduskycountyairport.com/",
+      "email": null,
+      "street_address": "1500 County Road 220, Clyde, OH 43410",
+      "hours": "Mon-Sat 8 am-5 pm; on call 24/7",
+      "freq": "123.05",
+      "plus_code": "86HR7XX7+GHJ",
+      "city": "Fremont",
+      "state": "OH",
+      "airport_name": "Sandusky County Regional Airport",
+      "icao": "KS24",
+      "iata": "S24",
+      "region": "US",
+      "services": "100LL self and full service; Jet A+; Phillips 66; heated hangar",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"0d5b0ac0f82a3041\""
+}

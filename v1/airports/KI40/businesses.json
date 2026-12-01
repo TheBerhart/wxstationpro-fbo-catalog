@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KI40",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Richard Downing Airport",
+      "phone": "740-622-2252",
+      "website": "http://www.coshoctoncountyairport.com/",
+      "email": null,
+      "street_address": "24569 Airport Rd, Coshocton, OH 43812",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": "86GW845X+JJF",
+      "city": "Coshocton",
+      "state": "OH",
+      "airport_name": "Richard Downing Airport",
+      "icao": "KI40",
+      "iata": "I40",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"02320398ec6522c8\""
+}

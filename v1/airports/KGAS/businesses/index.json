@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGAS",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gallia-Meigs Regional Airport",
+      "phone": "740-446-9004",
+      "website": "https://galliacountyoh.gov/airport/",
+      "email": null,
+      "street_address": "312 Airport Rd, Gallipolis, OH 45631",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Gallipolis",
+      "state": "OH",
+      "airport_name": "Gallia-Meigs Regional Airport",
+      "icao": "KGAS",
+      "iata": "GAS",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"cad0d715eb5384b0\""
+}

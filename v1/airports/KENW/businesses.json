@@ -3,7 +3,7 @@
   "airport_ident": "KENW",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T23:41:43.272Z",
+  "generated_at": "2026-12-01T18:03:32.080Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"597c33c6039b8dc5\""
+  "etag": "\"c60013de056fdb89\""
 }

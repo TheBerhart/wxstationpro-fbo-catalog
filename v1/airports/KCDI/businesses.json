@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCDI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cambridge Flight Center",
+      "phone": "740-432-3726",
+      "website": "https://cambridgeohioairport.com/",
+      "email": null,
+      "street_address": "9732 Brick Church Rd, Cambridge, OH 43725",
+      "hours": null,
+      "freq": "123.075",
+      "plus_code": null,
+      "city": "Cambridge",
+      "state": "OH",
+      "airport_name": "Cambridge Municipal Airport",
+      "icao": "KCDI",
+      "iata": "CDI",
+      "region": "US",
+      "services": "100LL self-serve 24/7; Jet A (business hours, call-out after hours); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"beb206e6fd1bb4eb\""
+}

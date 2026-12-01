@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAXV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Neil Armstrong Airport",
+      "phone": "419-753-2810",
+      "website": "https://www2.auglaizecounty.org/departments/neil-armstrong-airport/fuel-farm",
+      "email": null,
+      "street_address": "7776 State Route 219, New Knoxville, OH 45871",
+      "hours": "Self-serve fuel 24/7",
+      "freq": "122.8",
+      "plus_code": "86GQFMWX+75H",
+      "city": "New Knoxville",
+      "state": "OH",
+      "airport_name": "Neil Armstrong Airport",
+      "icao": "KAXV",
+      "iata": "AXV",
+      "region": "US",
+      "services": "100LL and Jet A/Jet A+ self-serve 24/7; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"6ad15546de35c6a1\""
+}

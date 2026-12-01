@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3G4",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ashland County Airport",
+      "phone": "419-281-3966",
+      "website": "https://ashlandcountyairport.com/",
+      "email": null,
+      "street_address": "700 Township Road 1102, Ashland, OH 44805",
+      "hours": "Office Mon-Fri 9 am-5 pm; weekends vary",
+      "freq": "122.7",
+      "plus_code": "86GVWP2V+X8C",
+      "city": "Ashland",
+      "state": "OH",
+      "airport_name": "Ashland County Airport",
+      "icao": "K3G4",
+      "iata": "3G4",
+      "region": "US",
+      "services": "100LL and Jet A self-service; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"dd517263f4bb3cb8\""
+}

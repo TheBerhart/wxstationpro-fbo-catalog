@@ -3,7 +3,7 @@
   "airport_ident": "KCNH",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T23:41:43.272Z",
+  "generated_at": "2026-12-01T18:03:32.080Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"1ba3f3ce9e64a5c3\""
+  "etag": "\"e87e022f26d0f1f6\""
 }

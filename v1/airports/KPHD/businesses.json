@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPHD",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "ProAv Aircraft Services",
+      "phone": "330-339-6078",
+      "website": "https://www.proavaircraft.com/",
+      "email": null,
+      "street_address": "1834 E High Ave, New Philadelphia, OH 44663",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": "86GWFHCJ+CQ5",
+      "city": "New Philadelphia",
+      "state": "OH",
+      "airport_name": "Harry Clever Field",
+      "icao": "KPHD",
+      "iata": "PHD",
+      "region": "US",
+      "services": "100LL and Jet A self-serve, full service available; Phillips 66; maintenance; avionics",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"705f06e5d59f0c5b\""
+}

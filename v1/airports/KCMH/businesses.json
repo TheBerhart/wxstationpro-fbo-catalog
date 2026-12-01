@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KCMH",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T23:41:43.272Z",
-  "count": 1,
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 2,
   "businesses": [
+    {
+      "name": "Lane Aviation",
+      "phone": "614-237-3747",
+      "website": "https://laneaviation.com/",
+      "email": null,
+      "street_address": "4389 International Gateway, Columbus, OH 43219",
+      "hours": "24-hour ground support (614-237-7290)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Columbus",
+      "state": "OH",
+      "airport_name": "John Glenn Columbus International Airport",
+      "icao": "KCMH",
+      "iata": "CMH",
+      "region": "US",
+      "services": "Jet A; 100LL (per NASR); Avfuel; Titan; de-icing; customs; hangar",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    },
     {
       "name": "Signature Columbus",
       "phone": "(614) 238-3900",
@@ -29,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"e488759eda836b8f\""
+  "etag": "\"5114b194410d9ad0\""
 }

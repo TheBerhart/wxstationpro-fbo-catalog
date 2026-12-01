@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCQA",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lakefield Airport",
+      "phone": "419-268-2190",
+      "website": "https://www.mercercountyoh.gov/county-services/lakefield-airport/general-information/",
+      "email": null,
+      "street_address": "6177 State Route 219, Celina, OH 45822",
+      "hours": "24/7 self-service",
+      "freq": "122.8",
+      "plus_code": "86GQFCPP+2CW",
+      "city": "Celina",
+      "state": "OH",
+      "airport_name": "Lakefield Airport",
+      "icao": "KCQA",
+      "iata": "CQA",
+      "region": "US",
+      "services": "100LL and Jet A self-service 24/7; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"cbacfe48b3847001\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMRT",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sky Vista Aviation",
+      "phone": "937-644-2055",
+      "website": "https://skyvistaaviation.com/",
+      "email": null,
+      "street_address": "760 Clymer Rd, Marysville, OH 43040",
+      "hours": "Assisted service office hours; self-service 24/7",
+      "freq": "122.8",
+      "plus_code": "86GR6JGX+7GC",
+      "city": "Marysville",
+      "state": "OH",
+      "airport_name": "Union County Airport",
+      "icao": "KMRT",
+      "iata": "MRT",
+      "region": "US",
+      "services": "100LL and Jet A; self-service 24/7; Phillips 66; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2f7e680d25a562ee\""
+}

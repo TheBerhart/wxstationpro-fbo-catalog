@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KI95",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "McCormick Aviation",
+      "phone": "419-673-8999",
+      "website": null,
+      "email": null,
+      "street_address": "13975 County Road 135, Kenton, OH 43326",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Kenton",
+      "state": "OH",
+      "airport_name": "Hardin County Airport",
+      "icao": "KI95",
+      "iata": "I95",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"620d37150e8c05da\""
+}

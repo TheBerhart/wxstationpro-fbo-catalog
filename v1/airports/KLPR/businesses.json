@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLPR",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "MRK Aviation",
+      "phone": "440-323-7000",
+      "website": "https://www.mrkaviation.com/",
+      "email": null,
+      "street_address": "44050 Russia Rd, Elyria, OH 44035",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": "86HV8RRF+96V",
+      "city": "Elyria",
+      "state": "OH",
+      "airport_name": "Lorain County Regional Airport",
+      "icao": "KLPR",
+      "iata": "LPR",
+      "region": "US",
+      "services": "100LL; Jet A; Jet A+; Titan; 24-hr line service; catering",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"88b980a1cbdd3844\""
+}

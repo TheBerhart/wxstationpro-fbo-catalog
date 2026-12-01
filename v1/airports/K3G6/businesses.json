@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3G6",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tri-City Airport",
+      "phone": "330-938-1216",
+      "website": null,
+      "email": null,
+      "street_address": "18330 State Route 62, Beloit, OH 44609",
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Sebring",
+      "state": "OH",
+      "airport_name": "Tri-City Airport",
+      "icao": "K3G6",
+      "iata": "3G6",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"6c4dbd632fd54397\""
+}

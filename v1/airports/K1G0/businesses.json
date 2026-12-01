@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1G0",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wood County Regional Airport",
+      "phone": "419-354-2908",
+      "website": null,
+      "email": null,
+      "street_address": "1261 E Poe Rd, Bowling Green, OH 43402",
+      "hours": null,
+      "freq": "122.975",
+      "plus_code": "86HR99P7+9Q7",
+      "city": "Bowling Green",
+      "state": "OH",
+      "airport_name": "Wood County Regional Airport",
+      "icao": "K1G0",
+      "iata": "1G0",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"bee8eb92510e926f\""
+}

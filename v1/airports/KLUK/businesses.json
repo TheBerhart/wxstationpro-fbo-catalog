@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KLUK",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T23:41:43.272Z",
-  "count": 1,
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Signature Cincinnati",
@@ -27,7 +27,29 @@
       "confidence": "high",
       "source": "operator_website",
       "source_updated_at": "2026-10-20"
+    },
+    {
+      "name": "Waypoint Aviation",
+      "phone": "513-740-8990",
+      "website": "https://www.waypointaviationluk.com/",
+      "email": null,
+      "street_address": "4765 Airport Rd, Cincinnati, OH 45226",
+      "hours": null,
+      "freq": "129.825",
+      "plus_code": "86FQ3HRG+Q33",
+      "city": "Cincinnati",
+      "state": "OH",
+      "airport_name": "Cincinnati Municipal Airport-Lunken Field",
+      "icao": "KLUK",
+      "iata": "LUK",
+      "region": "US",
+      "services": "Jet A; 100LL; Titan; Avfuel; de-icing",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"205f3a8e2050f1bf\""
+  "etag": "\"bacfd433035b9c07\""
 }

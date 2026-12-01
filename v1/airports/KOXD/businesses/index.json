@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOXD",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Miami University Airport",
+      "phone": "513-529-2735",
+      "website": "https://miamioh.edu/oxd-airport/services-fees.html",
+      "email": null,
+      "street_address": "7101 Fairfield Rd, Oxford, OH 45056",
+      "hours": "Mon-Fri 8 am-4 pm; after-hours call-out",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Oxford",
+      "state": "OH",
+      "airport_name": "Miami University Airport",
+      "icao": "KOXD",
+      "iata": "OXD",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR); after-hours call-out",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"1c1940220c44f8b8\""
+}

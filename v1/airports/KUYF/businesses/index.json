@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KUYF",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Madison County Airport",
+      "phone": "740-852-5040",
+      "website": "https://www.co.madison.oh.us/departments/madison_county_airport/index.php",
+      "email": null,
+      "street_address": "1281 US Highway 40 SW, London, OH 43140",
+      "hours": "Mon-Fri 8 am-4 pm; Sat-Sun 9 am-5 pm",
+      "freq": "123.0",
+      "plus_code": "86FRWGMP+FF2",
+      "city": "London",
+      "state": "OH",
+      "airport_name": "Madison County Airport",
+      "icao": "KUYF",
+      "iata": "UYF",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); Phillips 66; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e61096686b25eeb6\""
+}

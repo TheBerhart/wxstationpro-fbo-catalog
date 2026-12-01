@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KUNI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ohio University Airport",
+      "phone": "740-597-2600",
+      "website": "https://www.ohio.edu/airport/services",
+      "email": null,
+      "street_address": "747 Columbia Road, Albany, OH 45710",
+      "hours": "Fueling 24/7",
+      "freq": "123.075",
+      "plus_code": "86FV6Q6G+MRQ",
+      "city": "Albany",
+      "state": "OH",
+      "airport_name": "Gordon K. Bush Ohio University Airport",
+      "icao": "KUNI",
+      "iata": "UNI",
+      "region": "US",
+      "services": "Jet A and 100LL 24/7; Phillips 66; crew car; heated hangar",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e5440a8623d96a64\""
+}

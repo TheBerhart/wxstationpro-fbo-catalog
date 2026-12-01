@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K5A1",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Norwalk-Huron County Airport",
+      "phone": "419-706-2901",
+      "website": "https://huroncountyairport.com/",
+      "email": null,
+      "street_address": "961 US Highway 20 E, Norwalk, OH 44857",
+      "hours": "Self-serve fuel 24/7",
+      "freq": "122.8",
+      "plus_code": "86HV6CWV+8V6",
+      "city": "Norwalk",
+      "state": "OH",
+      "airport_name": "Norwalk-Huron County Airport",
+      "icao": "K5A1",
+      "iata": "5A1",
+      "region": "US",
+      "services": "Jet A and 100LL self-serve 24/7",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"70c9207d12af377c\""
+}

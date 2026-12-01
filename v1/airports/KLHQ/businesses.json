@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLHQ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sundowner Aviation",
+      "phone": "740-475-8188",
+      "website": "http://www.sundowneraviation.com/",
+      "email": null,
+      "street_address": "3430 Old Columbus Rd NW, Carroll, OH 43112",
+      "hours": null,
+      "freq": "122.725",
+      "plus_code": "86FVQ83Q+MC4",
+      "city": "Lancaster",
+      "state": "OH",
+      "airport_name": "Fairfield County Airport",
+      "icao": "KLHQ",
+      "iata": "LHQ",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR); Phillips 66; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4ed081bf5a5afc4a\""
+}

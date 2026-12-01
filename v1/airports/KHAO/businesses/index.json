@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHAO",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cincinnati Jet Center",
+      "phone": "513-867-9500",
+      "website": "https://www.cincyjetcenter.com/",
+      "email": null,
+      "street_address": "2820 Bobmeyer Rd, Hamilton, OH 45015",
+      "hours": null,
+      "freq": "123.05",
+      "plus_code": "86FQ9F6G+W24",
+      "city": "Hamilton",
+      "state": "OH",
+      "airport_name": "Butler County Regional Airport-Hogan Field",
+      "icao": "KHAO",
+      "iata": "HAO",
+      "region": "US",
+      "services": "Jet A; 100LL; Shell; Titan; line service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"57b0b10b5f9491a5\""
+}

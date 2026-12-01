@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KI73",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Moraine Air Park",
+      "phone": "937-866-2489",
+      "website": "https://moraineairpark.com/",
+      "email": null,
+      "street_address": "3800 Clearview Rd, Dayton, OH 45439",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": "86FQMQM5+42C",
+      "city": "Dayton",
+      "state": "OH",
+      "airport_name": "Moraine Air Park",
+      "icao": "KI73",
+      "iata": "I73",
+      "region": "US",
+      "services": "100LL full service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"225cd57018b91b95\""
+}

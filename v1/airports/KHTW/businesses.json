@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHTW",
+  "updated_at": "2026-06-09T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "PF Flyers",
+      "phone": "304-660-6123",
+      "website": null,
+      "email": null,
+      "street_address": "9564 County Road 1, South Point, OH 45680",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "South Point",
+      "state": "OH",
+      "airport_name": "Lawrence County Airpark",
+      "icao": "KHTW",
+      "iata": "HTW",
+      "region": "US",
+      "services": "100LL (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-06-09"
+    }
+  ],
+  "etag": "\"70f8e90f1110dedd\""
+}

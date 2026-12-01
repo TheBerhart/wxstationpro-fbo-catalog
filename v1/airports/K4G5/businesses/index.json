@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4G5",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Monroe County Airport",
+      "phone": "740-472-1882",
+      "website": null,
+      "email": null,
+      "street_address": "47073 State Route 26, Woodsfield, OH 43793",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": "86FWQVHX+JQX",
+      "city": "Woodsfield",
+      "state": "OH",
+      "airport_name": "Monroe County Airport",
+      "icao": "K4G5",
+      "iata": "4G5",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"638523f85656f90c\""
+}

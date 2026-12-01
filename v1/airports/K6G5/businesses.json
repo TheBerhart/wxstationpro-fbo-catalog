@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K6G5",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Barnesville-Bradfield Airport",
+      "phone": "740-213-0902",
+      "website": "https://barnesvilleohio.com/community/airport/",
+      "email": null,
+      "street_address": "62299 Fairview Rd, Barnesville, OH 43713",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Barnesville",
+      "state": "OH",
+      "airport_name": "Barnesville-Bradfield Airport",
+      "icao": "K6G5",
+      "iata": "6G5",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"8e0bce043cf01ac7\""
+}

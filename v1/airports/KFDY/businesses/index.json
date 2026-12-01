@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFDY",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Findlay Airport",
+      "phone": "419-422-4182",
+      "website": "https://www.findlayohio.gov/government/city-departments/findlay-airport-fdy",
+      "email": null,
+      "street_address": "1615 Gray St, Findlay, OH 45840",
+      "hours": null,
+      "freq": "122.725",
+      "plus_code": "86HR28CJ+MFF",
+      "city": "Findlay",
+      "state": "OH",
+      "airport_name": "Findlay Airport",
+      "icao": "KFDY",
+      "iata": "FDY",
+      "region": "US",
+      "services": "Jet A; 100LL full service; after-hours fueling on request",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"3ccdd30c5d1cd031\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3G3",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Flight Services of Wadsworth",
+      "phone": "330-334-9861",
+      "website": "https://www.wadsworthcity.com/266/Airport",
+      "email": null,
+      "street_address": "840 Airport Rd, Wadsworth, OH 44281",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Wadsworth",
+      "state": "OH",
+      "airport_name": "Wadsworth Municipal Airport",
+      "icao": "K3G3",
+      "iata": "3G3",
+      "region": "US",
+      "services": "100LL; Jet A; Phillips 66; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a244477fa09dc761\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KHNZ",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T23:41:43.272Z",
+  "generated_at": "2026-12-01T18:03:32.080Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"17b0822f363dd4d3\""
+  "etag": "\"3fa4c4fdb6718634\""
 }

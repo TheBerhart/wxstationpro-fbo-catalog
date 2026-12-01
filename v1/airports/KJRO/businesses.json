@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJRO",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "James A. Rhodes Airport",
+      "phone": "740-286-0137",
+      "website": null,
+      "email": null,
+      "street_address": "1800 Keystone Station Rd, Jackson, OH 45640",
+      "hours": null,
+      "freq": null,
+      "plus_code": "86CVXCPF+6MC",
+      "city": "Jackson",
+      "state": "OH",
+      "airport_name": "James A. Rhodes Airport",
+      "icao": "KJRO",
+      "iata": "JRO",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"059f9156bffe9e77\""
+}

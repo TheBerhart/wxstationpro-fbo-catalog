@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4I9",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fisher's Ag Service",
+      "phone": "419-947-1833",
+      "website": null,
+      "email": null,
+      "street_address": "4679 Township Road 126, Cardington, OH 43315",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": "86GVG4CR+RMX",
+      "city": "Mount Gilead",
+      "state": "OH",
+      "airport_name": "Morrow County Airport",
+      "icao": "K4I9",
+      "iata": "4I9",
+      "region": "US",
+      "services": "100LL; mogas (per NASR); World Fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"fab1467030900ee5\""
+}

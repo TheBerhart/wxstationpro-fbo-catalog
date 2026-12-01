@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K16G",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tiffin Aire",
+      "phone": "419-447-4263",
+      "website": "https://tiffinaire.com/",
+      "email": null,
+      "street_address": "1778 W US Highway 224, Tiffin, OH 44883",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": "86HR3QXV+983",
+      "city": "Tiffin",
+      "state": "OH",
+      "airport_name": "Seneca County Airport",
+      "icao": "K16G",
+      "iata": "16G",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR); Phillips 66; maintenance; propeller shop",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"1160de0224927756\""
+}

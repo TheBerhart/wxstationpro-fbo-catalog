@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KI69",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Eastern Cincinnati Aviation",
+      "phone": "513-735-9500",
+      "website": "https://flyeca.com/",
+      "email": null,
+      "street_address": "2001 Sportys Dr, Batavia, OH 45103",
+      "hours": null,
+      "freq": "122.975",
+      "plus_code": "86FQ3QGR+XCG",
+      "city": "Batavia",
+      "state": "OH",
+      "airport_name": "Clermont County Airport",
+      "icao": "KI69",
+      "iata": "I69",
+      "region": "US",
+      "services": "100LL; Jet A; Titan; after-hours on request",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"383bd3aed3a4855e\""
+}

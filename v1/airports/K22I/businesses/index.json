@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K22I",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Vinton County Airport",
+      "phone": "937-671-5086",
+      "website": "https://vintoncountyair.com/",
+      "email": null,
+      "street_address": "66285 Airport Rd, New Plymouth, OH 45654",
+      "hours": "Attended irregularly; call ahead for fuel",
+      "freq": "122.8",
+      "plus_code": "86FV8HG6+VG5",
+      "city": "McArthur",
+      "state": "OH",
+      "airport_name": "Vinton County Airport",
+      "icao": "K22I",
+      "iata": "22I",
+      "region": "US",
+      "services": "100LL (call ahead)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"c592837356058edb\""
+}

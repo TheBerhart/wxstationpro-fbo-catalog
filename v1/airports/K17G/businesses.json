@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K17G",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Detray Aviation",
+      "phone": "419-562-7596",
+      "website": "https://detrayaviation.com/",
+      "email": null,
+      "street_address": "2254 Isaac Beal Rd, Bucyrus, OH 44820",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Bucyrus",
+      "state": "OH",
+      "airport_name": "Port Bucyrus-Crawford County Airport",
+      "icao": "K17G",
+      "iata": "17G",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f8e889cbae166874\""
+}

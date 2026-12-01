@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KI67",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cincinnati West Airport",
+      "phone": "513-367-1201",
+      "website": "https://www.cincinnatistate.edu/about-cincinnati-state/harrison/cincinnati-west-airport-i67/",
+      "email": null,
+      "street_address": "10004 West Rd, Harrison, OH 45030",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": "86FQ764F+29V",
+      "city": "Harrison",
+      "state": "OH",
+      "airport_name": "Cincinnati West Airport",
+      "icao": "KI67",
+      "iata": "I67",
+      "region": "US",
+      "services": "100LL self-serve 24 hr; full service business hours; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"dfed900fbb23a49f\""
+}

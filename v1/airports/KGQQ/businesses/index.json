@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGQQ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Galion Municipal Airport",
+      "phone": "419-468-8487",
+      "website": "https://www.galion.city/189/Galion-Municipal-Airport",
+      "email": null,
+      "street_address": "8240 State Route 309, Galion, OH 44833",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": "86GVQ72G+G57",
+      "city": "Galion",
+      "state": "OH",
+      "airport_name": "Galion Municipal Airport",
+      "icao": "KGQQ",
+      "iata": "GQQ",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); 24-hour card fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"c72600d5a613564f\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K2G2",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jefferson County Airpark",
+      "phone": "740-264-5388",
+      "website": "http://jeffersoncountyairpark.org/",
+      "email": null,
+      "street_address": "600 Airpark Dr, Wintersville, OH 43953",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": "86GX975X+P6Q",
+      "city": "Steubenville",
+      "state": "OH",
+      "airport_name": "Geary A. Bates/Jefferson County Airpark",
+      "icao": "K2G2",
+      "iata": "2G2",
+      "region": "US",
+      "services": "100LL; Jet A; Jet A w/ Prist; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"9dd5add4bc810c28\""
+}

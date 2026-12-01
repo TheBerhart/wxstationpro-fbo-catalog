@@ -3,7 +3,7 @@
   "airport_ident": "KSKX",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T23:41:43.272Z",
+  "generated_at": "2026-12-01T18:03:32.080Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"89b8bcd1bc7c3de5\""
+  "etag": "\"d422626f960f12c8\""
 }

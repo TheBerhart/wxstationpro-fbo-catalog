@@ -3,7 +3,7 @@
   "airport_ident": "KWHP",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T23:41:43.272Z",
+  "generated_at": "2026-12-01T18:03:32.080Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"c55331aaf91c95fd\""
+  "etag": "\"c5df7a6e32e9bd50\""
 }

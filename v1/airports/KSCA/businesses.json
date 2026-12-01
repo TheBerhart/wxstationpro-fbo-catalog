@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSCA",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sidney Municipal Airport",
+      "phone": "937-492-9794",
+      "website": "https://www.sidneyoh.com/241/Airport",
+      "email": null,
+      "street_address": "14833 Sidney-Plattsville Rd, Sidney, OH 45365",
+      "hours": null,
+      "freq": "123.05",
+      "plus_code": "86GQ6RPW+HQF",
+      "city": "Sidney",
+      "state": "OH",
+      "airport_name": "Sidney Municipal Airport",
+      "icao": "KSCA",
+      "iata": "SCA",
+      "region": "US",
+      "services": "100LL; Jet A; Phillips 66; maintenance; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"756cad738ad4a741\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KI64",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T18:03:32.080Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ortner Airport",
+      "phone": "440-965-7787",
+      "website": null,
+      "email": null,
+      "street_address": "9620 State Route 60, Wakeman, OH 44889",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Wakeman",
+      "state": "OH",
+      "airport_name": "Ortner Airport",
+      "icao": "KI64",
+      "iata": "I64",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"052b6ad1bea95600\""
+}
