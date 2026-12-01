@@ -3,7 +3,7 @@
   "airport_ident": "KCDC",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:45:34.254Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"103931641bd33b34\""
+  "etag": "\"3962d4865af39752\""
 }

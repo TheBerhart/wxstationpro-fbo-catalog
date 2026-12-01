@@ -3,7 +3,7 @@
   "airport_ident": "KWVI",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:45:34.254Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"cdcd734b4f2de00a\""
+  "etag": "\"3e7fd69f5a5aa8bf\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KMEY",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:45:34.254Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"330f810657c1c002\""
+  "etag": "\"d3b1deb293f0bf2b\""
 }

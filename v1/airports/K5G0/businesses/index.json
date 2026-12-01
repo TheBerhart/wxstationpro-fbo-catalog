@@ -3,7 +3,7 @@
   "airport_ident": "K5G0",
   "updated_at": "2026-10-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:45:34.254Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-01"
     }
   ],
-  "etag": "\"7c58ea46faa42dc5\""
+  "etag": "\"94434e8b984a3c2b\""
 }

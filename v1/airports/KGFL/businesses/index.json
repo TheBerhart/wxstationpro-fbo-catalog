@@ -3,7 +3,7 @@
   "airport_ident": "KGFL",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:45:34.254Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"b52b33ce3d15f699\""
+  "etag": "\"634f9f013a5a9e97\""
 }

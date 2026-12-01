@@ -3,7 +3,7 @@
   "airport_ident": "KOAJ",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:39:11.632Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"0cd1006e6706b23e\""
+  "etag": "\"1ae31cd8f03c898e\""
 }

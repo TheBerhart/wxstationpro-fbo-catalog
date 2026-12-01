@@ -3,7 +3,7 @@
   "airport_ident": "KMCB",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:39:11.632Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"4456a88f9dd39e5d\""
+  "etag": "\"aca9e0b300f8fd68\""
 }

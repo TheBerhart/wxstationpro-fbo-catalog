@@ -3,7 +3,7 @@
   "airport_ident": "KMBO",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:39:11.632Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"bfc152a91eb1f0c6\""
+  "etag": "\"2685a76c9f295c27\""
 }

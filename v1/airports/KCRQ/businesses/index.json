@@ -3,7 +3,7 @@
   "airport_ident": "KCRQ",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:45:34.254Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"f6722312c3253ffb\""
+  "etag": "\"33a0e788cb8a15d9\""
 }

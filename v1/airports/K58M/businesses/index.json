@@ -3,7 +3,7 @@
   "airport_ident": "K58M",
   "updated_at": "2025-01-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:45:34.254Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-01-01"
     }
   ],
-  "etag": "\"3c74d88a072c4cc9\""
+  "etag": "\"68b8cd55719e318f\""
 }

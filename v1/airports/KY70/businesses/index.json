@@ -3,7 +3,7 @@
   "airport_ident": "KY70",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:45:34.254Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"cec34e80233c4a2c\""
+  "etag": "\"3c16feb2b2b249f0\""
 }

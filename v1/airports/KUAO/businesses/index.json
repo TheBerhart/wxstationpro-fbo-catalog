@@ -3,7 +3,7 @@
   "airport_ident": "KUAO",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:45:34.254Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"98c13bd43565125b\""
+  "etag": "\"e6da3ebcc1d3085b\""
 }

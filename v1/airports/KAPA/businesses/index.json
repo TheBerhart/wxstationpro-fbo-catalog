@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KAPA",
-  "updated_at": "2026-11-30T00:00:00Z",
+  "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:45:34.254Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 5,
   "businesses": [
     {
@@ -56,8 +56,8 @@
       "website": "https://modern-aviation.com/?location=centennial-fbo",
       "email": "APA@modern-aviation.com",
       "street_address": "8207 InterPort Boulevard",
-      "hours": "Monday: Open 24 hours; Tuesday: Open 24 hours; Wednesday: Open 24 hours; Thursday: Open 24 hours; Friday: Open 24 hours; Saturday: Open 24 hours; Sunday: Open 24 hours",
-      "freq": null,
+      "hours": "24/7",
+      "freq": "129.62",
       "plus_code": "85FQH583+V63",
       "city": "Englewood",
       "state": "CO",
@@ -70,7 +70,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website|community-report",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-01"
     },
     {
       "name": "Signature Denver Centennial - North",
@@ -117,5 +117,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"aaee8190950f8b67\""
+  "etag": "\"8a7810a8d374fea3\""
 }

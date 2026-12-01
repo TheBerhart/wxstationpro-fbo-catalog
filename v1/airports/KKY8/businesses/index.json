@@ -3,7 +3,7 @@
   "airport_ident": "KKY8",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:39:11.632Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"720b1132824d4e1f\""
+  "etag": "\"b8a4ae621064c9e2\""
 }

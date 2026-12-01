@@ -3,7 +3,7 @@
   "airport_ident": "KBPI",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:45:34.254Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"028d6e6914a2c9a2\""
+  "etag": "\"54e0ee956e494ce8\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KFSW",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:45:34.254Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"7ebf7280309ac291\""
+  "etag": "\"e698f7e0e63915f6\""
 }

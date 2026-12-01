@@ -3,7 +3,7 @@
   "airport_ident": "KITO",
   "updated_at": "2026-09-10T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:39:11.632Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-10"
     }
   ],
-  "etag": "\"52504bd26062dcfc\""
+  "etag": "\"a570e17c6cfa5ad8\""
 }

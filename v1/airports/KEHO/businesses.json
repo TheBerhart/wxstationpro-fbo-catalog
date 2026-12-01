@@ -3,7 +3,7 @@
   "airport_ident": "KEHO",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:45:34.254Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"54ebc471f2c03b92\""
+  "etag": "\"094f4bcce68f4ac0\""
 }

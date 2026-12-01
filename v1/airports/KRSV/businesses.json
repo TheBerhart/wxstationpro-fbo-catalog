@@ -3,7 +3,7 @@
   "airport_ident": "KRSV",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:45:34.254Z",
+  "generated_at": "2026-12-01T21:55:56.523Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"4c2751992c0b17a7\""
+  "etag": "\"f0a4151eb6f0d1ee\""
 }
