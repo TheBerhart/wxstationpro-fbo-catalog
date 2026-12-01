@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMIW",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Marshalltown Aviation",
+      "phone": "641-752-0012",
+      "website": "https://www.miwairport.com/fbo.html",
+      "email": null,
+      "street_address": "2651 170th St, Marshalltown, IA 50158",
+      "hours": "Mon-Fri 8 am-6 pm; Sat-Sun 8 am-5 pm; after-hours call-out",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Marshalltown",
+      "state": "IA",
+      "airport_name": "Marshalltown Municipal Airport",
+      "icao": "KMIW",
+      "iata": "MIW",
+      "region": "US",
+      "services": "100LL and Jet A (Phillips 66); GPU; de-ice; pilot lounge; crew car; conference room; after-hours call-out",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"96a850db676cce2b\""
+}

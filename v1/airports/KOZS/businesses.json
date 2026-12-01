@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOZS",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lake Aviation Center",
+      "phone": "573-346-0300",
+      "website": "https://lakeaviationcenter.com/",
+      "email": null,
+      "street_address": "20 Airport Dr, Camdenton, MO 65020",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Camdenton",
+      "state": "MO",
+      "airport_name": "Camdenton Memorial-Lake Regional Airport",
+      "icao": "KOZS",
+      "iata": "OZS",
+      "region": "US",
+      "services": "100LL and Jet A+ attended; maintenance; hangars; oxygen; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"de42b4fa5e3ef636\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTNU",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Johnson Aviation",
+      "phone": "641-792-1292",
+      "website": null,
+      "email": null,
+      "street_address": "2901 Rusty Wallace Dr, Newton, IA 50208",
+      "hours": "Mon-Fri 0730-1800 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Newton",
+      "state": "IA",
+      "airport_name": "Newton Municipal Airport",
+      "icao": "KTNU",
+      "iata": "TNU",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"3fb2842dd0005140\""
+}

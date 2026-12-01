@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLBO",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Floyd W. Jones Lebanon Airport",
+      "phone": "417-532-7879",
+      "website": null,
+      "email": null,
+      "street_address": "2601 S Jefferson Ave, Lebanon, MO 65536",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Lebanon",
+      "state": "MO",
+      "airport_name": "Floyd W. Jones Lebanon Airport",
+      "icao": "KLBO",
+      "iata": "LBO",
+      "region": "US",
+      "services": "100LL and Jet A attended; rental cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"3a5dd51f5a373b6c\""
+}

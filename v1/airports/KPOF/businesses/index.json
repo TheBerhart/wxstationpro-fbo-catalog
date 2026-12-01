@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPOF",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Poplar Bluff Regional Business Airport",
+      "phone": "573-686-8669",
+      "website": null,
+      "email": null,
+      "street_address": "2903 Highway B East, Poplar Bluff, MO 63901",
+      "hours": null,
+      "freq": null,
+      "plus_code": "868FQM8G+7VG",
+      "city": "Poplar Bluff",
+      "state": "MO",
+      "airport_name": "Poplar Bluff Regional Business Airport",
+      "icao": "KPOF",
+      "iata": "POF",
+      "region": "US",
+      "services": "100LL 24-hour self-service and full service; Jet A full service by truck; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"d9802662cf5bf1a5\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCNC",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Chariton Municipal Airport",
+      "phone": "641-774-2599",
+      "website": null,
+      "email": null,
+      "street_address": "20199 US Hwy 34, Chariton, IA 50049",
+      "hours": "Mon-Fri irregular; Sat-Sun on call (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Chariton",
+      "state": "IA",
+      "airport_name": "Chariton Municipal Airport",
+      "icao": "KCNC",
+      "iata": "CNC",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"bd629c31c160f651\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDVP",
+  "updated_at": "2025-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Slayton Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1413 Highway 30, Slayton, MN 56172",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Slayton",
+      "state": "MN",
+      "airport_name": "Slayton Municipal Airport",
+      "icao": "KDVP",
+      "iata": "DVP",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-12-01"
+    }
+  ],
+  "etag": "\"068be3f25044a743\""
+}

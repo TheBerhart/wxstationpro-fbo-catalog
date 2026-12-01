@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4K6",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Heartland Aviation",
+      "phone": "641-664-1255",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Fri 0830-1730; Sat 0900-1200 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Bloomfield",
+      "state": "IA",
+      "airport_name": "Bloomfield Municipal Airport",
+      "icao": "K4K6",
+      "iata": "4K6",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"c52a0051f520b8e6\""
+}

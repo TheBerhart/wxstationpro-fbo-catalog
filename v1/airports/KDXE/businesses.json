@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDXE",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Dexter Municipal Airport",
+      "phone": "573-624-0018",
+      "website": "https://www.cityofdexter.org/airport.php",
+      "email": null,
+      "street_address": "1948 Harry Bennett Dr, Dexter, MO 63841",
+      "hours": "Fuel 24 hours (self-service)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Dexter",
+      "state": "MO",
+      "airport_name": "Dexter Municipal Airport",
+      "icao": "KDXE",
+      "iata": "DXE",
+      "region": "US",
+      "services": "100LL and Jet A 24-hour self-service; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"06ba50373718c1b4\""
+}

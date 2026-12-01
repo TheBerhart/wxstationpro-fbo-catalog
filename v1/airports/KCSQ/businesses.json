@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCSQ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "West Aviation",
+      "phone": "641-278-0203",
+      "website": null,
+      "email": null,
+      "street_address": "1945 Cherry Street Rd, Creston, IA 50801",
+      "hours": "Mon-Fri 0800-1700 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Creston",
+      "state": "IA",
+      "airport_name": "Creston Municipal Airport",
+      "icao": "KCSQ",
+      "iata": "CSQ",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"9f94e029c52793af\""
+}

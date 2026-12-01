@@ -3,7 +3,7 @@
   "airport_ident": "KAKQ",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:39:11.632Z",
+  "generated_at": "2026-12-01T20:45:34.254Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"9b06494e4bb883a4\""
+  "etag": "\"be9450f1a0067608\""
 }

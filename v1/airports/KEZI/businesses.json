@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEZI",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Classic Aircraft Services",
+      "phone": "309-312-1066",
+      "website": "https://www.kewaneeairport.com",
+      "email": null,
+      "street_address": "3761 Midland Rd, Kewanee, IL 61443",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Kewanee",
+      "state": "IL",
+      "airport_name": "Kewanee Municipal Airport-Marlee F. Anderson Field",
+      "icao": "KEZI",
+      "iata": "EZI",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"d160d2d1151df742\""
+}

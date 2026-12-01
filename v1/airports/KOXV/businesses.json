@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOXV",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Knoxville Aviation",
+      "phone": "641-891-6824",
+      "website": "https://www.knoxvilleaviation.com/",
+      "email": null,
+      "street_address": "1545 Hwy 14, Knoxville, IA 50138",
+      "hours": "Daily dawn-dusk (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Knoxville",
+      "state": "IA",
+      "airport_name": "Knoxville Municipal Airport",
+      "icao": "KOXV",
+      "iata": "OXV",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66; flight training; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"d9048534ae7df460\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3DW",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Springfield Flying Service",
+      "phone": "417-862-2418",
+      "website": "https://fly3dw.com",
+      "email": null,
+      "street_address": "2546 E Division St, Springfield, MO 65803",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Springfield",
+      "state": "MO",
+      "airport_name": "Springfield Downtown Airport",
+      "icao": "K3DW",
+      "iata": "3DW",
+      "region": "US",
+      "services": "100LL and Jet A self-service and full service; maintenance; pilot supplies; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"6b0caeaede232ef4\""
+}

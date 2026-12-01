@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHCD",
+  "updated_at": "2025-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "ASI Jet Ag",
+      "phone": "320-587-7615",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Hutchinson",
+      "state": "MN",
+      "airport_name": "Hutchinson Municipal-Butler Field",
+      "icao": "KHCD",
+      "iata": "HCD",
+      "region": "US",
+      "services": "100LL and Jet A (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-12-01"
+    }
+  ],
+  "etag": "\"f09ad07f9d2a0b90\""
+}

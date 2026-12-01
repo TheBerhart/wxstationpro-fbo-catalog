@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K05Y",
+  "updated_at": "2025-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Henning Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "23569 Airport Road, Henning, MN 56551",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Henning",
+      "state": "MN",
+      "airport_name": "Henning Municipal Airport",
+      "icao": "K05Y",
+      "iata": "05Y",
+      "region": "US",
+      "services": "100LL (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-12-01"
+    }
+  ],
+  "etag": "\"3e3d04e97e142f9b\""
+}

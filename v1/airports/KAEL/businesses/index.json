@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAEL",
+  "updated_at": "2025-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Albert Lea Airport Inc",
+      "phone": "507-373-0608",
+      "website": null,
+      "email": null,
+      "street_address": "400 Airport Road, Albert Lea, MN 56007",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Albert Lea",
+      "state": "MN",
+      "airport_name": "Albert Lea Municipal Airport",
+      "icao": "KAEL",
+      "iata": "AEL",
+      "region": "US",
+      "services": "100LL and Jet A (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-12-01"
+    }
+  ],
+  "etag": "\"d160bdbbbe84ec25\""
+}

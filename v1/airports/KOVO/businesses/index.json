@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOVO",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "North Vernon Municipal Airport",
+      "phone": "812-346-5223",
+      "website": "https://www.northvernon-in.gov/departments/airport.php",
+      "email": null,
+      "street_address": "645 E County Rd 450 N, North Vernon, IN 47265",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "North Vernon",
+      "state": "IN",
+      "airport_name": "North Vernon Municipal Airport",
+      "icao": "KOVO",
+      "iata": "OVO",
+      "region": "US",
+      "services": "Self-service or full-service fueling; Titan; flight school; maintenance shops; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"d0fe49cc7087a11b\""
+}

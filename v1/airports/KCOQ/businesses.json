@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCOQ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Venture North Aviation",
+      "phone": "218-451-0542",
+      "website": "https://www.venturenorthaviation.com/",
+      "email": null,
+      "street_address": "125 Wheaton Rd, Cloquet, MN 55720",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Cloquet",
+      "state": "MN",
+      "airport_name": "Cloquet-Carlton County Airport",
+      "icao": "KCOQ",
+      "iata": "COQ",
+      "region": "US",
+      "services": "100LL; Jet A; fuel and oil service; aircraft rental; heated hangar",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"b9d636eaac5b3429\""
+}

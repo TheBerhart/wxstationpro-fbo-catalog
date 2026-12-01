@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOXI",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Starke County Airport",
+      "phone": "574-772-5001",
+      "website": "https://starkecountyairport.com/",
+      "email": "scaa@starkecountyairport.com",
+      "street_address": "1795 N 200 E, Knox, IN 46534",
+      "hours": "Fuel 24 hours (credit card)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Knox",
+      "state": "IN",
+      "airport_name": "Starke County Airport",
+      "icao": "KOXI",
+      "iata": "OXI",
+      "region": "US",
+      "services": "24-hour self-service fuel (100LL, auto fuel, Jet A); tie-downs; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"c6f0fe236060ef3d\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRDK",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Red Oak Municipal Airport",
+      "phone": "712-274-3614",
+      "website": "https://www.city.redoakiowa.com/services/city_departments/airport.php",
+      "email": null,
+      "street_address": "1674 200th St, Red Oak, IA 51566",
+      "hours": "Mon-Fri 0800-1700 (DOT); fuel 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Red Oak",
+      "state": "IA",
+      "airport_name": "Red Oak Municipal Airport",
+      "icao": "KRDK",
+      "iata": "RDK",
+      "region": "US",
+      "services": "100LL and Jet A 24/7; terminal; courtesy car; conference room; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"a399279170eb16d6\""
+}

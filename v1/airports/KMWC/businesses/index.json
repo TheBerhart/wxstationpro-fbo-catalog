@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMWC",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Spring City Aviation",
+      "phone": "414-461-3222",
+      "website": "https://timmermanairport.com/",
+      "email": null,
+      "street_address": "9305 W Appleton Avenue, Milwaukee, WI 53225",
+      "hours": null,
+      "freq": null,
+      "plus_code": "86MH4X89+42C",
+      "city": "Milwaukee",
+      "state": "WI",
+      "airport_name": "Lawrence J. Timmerman Airport",
+      "icao": "KMWC",
+      "iata": "MWC",
+      "region": "US",
+      "services": "Jet A+ and 100LL full service; 100LL self-serve; Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"43e5619343b4d9f3\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHNB",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Dubois County Airport Authority",
+      "phone": "812-683-5454",
+      "website": "https://www.huntingburgairport.com/services",
+      "email": null,
+      "street_address": "2675 W 900 S, Huntingburg, IN 47542",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Huntingburg",
+      "state": "IN",
+      "airport_name": "Huntingburg Regional Airport",
+      "icao": "KHNB",
+      "iata": "HNB",
+      "region": "US",
+      "services": "Full-service FBO; mobile fuel delivery; GPU; courtesy car; aircraft rental",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"de54c7c162045995\""
+}

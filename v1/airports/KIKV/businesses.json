@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIKV",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Exec 1 Aviation",
+      "phone": "515-965-1020",
+      "website": "https://exec1aviation.com/fbo-services/",
+      "email": null,
+      "street_address": "3700 SE Convenience Blvd, Ankeny, IA 50021",
+      "hours": "Mon-Fri 0600-2200; Sat-Sun 0700-2000 (DOT)",
+      "freq": null,
+      "plus_code": "86H8MCWJ+766",
+      "city": "Ankeny",
+      "state": "IA",
+      "airport_name": "Ankeny Regional Airport",
+      "icao": "KIKV",
+      "iata": "IKV",
+      "region": "US",
+      "services": "100LL and Jet A (pre-mixed with Prist); line service; catering; courtesy vehicle; hangars; maintenance; charter",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"6811ace9c3dd8890\""
+}

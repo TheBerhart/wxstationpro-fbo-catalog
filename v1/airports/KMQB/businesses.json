@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMQB",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jet Air",
+      "phone": "309-833-3324",
+      "website": "https://www.jetairinc.com/kmqb/",
+      "email": null,
+      "street_address": "16190 E 1300th St, Macomb, IL 61455",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Macomb",
+      "state": "IL",
+      "airport_name": "Macomb Municipal Airport",
+      "icao": "KMQB",
+      "iata": "MQB",
+      "region": "US",
+      "services": "100LL and Jet A, full-service and self-serve; contract fuel; courtesy cars; after-hours service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"2c8c310c8c04f3f3\""
+}

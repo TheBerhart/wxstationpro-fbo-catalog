@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTKC",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tracy Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1640 Center Street, Tracy, MN 56175",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Tracy",
+      "state": "MN",
+      "airport_name": "Tracy Municipal Airport",
+      "icao": "KTKC",
+      "iata": "TKC",
+      "region": "US",
+      "services": "100LL (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"a43f82b2d06b9435\""
+}

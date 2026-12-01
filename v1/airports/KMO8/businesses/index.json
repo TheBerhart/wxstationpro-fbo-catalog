@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMO8",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "North Central Missouri Regional Airport",
+      "phone": "660-258-7317",
+      "website": "https://www.brookfieldcitymo.gov/1205/Airport",
+      "email": null,
+      "street_address": "28540 Jetway Rd, Brookfield, MO 64628",
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Brookfield",
+      "state": "MO",
+      "airport_name": "North Central Missouri Regional Airport",
+      "icao": "KMO8",
+      "iata": "MO8",
+      "region": "US",
+      "services": "100LL and Jet A 24-hour self-service; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"43e3e230f21426a0\""
+}

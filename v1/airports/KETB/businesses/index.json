@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KETB",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "West Bend Air",
+      "phone": "262-334-5603",
+      "website": "http://www.westbendair.com/",
+      "email": null,
+      "street_address": "330 Earl Stier Drive, West Bend, WI 53095",
+      "hours": null,
+      "freq": null,
+      "plus_code": "86MHCVG9+5J2",
+      "city": "West Bend",
+      "state": "WI",
+      "airport_name": "West Bend Municipal Airport",
+      "icao": "KETB",
+      "iata": "ETB",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Phillips 66; FBO",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"29fcbb83262b5dfa\""
+}

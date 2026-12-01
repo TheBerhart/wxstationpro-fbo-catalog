@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDTG",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Dwight Aero Service",
+      "phone": "815-584-2486",
+      "website": "http://dwightaeroservice.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Dwight",
+      "state": "IL",
+      "airport_name": "Dwight Airport",
+      "icao": "KDTG",
+      "iata": "DTG",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"d3b489eaf4b6be64\""
+}

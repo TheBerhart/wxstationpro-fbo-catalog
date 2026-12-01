@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K05C",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Griffith Aviation",
+      "phone": "800-247-7070",
+      "website": "https://www.griffithairport.com/",
+      "email": null,
+      "street_address": "1705 E Main St, Griffith, IN 46319",
+      "hours": "Mon-Fri 7:30 am-7 pm; Sat-Sun 8 am-5 pm; call-out by arrangement",
+      "freq": null,
+      "plus_code": null,
+      "city": "Griffith",
+      "state": "IN",
+      "airport_name": "Griffith-Merrillville Airport",
+      "icao": "K05C",
+      "iata": "05C",
+      "region": "US",
+      "services": "100LL; Jet A with Prist; GPU; quick turns; overnight hangar and parking; pilot lounge; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"e24898bba893bcae\""
+}

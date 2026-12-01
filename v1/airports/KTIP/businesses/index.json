@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTIP",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Rantoul National Aviation Center",
+      "phone": "217-979-2479",
+      "website": null,
+      "email": null,
+      "street_address": "6 Aviation Center Dr, Rantoul, IL 61866",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Rantoul",
+      "state": "IL",
+      "airport_name": "Rantoul National Aviation Center-Frank Elliott Field",
+      "icao": "KTIP",
+      "iata": "TIP",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"97c488d6382fc3b7\""
+}

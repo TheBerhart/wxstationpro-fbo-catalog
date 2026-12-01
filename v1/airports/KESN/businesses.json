@@ -3,7 +3,7 @@
   "airport_ident": "KESN",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:39:11.632Z",
+  "generated_at": "2026-12-01T20:45:34.254Z",
   "count": 4,
   "businesses": [
     {
@@ -95,5 +95,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"07f6645f1d1d138f\""
+  "etag": "\"6e719eb89c355080\""
 }

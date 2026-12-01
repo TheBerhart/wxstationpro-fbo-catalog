@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPRO",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Perry Municipal Airport",
+      "phone": "515-499-5088",
+      "website": "https://www.perryia.org/189/Perry-Municipal-Airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Sat 0800-1700 (DOT); fueling 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Perry",
+      "state": "IA",
+      "airport_name": "Perry Municipal Airport",
+      "icao": "KPRO",
+      "iata": "PRO",
+      "region": "US",
+      "services": "100LL and Jet A 24/7 fueling",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"7978c95b67727b51\""
+}

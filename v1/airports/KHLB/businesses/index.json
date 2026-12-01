@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHLB",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Epicenter Aviation",
+      "phone": "812-934-7593",
+      "website": "https://epiavi.com/",
+      "email": "fbo@epiavi.com",
+      "street_address": "25222 Enochsburg Rd, Batesville, IN 47006",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Batesville",
+      "state": "IN",
+      "airport_name": "Hillenbrand Industries Airport",
+      "icao": "KHLB",
+      "iata": "HLB",
+      "region": "US",
+      "services": "FBO services; Jet A (per NASR); hangars; helicopter support",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"101eac137d844754\""
+}

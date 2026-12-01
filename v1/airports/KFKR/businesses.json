@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFKR",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jet Access",
+      "phone": "(765) 654-6275",
+      "website": "https://www.flyjetaccess.com/fbo-locations/frankfort-regional-airport-fkr/",
+      "email": null,
+      "street_address": "3009 IN-28, Frankfort, IN 46041",
+      "hours": "Daily 8 am-5 pm; 24/7 call-out",
+      "freq": null,
+      "plus_code": null,
+      "city": "Frankfort",
+      "state": "IN",
+      "airport_name": "Frankfort Clinton County Regional Airport",
+      "icao": "KFKR",
+      "iata": "FKR",
+      "region": "US",
+      "services": "Full-service FBO; fueling; concierge; overnight heated hangar; crew and rental cars; 24/7 call-out",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"3e814e5801a2a715\""
+}

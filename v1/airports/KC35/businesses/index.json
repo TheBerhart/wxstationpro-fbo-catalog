@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC35",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Reedsburg Municipal Airport",
+      "phone": "608-524-2322",
+      "website": "https://www.reedsburgwi.gov/airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Office 8:00 am-4:00 pm; fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Reedsburg",
+      "state": "WI",
+      "airport_name": "Reedsburg Municipal Airport",
+      "icao": "KC35",
+      "iata": "C35",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24 hours; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"512eb070e45306ea\""
+}

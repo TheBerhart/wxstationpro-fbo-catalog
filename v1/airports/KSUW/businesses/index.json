@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSUW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Superior Flying Services",
+      "phone": "(715) 394-6444",
+      "website": "https://superiorflying.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Superior",
+      "state": "WI",
+      "airport_name": "Richard I. Bong Memorial Airport",
+      "icao": "KSUW",
+      "iata": "SUW",
+      "region": "US",
+      "services": "100LL and Jet A; Titan; FBO; aircraft rental; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"a9032bbc55d0a33d\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KI75",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Osceola Municipal Airport",
+      "phone": "641-342-7437",
+      "website": "https://osceolaia.net/city-of-osceola-departments/city-of-osceola-municipal-airport/",
+      "email": null,
+      "street_address": "1754 270th Ave, Osceola, IA 50213",
+      "hours": "Mon-Fri 0800-1400 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Osceola",
+      "state": "IA",
+      "airport_name": "Osceola Municipal Airport",
+      "icao": "KI75",
+      "iata": "I75",
+      "region": "US",
+      "services": "100LL 24-hour credit-card fuel (no Jet A)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"1ed20de03cf99030\""
+}

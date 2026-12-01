@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCAV",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Clarion Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "2076 210th St, Clarion, IA 50525",
+      "hours": "Terminal open 24/7 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Clarion",
+      "state": "IA",
+      "airport_name": "Clarion Municipal Airport",
+      "icao": "KCAV",
+      "iata": "CAV",
+      "region": "US",
+      "services": "100LL; Jet A per NASR",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"dde4406f933ae20d\""
+}

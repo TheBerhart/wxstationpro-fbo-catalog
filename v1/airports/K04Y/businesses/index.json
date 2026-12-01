@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K04Y",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hawley Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "21684 US-10, Hawley, MN 56549",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Hawley",
+      "state": "MN",
+      "airport_name": "Hawley Municipal Airport",
+      "icao": "K04Y",
+      "iata": "04Y",
+      "region": "US",
+      "services": "100LL (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"7dc88268e5b511ac\""
+}

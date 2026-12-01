@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCBG",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cambridge Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Cambridge",
+      "state": "MN",
+      "airport_name": "Cambridge Municipal Airport",
+      "icao": "KCBG",
+      "iata": "CBG",
+      "region": "US",
+      "services": "100LL (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"fe33b22c7b0f7295\""
+}

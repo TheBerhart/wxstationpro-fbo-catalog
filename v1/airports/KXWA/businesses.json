@@ -3,7 +3,7 @@
   "airport_ident": "KXWA",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:39:11.632Z",
+  "generated_at": "2026-12-01T20:45:34.254Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"430fda236d0760c3\""
+  "etag": "\"203c9e0fa063d61a\""
 }

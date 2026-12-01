@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMQJ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jet Access",
+      "phone": "(317) 335-3371",
+      "website": "https://www.flyjetaccess.com/fbo-locations/indianapolis-regional-airport-mqj/",
+      "email": null,
+      "street_address": "3867 N Aviation Way, Greenfield, IN 46140",
+      "hours": "Daily 6 am-9 pm; after-hours service available",
+      "freq": "122.975",
+      "plus_code": null,
+      "city": "Greenfield",
+      "state": "IN",
+      "airport_name": "Indianapolis Regional Airport",
+      "icao": "KMQJ",
+      "iata": "MQJ",
+      "region": "US",
+      "services": "Full-service FBO; Jet A and 100LL; contract fuel; after-hours service; crew cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"72cc771923cf6691\""
+}

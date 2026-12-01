@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOCQ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "J. Douglas Bake Municipal Airport",
+      "phone": "(920) 834-7727",
+      "website": "https://ocontoairport.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Oconto",
+      "state": "WI",
+      "airport_name": "Oconto-J. Douglas Bake Municipal Airport",
+      "icao": "KOCQ",
+      "iata": "OCQ",
+      "region": "US",
+      "services": "100LL self-serve 24 hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"f061f4276f632365\""
+}

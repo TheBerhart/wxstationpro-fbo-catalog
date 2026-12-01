@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPCD",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Perryville Regional Airport",
+      "phone": "573-605-1856",
+      "website": "https://www.cityofperryville.com/229/Airport",
+      "email": null,
+      "street_address": "1856 Highway H, Perryville, MO 63775",
+      "hours": "Airport open 24/7; Jet A M-F 7 a.m.-4 p.m., after hours by call-out",
+      "freq": null,
+      "plus_code": null,
+      "city": "Perryville",
+      "state": "MO",
+      "airport_name": "Perryville Regional Airport",
+      "icao": "KPCD",
+      "iata": "PCD",
+      "region": "US",
+      "services": "100LL self-serve 24/7; Jet A full-serve (call ahead); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"7a5c0625fed5126d\""
+}

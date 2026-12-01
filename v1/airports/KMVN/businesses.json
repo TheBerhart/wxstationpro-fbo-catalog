@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMVN",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "SRT Aviation",
+      "phone": "618-244-7746",
+      "website": "https://srtaviation.inc",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Mount Vernon",
+      "state": "IL",
+      "airport_name": "Mount Vernon Airport",
+      "icao": "KMVN",
+      "iata": "MVN",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"6778308090b8d583\""
+}

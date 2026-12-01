@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSLB",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bart's Flying Service",
+      "phone": "712-732-6494",
+      "website": null,
+      "email": null,
+      "street_address": "850 630th St, Storm Lake, IA 50588",
+      "hours": "Mon-Sat 0800-1700; Sun May-Sep 1000-1700 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Storm Lake",
+      "state": "IA",
+      "airport_name": "Storm Lake Municipal Airport",
+      "icao": "KSLB",
+      "iata": "SLB",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"a1e9c4f2491c3a39\""
+}

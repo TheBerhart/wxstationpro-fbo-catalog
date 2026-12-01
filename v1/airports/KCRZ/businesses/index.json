@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCRZ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Corning Municipal Airport",
+      "phone": "641-322-4230",
+      "website": "https://www.cityofcorningia.com/index.asp?SEC=F14F01FA-B5A3-4C1E-A6E0-9ED3FA951FFB&Type=B_BASIC",
+      "email": null,
+      "street_address": "1906 210th St, Corning, IA 50841",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Corning",
+      "state": "IA",
+      "airport_name": "Corning Municipal Airport",
+      "icao": "KCRZ",
+      "iata": "CRZ",
+      "region": "US",
+      "services": "100LL self-service credit-card pump",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0cf74c3755f11fc6\""
+}

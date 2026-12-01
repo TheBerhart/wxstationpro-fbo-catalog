@@ -3,7 +3,7 @@
   "airport_ident": "KGON",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:39:11.632Z",
+  "generated_at": "2026-12-01T20:45:34.254Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"93ba5084c2a67d8e\""
+  "etag": "\"4e6076ad1c6187bb\""
 }

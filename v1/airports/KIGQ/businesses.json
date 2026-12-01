@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIGQ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lansing Municipal Airport",
+      "phone": "708-418-5888",
+      "website": "https://lansingmunicipalairport.org/",
+      "email": null,
+      "street_address": "3250 Bob Malkas Dr, Lansing, IL 60438",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Lansing",
+      "state": "IL",
+      "airport_name": "Lansing Municipal Airport",
+      "icao": "KIGQ",
+      "iata": "IGQ",
+      "region": "US",
+      "services": "24/7 self-serve Phillips 66 fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"1b22c34645bd33ba\""
+}

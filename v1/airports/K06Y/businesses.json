@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K06Y",
+  "updated_at": "2025-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Herman Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "14501 290th Avenue, Herman, MN 56248",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Herman",
+      "state": "MN",
+      "airport_name": "Herman Municipal Airport",
+      "icao": "K06Y",
+      "iata": "06Y",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-12-01"
+    }
+  ],
+  "etag": "\"079ebd7b71ebfcaa\""
+}

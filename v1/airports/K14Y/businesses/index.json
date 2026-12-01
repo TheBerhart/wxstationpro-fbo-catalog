@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K14Y",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Todd Field",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "18794 Elm Drive, Long Prairie, MN 56347",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Long Prairie",
+      "state": "MN",
+      "airport_name": "Todd Field",
+      "icao": "K14Y",
+      "iata": "14Y",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"e1ecb4cd3bfb8ea5\""
+}

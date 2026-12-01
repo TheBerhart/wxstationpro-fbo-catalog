@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGWB",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Century Aviation",
+      "phone": "260-927-1845",
+      "website": "https://dekalbcountyairport.com/fboservices/fbo-century-aviation/",
+      "email": null,
+      "street_address": "2710 County Road 60, Suite 211, Auburn, IN 46706",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Auburn",
+      "state": "IN",
+      "airport_name": "Auburn-DeKalb Executive Airport",
+      "icao": "KGWB",
+      "iata": "GWB",
+      "region": "US",
+      "services": "Full-service fuel: Jet A with Prist and 100LL (Shell); maintenance; rental and crew cars; hangar; catering",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"b0fec4ef2d37bda5\""
+}

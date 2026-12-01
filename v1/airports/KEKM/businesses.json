@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEKM",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Indiana Flight Center",
+      "phone": "574-266-4040",
+      "website": "https://ifcjets.com/",
+      "email": null,
+      "street_address": "2246 Airport Dr, Elkhart, IN 46514",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Elkhart",
+      "state": "IN",
+      "airport_name": "Elkhart Municipal Airport",
+      "icao": "KEKM",
+      "iata": "EKM",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66; crew cars; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"609785aeeb108c25\""
+}

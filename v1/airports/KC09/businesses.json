@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC09",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Morris Municipal Airport",
+      "phone": "815-942-1600",
+      "website": "https://morrisil.org/morris-airport/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Morris",
+      "state": "IL",
+      "airport_name": "Morris Municipal Airport-James R. Washburn Field",
+      "icao": "KC09",
+      "iata": "C09",
+      "region": "US",
+      "services": "Full-service 100LL and Jet A; self-serve fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"522d6ac16b25c677\""
+}

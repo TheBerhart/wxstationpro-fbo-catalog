@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KUMP",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tom Wood Aviation",
+      "phone": "317-849-0840",
+      "website": "https://www.ind.com/business/general-aviation-airports/metropolitan-airport",
+      "email": null,
+      "street_address": "9913 Willow View Rd, Fishers, IN 46038",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Fishers",
+      "state": "IN",
+      "airport_name": "Indianapolis Metropolitan Airport",
+      "icao": "KUMP",
+      "iata": "UMP",
+      "region": "US",
+      "services": "Full-service FBO; Jet A and 100LL; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"7423900ea83f9476\""
+}

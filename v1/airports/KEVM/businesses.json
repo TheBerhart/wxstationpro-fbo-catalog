@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEVM",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Taconite Aviation",
+      "phone": "218-744-1428",
+      "website": null,
+      "email": null,
+      "street_address": "4280 Miller Trunk Road, Eveleth, MN 55734",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Eveleth",
+      "state": "MN",
+      "airport_name": "Eveleth-Virginia Municipal Airport",
+      "icao": "KEVM",
+      "iata": "EVM",
+      "region": "US",
+      "services": "100LL and Jet A (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"2636ec8299c06902\""
+}

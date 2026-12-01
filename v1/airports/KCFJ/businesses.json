@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCFJ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Crawfordsville Regional Airport",
+      "phone": "765-362-0070",
+      "website": "https://crawfordsville.net/187/Airport",
+      "email": null,
+      "street_address": "759 W County Rd 400 S, Crawfordsville, IN 47933",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Crawfordsville",
+      "state": "IN",
+      "airport_name": "Crawfordsville Regional Airport",
+      "icao": "KCFJ",
+      "iata": "CFJ",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Phillips 66; crew and rental cars; 24-hour after-hours service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"bb5a190e1b8fe194\""
+}

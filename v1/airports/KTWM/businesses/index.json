@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTWM",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "TH Aero",
+      "phone": "218-830-0470",
+      "website": null,
+      "email": null,
+      "street_address": "418 12th Ave, Two Harbors, MN 55616",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Two Harbors",
+      "state": "MN",
+      "airport_name": "Richard B Helgeson Airport",
+      "icao": "KTWM",
+      "iata": "TWM",
+      "region": "US",
+      "services": "100LL and Jet A (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"692c5c43774052e3\""
+}

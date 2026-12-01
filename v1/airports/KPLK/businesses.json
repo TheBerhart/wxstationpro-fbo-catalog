@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPLK",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "M. Graham Clark Downtown Airport",
+      "phone": "417-332-1848",
+      "website": "https://flyplk.com",
+      "email": null,
+      "street_address": "491 Blue Sky Ln, Hollister, MO 65672",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Branson",
+      "state": "MO",
+      "airport_name": "M. Graham Clark Downtown Airport (Branson Taney County)",
+      "icao": "KPLK",
+      "iata": "PLK",
+      "region": "US",
+      "services": "100LL and Jet A attended; maintenance; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"d8fa8c8851ae4303\""
+}

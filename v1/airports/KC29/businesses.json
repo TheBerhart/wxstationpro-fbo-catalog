@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC29",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Morey Airplane Company",
+      "phone": "(608) 836-1711",
+      "website": "https://www.moreyairport.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": "86MG4F69+RPF",
+      "city": "Middleton",
+      "state": "WI",
+      "airport_name": "Middleton Municipal Airport-Morey Field",
+      "icao": "KC29",
+      "iata": "C29",
+      "region": "US",
+      "services": "100LL, Jet A+ and UL94 (per NASR); full-service FBO",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ff383886d6132270\""
+}

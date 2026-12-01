@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFLD",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fond du Lac Skyport",
+      "phone": "(920) 922-6000",
+      "website": "https://www.fdlskyport.com/",
+      "email": null,
+      "street_address": "260 S Rolling Meadows Dr, Fond du Lac, WI 54937",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Fond du Lac",
+      "state": "WI",
+      "airport_name": "Fond du Lac County Airport",
+      "icao": "KFLD",
+      "iata": "FLD",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Titan; full-service FBO",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e3d719f177c1c06c\""
+}

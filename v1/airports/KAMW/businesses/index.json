@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAMW",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Central Iowa Air Service",
+      "phone": "515-292-9056",
+      "website": "https://northiowaair.com/central-iowa-air-service/",
+      "email": null,
+      "street_address": "2520 Airport Dr, Ames, IA 50010",
+      "hours": "Mon-Fri 6 am-7 pm; Sat-Sun 7 am-7 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Ames",
+      "state": "IA",
+      "airport_name": "Ames Municipal Airport",
+      "icao": "KAMW",
+      "iata": "AMW",
+      "region": "US",
+      "services": "100LL and Jet A full service; line service; de-icing; GPU; lavatory; oxygen; 24-hour pilot lounge; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"a1bbcd8b68dccf36\""
+}

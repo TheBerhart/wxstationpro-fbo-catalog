@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3GV",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "East Kansas City Airport",
+      "phone": "816-229-8868",
+      "website": "https://3gvairport.com",
+      "email": null,
+      "street_address": "600 EE Kirby Rd, Grain Valley, MO 64029",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Grain Valley",
+      "state": "MO",
+      "airport_name": "East Kansas City Airport",
+      "icao": "K3GV",
+      "iata": "3GV",
+      "region": "US",
+      "services": "100LL and Jet A 24-hour self-service; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"8ad22bb7b63da3db\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC89",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sylvania Airport",
+      "phone": "(847) 445-7817",
+      "website": "https://www.sylvaniaairport.com/",
+      "email": null,
+      "street_address": "2624 S Sylvania Ave, Sturtevant, WI 53177",
+      "hours": null,
+      "freq": null,
+      "plus_code": "86JJP23V+5H9",
+      "city": "Sturtevant",
+      "state": "WI",
+      "airport_name": "Sylvania Airport",
+      "icao": "KC89",
+      "iata": "C89",
+      "region": "US",
+      "services": "100LL (24 hours per NASR); flight training; rental",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"cfff61af6d6b995f\""
+}

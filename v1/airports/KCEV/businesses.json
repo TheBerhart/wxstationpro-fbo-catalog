@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCEV",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mettel Field Airport",
+      "phone": "765-825-5581",
+      "website": "https://connersvillein.gov/airport-mettel-field/",
+      "email": "airport@connersvillein.gov",
+      "street_address": "500 Airport Dr, Connersville, IN 47331",
+      "hours": "Daily 8 am-5 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Connersville",
+      "state": "IN",
+      "airport_name": "Mettel Field",
+      "icao": "KCEV",
+      "iata": "CEV",
+      "region": "US",
+      "services": "Self-service Jet A and AvGas (credit card); courtesy car with fuel purchase; hangar rental",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"e320dfe65366a452\""
+}

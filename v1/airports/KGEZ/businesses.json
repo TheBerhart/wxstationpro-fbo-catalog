@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGEZ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Shelbyville Aviation",
+      "phone": "317-392-1284",
+      "website": null,
+      "email": null,
+      "street_address": "3529 N 100 W, Shelbyville, IN 46176",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Shelbyville",
+      "state": "IN",
+      "airport_name": "Shelbyville Municipal Airport",
+      "icao": "KGEZ",
+      "iata": "GEZ",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"337a5377a4d8f2d5\""
+}

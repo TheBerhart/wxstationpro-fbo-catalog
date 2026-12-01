@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSIK",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sikeston Memorial Municipal Airport",
+      "phone": "573-471-2037",
+      "website": "https://sikeston.org/departments/airport.php",
+      "email": null,
+      "street_address": "160 Airport Dr, Sikeston, MO 63801",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Sikeston",
+      "state": "MO",
+      "airport_name": "Sikeston Memorial Municipal Airport",
+      "icao": "KSIK",
+      "iata": "SIK",
+      "region": "US",
+      "services": "Jet A full service; 100LL self-service; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"b3286ceddff9c8a2\""
+}

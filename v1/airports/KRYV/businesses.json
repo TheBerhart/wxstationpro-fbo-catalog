@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRYV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wisconsin Aviation",
+      "phone": "(920) 261-4567",
+      "website": "https://www.wisconsinaviation.com/FBO-Watertown",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": "86MH57CC+HQC",
+      "city": "Watertown",
+      "state": "WI",
+      "airport_name": "Watertown Municipal Airport",
+      "icao": "KRYV",
+      "iata": "RYV",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Avfuel; full-service FBO",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"c1cc252210d44cd7\""
+}

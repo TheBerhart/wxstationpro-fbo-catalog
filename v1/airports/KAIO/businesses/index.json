@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAIO",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Airworks",
+      "phone": "712-243-3056",
+      "website": null,
+      "email": null,
+      "street_address": "59706 Airport Rd, Atlantic, IA 50022",
+      "hours": "Mon-Fri 0800-1700; Sat 0800-1200 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Atlantic",
+      "state": "IA",
+      "airport_name": "Atlantic Municipal Airport",
+      "icao": "KAIO",
+      "iata": "AIO",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0d5d2dc77b8a6a34\""
+}

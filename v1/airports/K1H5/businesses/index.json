@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1H5",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Willow Springs Memorial Airport",
+      "phone": "417-469-2107",
+      "website": null,
+      "email": null,
+      "street_address": "900 State Highway DD, Willow Springs, MO 65793",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Willow Springs",
+      "state": "MO",
+      "airport_name": "Willow Springs Memorial Airport",
+      "icao": "K1H5",
+      "iata": "1H5",
+      "region": "US",
+      "services": "100LL attended",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"f4b9f602659a5913\""
+}

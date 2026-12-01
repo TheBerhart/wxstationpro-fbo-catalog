@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHIG",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Higginsville Industrial Municipal Airport",
+      "phone": "660-584-3339",
+      "website": null,
+      "email": null,
+      "street_address": "11667 Airport Rd, Higginsville, MO 64037",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Higginsville",
+      "state": "MO",
+      "airport_name": "Higginsville Industrial Municipal Airport",
+      "icao": "KHIG",
+      "iata": "HIG",
+      "region": "US",
+      "services": "100LL 24-hour self-service; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"00d9d2ee53e7a43d\""
+}

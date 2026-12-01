@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3CU",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cable Union Airport",
+      "phone": "(715) 798-3240",
+      "website": "https://townofcable.com/cable-union-airport/",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Cable",
+      "state": "WI",
+      "airport_name": "Cable Union Airport",
+      "icao": "K3CU",
+      "iata": "3CU",
+      "region": "US",
+      "services": "100LL self-serve 24/7",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"8c924c3fa6c1e3a9\""
+}

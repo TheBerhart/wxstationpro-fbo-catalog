@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K92C",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Blue Skies Aviation",
+      "phone": "(920) 822-3644",
+      "website": null,
+      "email": null,
+      "street_address": "3736 State Road 32, Pulaski, WI 54162",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Pulaski",
+      "state": "WI",
+      "airport_name": "Carter Airport",
+      "icao": "K92C",
+      "iata": "92C",
+      "region": "US",
+      "services": "100LL and UL94 (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"609c2b22156c7aef\""
+}

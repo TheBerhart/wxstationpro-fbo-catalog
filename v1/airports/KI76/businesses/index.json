@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KI76",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Peru Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1635 N 400 W, Peru, IN 46970",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Peru",
+      "state": "IN",
+      "airport_name": "Peru Municipal Airport",
+      "icao": "KI76",
+      "iata": "I76",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"87a0ee16871e83dc\""
+}

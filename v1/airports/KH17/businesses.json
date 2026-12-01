@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KH17",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Buffalo Municipal Airport",
+      "phone": "417-345-2701",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Buffalo",
+      "state": "MO",
+      "airport_name": "Buffalo Municipal Airport",
+      "icao": "KH17",
+      "iata": "H17",
+      "region": "US",
+      "services": "100LL self-service (not attended)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"221bc612c04e9b81\""
+}

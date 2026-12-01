@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRPJ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Rochelle Municipal Airport",
+      "phone": "815-562-8619",
+      "website": "http://www.flyrpj.com",
+      "email": null,
+      "street_address": "1201 W Gurler Rd, Rochelle, IL 61068",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Rochelle",
+      "state": "IL",
+      "airport_name": "Rochelle Municipal Airport-Koritz Field",
+      "icao": "KRPJ",
+      "iata": "RPJ",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0fd9d13a806ca9d8\""
+}

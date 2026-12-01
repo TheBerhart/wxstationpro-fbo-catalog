@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPNM",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Princeton Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "705 2nd Street N, Princeton, MN 55371",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": "86Q8H96V+9JR",
+      "city": "Princeton",
+      "state": "MN",
+      "airport_name": "Princeton Municipal Airport",
+      "icao": "KPNM",
+      "iata": "PNM",
+      "region": "US",
+      "services": "100LL (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"6df5f2a79463d4bc\""
+}

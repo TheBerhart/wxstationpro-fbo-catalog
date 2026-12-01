@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDEH",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Connell Flying Service",
+      "phone": "563-382-8338",
+      "website": "https://www.decorahia.org/departments/decorah-airport",
+      "email": null,
+      "street_address": "1705 State Hwy 9, Decorah, IA 52101",
+      "hours": "Mon-Fri 0800-1700; weekends on call (DOT); city page: FBO 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Decorah",
+      "state": "IA",
+      "airport_name": "Decorah Municipal Airport",
+      "icao": "KDEH",
+      "iata": "DEH",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"d81978a926143942\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDLL",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Spring City Aviation",
+      "phone": "(608) 356-2270",
+      "website": "https://springcityaviation.com/baraboo-wisconsin-dells-location/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Baraboo",
+      "state": "WI",
+      "airport_name": "Baraboo-Wisconsin Dells Regional Airport",
+      "icao": "KDLL",
+      "iata": "DLL",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Avfuel; FBO",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"3e1a82e87ff50c45\""
+}

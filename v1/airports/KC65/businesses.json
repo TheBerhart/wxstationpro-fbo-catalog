@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC65",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Plymouth Municipal Airport",
+      "phone": "574-935-5152",
+      "website": null,
+      "email": "airport@plymouthin.com",
+      "street_address": "301 Airport Rd, Plymouth, IN 46563",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Plymouth",
+      "state": "IN",
+      "airport_name": "Plymouth Municipal Airport",
+      "icao": "KC65",
+      "iata": "C65",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"88616327b0c7c72c\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFFM",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sky Crew Services",
+      "phone": "218-739-3733",
+      "website": null,
+      "email": null,
+      "street_address": "4005 Highway 210 West, Fergus Falls, MN 56537",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Fergus Falls",
+      "state": "MN",
+      "airport_name": "Fergus Falls Regional Airport",
+      "icao": "KFFM",
+      "iata": "FFM",
+      "region": "US",
+      "services": "100LL and Jet A (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"f093e6191e0c73e3\""
+}

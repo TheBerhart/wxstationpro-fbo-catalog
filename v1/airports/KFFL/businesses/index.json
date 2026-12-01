@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFFL",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fairfield Flying Service",
+      "phone": "641-472-3166",
+      "website": null,
+      "email": null,
+      "street_address": "2013 Airport Rd, Fairfield, IA 52556",
+      "hours": "Mon-Fri 0730-1630; Sat-Sun on call (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Fairfield",
+      "state": "IA",
+      "airport_name": "Fairfield Municipal Airport",
+      "icao": "KFFL",
+      "iata": "FFL",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"894ddff6945058dd\""
+}

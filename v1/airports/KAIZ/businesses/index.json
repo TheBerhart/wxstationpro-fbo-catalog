@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAIZ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lee C. Fine Airport",
+      "phone": "573-348-5251",
+      "website": "https://osagebeach-mo.gov/914/Lee-C-Fine-Airport-AIZ",
+      "email": null,
+      "street_address": "1111 Lee C Fine Rd, Brumley, MO 65017",
+      "hours": "Airport office daily 8 a.m.-6 p.m.",
+      "freq": "122.8",
+      "plus_code": "86C94C2X+5R4",
+      "city": "Kaiser/Lake Ozark",
+      "state": "MO",
+      "airport_name": "Lee C Fine Memorial Airport",
+      "icao": "KAIZ",
+      "iata": "AIZ",
+      "region": "US",
+      "services": "Full-service 100LL and Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"dd0ce9aa7775ae27\""
+}

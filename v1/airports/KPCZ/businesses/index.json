@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPCZ",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Waupaca Municipal Airport",
+      "phone": "(920) 867-3070",
+      "website": "https://cityofwaupaca.org/departments/airport/",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Waupaca",
+      "state": "WI",
+      "airport_name": "Waupaca Municipal Airport",
+      "icao": "KPCZ",
+      "iata": "PCZ",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24 hours; Avfuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"86e59bebbe7af112\""
+}

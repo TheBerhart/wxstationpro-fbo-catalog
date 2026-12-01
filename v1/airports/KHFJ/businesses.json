@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHFJ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Monett Regional Airport",
+      "phone": "417-476-5112",
+      "website": "https://www.monettmo.gov/158/Airport",
+      "email": null,
+      "street_address": "1215 State Highway 97, Pierce City, MO 65723",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Monett",
+      "state": "MO",
+      "airport_name": "Monett Regional Airport",
+      "icao": "KHFJ",
+      "iata": "HFJ",
+      "region": "US",
+      "services": "100LL self-service; Jet A on call",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"de108814ad446af9\""
+}

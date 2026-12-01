@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLRY",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lawrence Smith Memorial Airport",
+      "phone": "816-380-5039",
+      "website": "https://ci.harrisonville.mo.us/index.aspx?NID=165",
+      "email": null,
+      "street_address": "27503 State Route 7 S, Harrisonville, MO 64701",
+      "hours": "Fuel 24/7",
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Harrisonville",
+      "state": "MO",
+      "airport_name": "Lawrence Smith Memorial Airport",
+      "icao": "KLRY",
+      "iata": "LRY",
+      "region": "US",
+      "services": "100LL 24/7 self-service; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"ba67c98d2825652f\""
+}

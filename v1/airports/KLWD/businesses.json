@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLWD",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lamoni Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Lamoni",
+      "state": "IA",
+      "airport_name": "Lamoni Municipal Airport",
+      "icao": "KLWD",
+      "iata": "LWD",
+      "region": "US",
+      "services": "100LL 24-hour self-serve fuel (DOT)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"95aa31bdd70163c8\""
+}

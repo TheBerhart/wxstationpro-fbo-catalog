@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIMS",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Madison Regional Airport",
+      "phone": "812-273-1914",
+      "website": "https://www.madisonregionalairport.com/fboservices.html",
+      "email": null,
+      "street_address": "3919 W IMS Ln, Madison, IN 47250",
+      "hours": "Open 7 days; summer 8 am-6 pm, winter 8 am-5 pm",
+      "freq": null,
+      "plus_code": "86CPQG6Q+38J",
+      "city": "Madison",
+      "state": "IN",
+      "airport_name": "Madison Regional Airport",
+      "icao": "KIMS",
+      "iata": "IMS",
+      "region": "US",
+      "services": "Jet A full service; 100LL; contract fuel; pilot lounge; courtesy car; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"a8971df007f3ecbd\""
+}

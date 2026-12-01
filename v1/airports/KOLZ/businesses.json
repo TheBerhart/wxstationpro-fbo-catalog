@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOLZ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sky Valley Aviation",
+      "phone": "319-290-2706",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Daily 0800-dusk (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Oelwein",
+      "state": "IA",
+      "airport_name": "Oelwein Municipal Airport",
+      "icao": "KOLZ",
+      "iata": "OLZ",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"8ee25ae05dcb2109\""
+}

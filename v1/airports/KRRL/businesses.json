@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRRL",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Merrill Municipal Airport",
+      "phone": "715-536-2024",
+      "website": "https://ci.merrill.wi.us/airport",
+      "email": null,
+      "street_address": "N2241 Airport Rd, Merrill, WI 54452",
+      "hours": "8:00 am-5:00 pm Mon-Sat, 9:00 am-4:00 pm Sun; fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Merrill",
+      "state": "WI",
+      "airport_name": "Merrill Municipal Airport",
+      "icao": "KRRL",
+      "iata": "RRL",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Phillips 66; self-serve 24 hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"133a7002ebadbf45\""
+}

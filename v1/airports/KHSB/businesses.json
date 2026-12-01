@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHSB",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Harrisburg-Raleigh Airport",
+      "phone": "618-253-7806",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Harrisburg",
+      "state": "IL",
+      "airport_name": "Harrisburg-Raleigh Airport",
+      "icao": "KHSB",
+      "iata": "HSB",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"589443c1ae504551\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMCX",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "MCX Aero",
+      "phone": "574-583-9900",
+      "website": "https://mcxaero.godaddysites.com/",
+      "email": null,
+      "street_address": "2222 S Airport Rd, Monticello, IN 47960",
+      "hours": "8 am-4 pm; reduced hours in winter; self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Monticello",
+      "state": "IN",
+      "airport_name": "White County Airport",
+      "icao": "KMCX",
+      "iata": "MCX",
+      "region": "US",
+      "services": "Self-serve 100LL and Jet A 24 hours; Jet A truck by appointment; light maintenance by schedule",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"148008fc2094d7b9\""
+}

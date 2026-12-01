@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPLD",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Portland Municipal Airport",
+      "phone": "260-729-5233",
+      "website": "https://thecityofportland.net/municipal-airport",
+      "email": null,
+      "street_address": "661 W County Rd 100 N, Portland, IN 47371",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Portland",
+      "state": "IN",
+      "airport_name": "Portland Municipal Airport",
+      "icao": "KPLD",
+      "iata": "PLD",
+      "region": "US",
+      "services": "24-hour self-fueling pump (100LL; Jet A per NASR); courtesy car; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"c421104ed2db4443\""
+}

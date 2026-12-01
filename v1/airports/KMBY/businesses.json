@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMBY",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Omar N. Bradley Regional Airport",
+      "phone": "660-263-4835",
+      "website": "https://www.moberlymo.org/321/Omar-N-Bradley-Regional-Airport",
+      "email": null,
+      "street_address": "3600 E Outer Rd, Moberly, MO 65270",
+      "hours": "Full service 8 a.m.-5 p.m.",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Moberly",
+      "state": "MO",
+      "airport_name": "Omar N. Bradley Regional Airport",
+      "icao": "KMBY",
+      "iata": "MBY",
+      "region": "US",
+      "services": "100LL and Jet A+ 24-hour self-service; full service 8 a.m.-5 p.m.; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"2192b67e898bc10c\""
+}

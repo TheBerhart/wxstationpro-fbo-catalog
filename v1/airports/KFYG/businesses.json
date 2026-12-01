@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFYG",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Washington Aviation",
+      "phone": "636-433-5454",
+      "website": "https://washav.com",
+      "email": null,
+      "street_address": "12958 Highway 47, Marthasville, MO 63357",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Washington",
+      "state": "MO",
+      "airport_name": "Washington Regional Airport",
+      "icao": "KFYG",
+      "iata": "FYG",
+      "region": "US",
+      "services": "100LL and Jet A attended; maintenance; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"5aba229a3bd92ca0\""
+}

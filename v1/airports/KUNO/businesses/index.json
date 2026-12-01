@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KUNO",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "West Plains Regional Airport",
+      "phone": "417-257-1530",
+      "website": "https://westplains.gov/departments/transportation/airport/",
+      "email": null,
+      "street_address": "4523 County Rd 2340, Pomona, MO 65789",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Pomona",
+      "state": "MO",
+      "airport_name": "West Plains Regional Airport",
+      "icao": "KUNO",
+      "iata": "UNO",
+      "region": "US",
+      "services": "100LL and Jet A self-service; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"f340379dc4de2e87\""
+}

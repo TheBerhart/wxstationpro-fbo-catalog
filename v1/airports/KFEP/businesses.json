@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFEP",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Freeport Aviation LLC",
+      "phone": "815-232-1078",
+      "website": "https://www.cityoffreeport.org/government/departments/albertus_airport.php",
+      "email": null,
+      "street_address": "1255 East Airport Road, Freeport, IL 61032",
+      "hours": "FBO office Mon-Fri from 8:30 am (see city page)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Freeport",
+      "state": "IL",
+      "airport_name": "Albertus Airport",
+      "icao": "KFEP",
+      "iata": "FEP",
+      "region": "US",
+      "services": "24-hour self-serve 100LL (card); full-service Jet A by truck",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"ea2ddbecf7e4acb6\""
+}

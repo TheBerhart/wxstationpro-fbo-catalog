@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGLY",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Clinton Airport Association",
+      "phone": "660-885-8889",
+      "website": "https://www.cityofclintonmo.gov/community/clinton_regional_airport.php",
+      "email": null,
+      "street_address": "396 E Hwy 7, Clinton, MO 64735",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Clinton",
+      "state": "MO",
+      "airport_name": "Clinton Regional Airport",
+      "icao": "KGLY",
+      "iata": "GLY",
+      "region": "US",
+      "services": "100LL and Jet A self and full service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"b5ce3f56b203fafc\""
+}

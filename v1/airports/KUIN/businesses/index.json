@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KUIN",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Great River Aviation",
+      "phone": "217-885-3353",
+      "website": "https://griveraviation.com/Quincy",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Quincy",
+      "state": "IL",
+      "airport_name": "Quincy Regional Airport-Baldwin Field",
+      "icao": "KUIN",
+      "iata": "UIN",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"46e19039ebc6d9a2\""
+}

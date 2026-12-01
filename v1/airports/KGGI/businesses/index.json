@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGGI",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lowry Flying Service",
+      "phone": "641-236-0188",
+      "website": null,
+      "email": null,
+      "street_address": "1607 West St S, Grinnell, IA 50112",
+      "hours": "Mon-Fri 0800-1700 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Grinnell",
+      "state": "IA",
+      "airport_name": "Grinnell Regional Airport",
+      "icao": "KGGI",
+      "iata": "GGI",
+      "region": "US",
+      "services": "100LL and Jet A; 24-hour fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"173792f91d9dae04\""
+}

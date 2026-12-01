@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDNS",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Denison Municipal Airport",
+      "phone": "712-263-6424",
+      "website": "https://denisonia.com/airport/",
+      "email": null,
+      "street_address": "2587 Airport Rd, Denison, IA 51442",
+      "hours": "Daily 0800-1700 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Denison",
+      "state": "IA",
+      "airport_name": "Denison Municipal Airport",
+      "icao": "KDNS",
+      "iata": "DNS",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"37f01459d9f81360\""
+}

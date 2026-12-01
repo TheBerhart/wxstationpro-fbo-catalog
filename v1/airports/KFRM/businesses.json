@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFRM",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fairmont Municipal Airport",
+      "phone": "507-235-6160",
+      "website": "https://fairmont.org/airport/",
+      "email": null,
+      "street_address": "2159 E Blue Earth Ave, Fairmont, MN 56031",
+      "hours": "Fuel 24/7 with credit card; attended Mon-Fri 0800-1700",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Fairmont",
+      "state": "MN",
+      "airport_name": "Fairmont Municipal Airport",
+      "icao": "KFRM",
+      "iata": "FRM",
+      "region": "US",
+      "services": "100LL; Jet A; attended and unattended fueling; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"34d10fed6c58d812\""
+}

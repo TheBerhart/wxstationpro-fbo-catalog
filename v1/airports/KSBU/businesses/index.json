@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSBU",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Blue Earth Flying Service",
+      "phone": "507-526-7264",
+      "website": null,
+      "email": null,
+      "street_address": "7575 Highway 169, Blue Earth, MN 56013",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Blue Earth",
+      "state": "MN",
+      "airport_name": "Blue Earth Municipal Airport",
+      "icao": "KSBU",
+      "iata": "SBU",
+      "region": "US",
+      "services": "100LL and Jet A (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"2633cffef3d0ff3e\""
+}

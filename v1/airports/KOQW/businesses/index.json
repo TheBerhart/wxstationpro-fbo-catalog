@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOQW",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Maquoketa Municipal Airport",
+      "phone": "563-652-2484",
+      "website": "https://www.maquoketaia.com/1248/Airport",
+      "email": null,
+      "street_address": "2215 134th Ave, Maquoketa, IA 52060",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Maquoketa",
+      "state": "IA",
+      "airport_name": "Maquoketa Municipal Airport",
+      "icao": "KOQW",
+      "iata": "OQW",
+      "region": "US",
+      "services": "100LL self-service (credit card); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"74f0cc0a8ba318f9\""
+}

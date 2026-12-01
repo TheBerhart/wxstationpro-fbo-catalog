@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSAR",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sparta Aero Services",
+      "phone": "618-443-2002",
+      "website": "https://ksarairport.com/",
+      "email": null,
+      "street_address": "1800 N Market St, Sparta, IL 62286",
+      "hours": "Mon-Thu 8 am-5 pm; Fri 8 am-4 pm; Sat 8 am-3 pm; Sun closed",
+      "freq": null,
+      "plus_code": null,
+      "city": "Sparta",
+      "state": "IL",
+      "airport_name": "Sparta Community Airport-Hunter Field",
+      "icao": "KSAR",
+      "iata": "SAR",
+      "region": "US",
+      "services": "FBO services; Phillips 66 fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"b00ea1af8b661d95\""
+}

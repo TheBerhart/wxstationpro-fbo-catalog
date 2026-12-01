@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K10C",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "JB Aviation",
+      "phone": "815-648-2433",
+      "website": "https://flywithjb.com/",
+      "email": null,
+      "street_address": "5112 Greenwood Rd, Wonder Lake, IL 60097",
+      "hours": "FBO open daily 8 am-5 pm; closed holidays",
+      "freq": null,
+      "plus_code": null,
+      "city": "Greenwood",
+      "state": "IL",
+      "airport_name": "Galt Field",
+      "icao": "K10C",
+      "iata": "10C",
+      "region": "US",
+      "services": "100LL; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"d680f0e8a682e9ed\""
+}

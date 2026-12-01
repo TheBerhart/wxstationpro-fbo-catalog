@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KK15",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Grand Glaize Airport",
+      "phone": "573-348-4469",
+      "website": "https://osagebeach-mo.gov/913/Grand-Glaize-Airport-K15",
+      "email": null,
+      "street_address": "957 Airport Rd, Osage Beach, MO 65065",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Osage Beach",
+      "state": "MO",
+      "airport_name": "Grand Glaize-Osage Beach Airport",
+      "icao": "KK15",
+      "iata": "K15",
+      "region": "US",
+      "services": "Full-service 100LL and Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"6f6511aef15d77dc\""
+}

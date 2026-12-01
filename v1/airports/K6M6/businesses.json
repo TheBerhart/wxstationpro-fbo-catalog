@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K6M6",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lewis County Airport Authority",
+      "phone": "660-341-1304",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Monticello",
+      "state": "MO",
+      "airport_name": "Lewis County Regional Airport",
+      "icao": "K6M6",
+      "iata": "6M6",
+      "region": "US",
+      "services": "100LL on call (cash or check)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"d97fbbcc3d161fef\""
+}

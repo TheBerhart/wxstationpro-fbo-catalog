@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFBL",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Quality Aviation",
+      "phone": "507-332-0140",
+      "website": null,
+      "email": null,
+      "street_address": "3401 Highway 21 West, Faribault, MN 55021",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": "86P88MHV+4J9",
+      "city": "Faribault",
+      "state": "MN",
+      "airport_name": "Faribault Municipal-Liz Wall Strohfus Field",
+      "icao": "KFBL",
+      "iata": "FBL",
+      "region": "US",
+      "services": "100LL and Jet A (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"b3325617f220cb35\""
+}

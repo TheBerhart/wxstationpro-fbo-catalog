@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFOA",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Flora Municipal Airport",
+      "phone": "618-662-2823",
+      "website": "https://claycountyillinois.org/airport/",
+      "email": null,
+      "street_address": "1 Airport Rd, Flora, IL 62839",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Flora",
+      "state": "IL",
+      "airport_name": "Flora Municipal Airport",
+      "icao": "KFOA",
+      "iata": "FOA",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"e27941f7d118e893\""
+}

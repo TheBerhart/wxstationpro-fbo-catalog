@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KROS",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hawk Aviation",
+      "phone": "320-358-3665",
+      "website": null,
+      "email": null,
+      "street_address": "51601 Forest Boulevard, Rush City, MN 55069",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Rush City",
+      "state": "MN",
+      "airport_name": "Rush City Regional Airport",
+      "icao": "KROS",
+      "iata": "ROS",
+      "region": "US",
+      "services": "100LL and Jet A (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"8a8c8113600fb4f7\""
+}

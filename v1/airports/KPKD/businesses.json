@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPKD",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Park Rapids Aviation",
+      "phone": "218-237-8528",
+      "website": "https://parkrapidsaviation.com/",
+      "email": null,
+      "street_address": "301 Airport Rd, Hwy 71 South, Park Rapids, MN 56470",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Park Rapids",
+      "state": "MN",
+      "airport_name": "Park Rapids Municipal-Konshok Field",
+      "icao": "KPKD",
+      "iata": "PKD",
+      "region": "US",
+      "services": "100LL; line service; maintenance; floats",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"9f9571aed9e6295c\""
+}

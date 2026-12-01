@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGCT",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Guthrie County Regional Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Guthrie Center",
+      "state": "IA",
+      "airport_name": "Guthrie County Regional Airport",
+      "icao": "KGCT",
+      "iata": "GCT",
+      "region": "US",
+      "services": "100LL; Jet A per DOT (unattended)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"dccfea606af918ba\""
+}

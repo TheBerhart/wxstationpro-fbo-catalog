@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCWI",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Clinton Municipal Airport",
+      "phone": "563-242-3292",
+      "website": "https://www.cityofclintoniowa.gov/171/Airport",
+      "email": null,
+      "street_address": "2000 S 60th St, Clinton, IA 52732",
+      "hours": "Mon-Fri 0800-1700 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Clinton",
+      "state": "IA",
+      "airport_name": "Clinton Municipal Airport",
+      "icao": "KCWI",
+      "iata": "CWI",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"5d38a22295020f38\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KONA",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Win Air Aviation Services",
+      "phone": "507-452-2220",
+      "website": null,
+      "email": null,
+      "street_address": "106 Galewski Drive, Winona, MN 55987",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": "86PC37FR+MXC",
+      "city": "Winona",
+      "state": "MN",
+      "airport_name": "Winona Municipal-Max Conrad Field",
+      "icao": "KONA",
+      "iata": "ONA",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"283cd4dabc1d759b\""
+}

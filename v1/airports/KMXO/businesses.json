@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMXO",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Monticello Aviation",
+      "phone": "319-465-5488",
+      "website": "https://www.ci.monticello.ia.us/airport/",
+      "email": null,
+      "street_address": "20373 Hwy 38, Monticello, IA 52310",
+      "hours": "7:30 am-6:00 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Monticello",
+      "state": "IA",
+      "airport_name": "Monticello Regional Airport",
+      "icao": "KMXO",
+      "iata": "MXO",
+      "region": "US",
+      "services": "100LL and Jet A self serve; Phillips 66; maintenance; flight training; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"3ffbd34244e13443\""
+}

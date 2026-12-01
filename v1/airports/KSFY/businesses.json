@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSFY",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tri-Township Airport",
+      "phone": "815-273-3555",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Savanna",
+      "state": "IL",
+      "airport_name": "Tri-Township Airport",
+      "icao": "KSFY",
+      "iata": "SFY",
+      "region": "US",
+      "services": "100LL; MOGAS (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"ee6349940d4c5d7d\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSYN",
+  "updated_at": "2025-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Stanton Sport Aviation",
+      "phone": "507-645-4030",
+      "website": "https://stantonairfield.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Stanton",
+      "state": "MN",
+      "airport_name": "Stanton Airfield",
+      "icao": "KSYN",
+      "iata": "SYN",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-12-01"
+    }
+  ],
+  "etag": "\"cf357764024f1078\""
+}

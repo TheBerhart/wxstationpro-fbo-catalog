@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEZZ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cameron Memorial Airport",
+      "phone": "816-632-2177",
+      "website": "https://www.cameronmo.com/124/Airport-Information-Services",
+      "email": null,
+      "street_address": "11766 NE A Hwy, Cameron, MO 64429",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Cameron",
+      "state": "MO",
+      "airport_name": "Cameron Memorial Airport",
+      "icao": "KEZZ",
+      "iata": "EZZ",
+      "region": "US",
+      "services": "100LL self-service (credit card terminal); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"1b98805d26b8d722\""
+}

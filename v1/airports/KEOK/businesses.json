@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEOK",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Keokuk Municipal Airport",
+      "phone": "319-524-6203",
+      "website": "https://cityofkeokuk.org/keokuk-municipal-airport/",
+      "email": null,
+      "street_address": "2504 340th St, Keokuk, IA 52632",
+      "hours": "Mon-Fri 0800-1630 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Keokuk",
+      "state": "IA",
+      "airport_name": "Keokuk Municipal Airport",
+      "icao": "KEOK",
+      "iata": "EOK",
+      "region": "US",
+      "services": "100LL and Jet A (24-hour self-serve per DOT); hangar storage; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"882030c8d0afb3ec\""
+}

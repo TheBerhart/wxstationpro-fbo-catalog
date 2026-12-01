@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3Y3",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "XCL Aviation",
+      "phone": "515-954-2600",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Fri 0800-1700; Sat-Sun by appointment (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Winterset",
+      "state": "IA",
+      "airport_name": "Winterset Municipal Airport",
+      "icao": "K3Y3",
+      "iata": "3Y3",
+      "region": "US",
+      "services": "100LL and Jet A; self-serve 100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"b7419c6a8d447824\""
+}

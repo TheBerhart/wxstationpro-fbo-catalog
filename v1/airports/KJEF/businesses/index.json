@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJEF",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jefferson City Flying Service",
+      "phone": "573-636-5118",
+      "website": "https://www.jcfs.net/",
+      "email": null,
+      "street_address": "501 Airport Rd, Jefferson City, MO 65101",
+      "hours": "Fueling Mon-Fri 6:30 a.m.-8:30 p.m.; weekends 8 a.m.-6 p.m.; 24-hour on request",
+      "freq": "123.0",
+      "plus_code": "86C9HRVP+23C",
+      "city": "Jefferson City",
+      "state": "MO",
+      "airport_name": "Jefferson City Memorial Airport",
+      "icao": "KJEF",
+      "iata": "JEF",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66; line service; flight training; maintenance; avionics",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"35bfc48d0bdf84da\""
+}

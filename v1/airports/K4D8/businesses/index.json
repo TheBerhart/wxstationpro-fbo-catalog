@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4D8",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "PS Aviation",
+      "phone": "507-847-3599",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Unattended (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Milford",
+      "state": "IA",
+      "airport_name": "Fuller Airport",
+      "icao": "K4D8",
+      "iata": "4D8",
+      "region": "US",
+      "services": "100LL self-serve (DOT)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"aa332b550f8e4ebb\""
+}

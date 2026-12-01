@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEGV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Eagle River Union Airport",
+      "phone": "(715) 479-7442",
+      "website": "http://erairport.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Eagle River",
+      "state": "WI",
+      "airport_name": "Eagle River Union Airport",
+      "icao": "KEGV",
+      "iata": "EGV",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Avfuel; self-serve 24 hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"8c321744ab94474e\""
+}

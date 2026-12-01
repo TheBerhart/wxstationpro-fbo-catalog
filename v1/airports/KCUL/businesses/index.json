@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCUL",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Carmi Municipal Airport",
+      "phone": "618-380-4211",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Carmi",
+      "state": "IL",
+      "airport_name": "Carmi Municipal Airport",
+      "icao": "KCUL",
+      "iata": "CUL",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"9d1a43c604523f3d\""
+}

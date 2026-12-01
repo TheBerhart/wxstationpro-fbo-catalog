@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC03",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "J B Air Service",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "24751 US 6 E, Nappanee, IN 46550",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Nappanee",
+      "state": "IN",
+      "airport_name": "Nappanee Municipal Airport",
+      "icao": "KC03",
+      "iata": "C03",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"729e9938f9478a2f\""
+}

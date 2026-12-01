@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGPH",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Apex Executive Jet Center",
+      "phone": null,
+      "website": "https://midwestnationalaircenter.com",
+      "email": null,
+      "street_address": "13106 Rhodus Rd, Excelsior Springs, MO 64024",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Mosby",
+      "state": "MO",
+      "airport_name": "Midwest National Air Center",
+      "icao": "KGPH",
+      "iata": "GPH",
+      "region": "US",
+      "services": "Full-service FBO: fueling, hangars, tie-down, maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"4806ae9c513c4ef9\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMHL",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Marshall Memorial Municipal Airport",
+      "phone": "660-886-3320",
+      "website": "https://marshall-mo.com/marshall-airport/",
+      "email": null,
+      "street_address": "1945 S Odell Ave, Marshall, MO 65340",
+      "hours": "Fuel 24/7",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Marshall",
+      "state": "MO",
+      "airport_name": "Marshall Memorial Municipal Airport",
+      "icao": "KMHL",
+      "iata": "MHL",
+      "region": "US",
+      "services": "100LL and Jet A (PRIST) 24/7 self-service; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"1f2b7d7b078e8937\""
+}

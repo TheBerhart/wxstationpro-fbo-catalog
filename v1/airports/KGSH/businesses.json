@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGSH",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sweet Aviation",
+      "phone": "(574) 533-8245",
+      "website": "https://www.sweetaviation.com/locations/goshen/",
+      "email": null,
+      "street_address": "17229 County Rd 42, Goshen, IN 46526",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Goshen",
+      "state": "IN",
+      "airport_name": "Goshen Municipal Airport",
+      "icao": "KGSH",
+      "iata": "GSH",
+      "region": "US",
+      "services": "Full-service FBO; fueling and ground support; FAA 145 maintenance; Garmin avionics; charter",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"54ab177b0e1a5f22\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KSDM",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:39:11.632Z",
+  "generated_at": "2026-12-01T20:45:34.254Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"5ba04c5ba89075d5\""
+  "etag": "\"9c17118f616b07d4\""
 }

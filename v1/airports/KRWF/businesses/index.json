@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRWF",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fuhr Flying Service",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "500 Airport Road, Redwood Falls, MN 56283",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Redwood Falls",
+      "state": "MN",
+      "airport_name": "Redwood Falls Municipal Airport",
+      "icao": "KRWF",
+      "iata": "RWF",
+      "region": "US",
+      "services": "100LL and Jet A (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"9a4e27321fbabcdf\""
+}

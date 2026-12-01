@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KASX",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "John F. Kennedy Memorial Airport",
+      "phone": "715-682-7070",
+      "website": "https://www.coawi.org/183/JFK-Memorial-Airport",
+      "email": null,
+      "street_address": null,
+      "hours": "100LL 24 hours; Jet A PPR",
+      "freq": null,
+      "plus_code": null,
+      "city": "Ashland",
+      "state": "WI",
+      "airport_name": "John F. Kennedy Memorial Airport",
+      "icao": "KASX",
+      "iata": "ASX",
+      "region": "US",
+      "services": "100LL self-serve 24 hours; Jet A with Prist by prior notice",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"651c88ab55896677\""
+}

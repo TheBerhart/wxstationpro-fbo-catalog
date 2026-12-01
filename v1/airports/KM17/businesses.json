@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM17",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "SOAR",
+      "phone": "417-777-6800",
+      "website": "https://www.soar-m17.org",
+      "email": null,
+      "street_address": "4460 Airport Dr, Bolivar, MO 65613",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Bolivar",
+      "state": "MO",
+      "airport_name": "Bolivar Municipal Airport",
+      "icao": "KM17",
+      "iata": "M17",
+      "region": "US",
+      "services": "100LL 24-hour self-service; repair; flight instruction; rental; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"62e6a900b8cbe0ba\""
+}

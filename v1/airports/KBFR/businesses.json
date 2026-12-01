@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBFR",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lawrence Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "3213 Tunnelton Rd, Bedford, IN 47421",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Bedford",
+      "state": "IN",
+      "airport_name": "Virgil I. Grissom Municipal Airport",
+      "icao": "KBFR",
+      "iata": "BFR",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"203df720263c0e8d\""
+}

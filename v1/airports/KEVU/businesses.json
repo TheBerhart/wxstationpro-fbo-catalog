@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEVU",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Northwest Missouri Regional Airport",
+      "phone": "660-582-2233",
+      "website": "https://www.maryvillemo.gov/22650/airport",
+      "email": null,
+      "street_address": "25775 Hawk Rd, Maryville, MO 64468",
+      "hours": "Staffed Mon-Fri 8 a.m.-4:30 p.m.",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Maryville",
+      "state": "MO",
+      "airport_name": "Northwest Missouri Regional Airport",
+      "icao": "KEVU",
+      "iata": "EVU",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"42e4ddcd5a2909ab\""
+}

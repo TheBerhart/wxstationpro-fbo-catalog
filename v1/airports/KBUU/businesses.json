@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBUU",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Spring City Aviation",
+      "phone": "262-342-5003",
+      "website": "https://springcityaviation.com/burlington-location/",
+      "email": null,
+      "street_address": "707 Airport Drive, Burlington, WI 53105",
+      "hours": "Self-serve 24 hours (NASR)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Burlington",
+      "state": "WI",
+      "airport_name": "Burlington Municipal Airport",
+      "icao": "KBUU",
+      "iata": "BUU",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); FBO; maintenance; charter; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"560f3cda94982b96\""
+}

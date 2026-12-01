@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPYN",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Piedmont Municipal Airport",
+      "phone": "573-223-4114",
+      "website": "https://www.cityofpiedmont.com/community-profile/page/piedmont-municipal-airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Fuel 24 hours (self-service)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Piedmont",
+      "state": "MO",
+      "airport_name": "Piedmont Municipal Airport",
+      "icao": "KPYN",
+      "iata": "PYN",
+      "region": "US",
+      "services": "100LL 24-hour self-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"4676280076ca4663\""
+}

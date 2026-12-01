@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3LF",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Litchfield Municipal Airport",
+      "phone": "217-556-4299",
+      "website": "https://www.litchfieldil.com/airport",
+      "email": null,
+      "street_address": "1201 US Route 66 South, Litchfield, IL 62056",
+      "hours": null,
+      "freq": null,
+      "plus_code": "86FG588J+6F7",
+      "city": "Litchfield",
+      "state": "IL",
+      "airport_name": "Litchfield Municipal Airport",
+      "icao": "K3LF",
+      "iata": "3LF",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"09d847e5f7ba8a0e\""
+}

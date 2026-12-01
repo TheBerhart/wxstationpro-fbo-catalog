@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KARV",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lakeland Aviation",
+      "phone": "(715) 356-3891",
+      "website": "https://www.lakelandfbo.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Minocqua-Woodruff",
+      "state": "WI",
+      "airport_name": "Lakeland Airport/Noble F. Lee Memorial Field",
+      "icao": "KARV",
+      "iata": "ARV",
+      "region": "US",
+      "services": "100LL and Jet A; full-service FBO; Titan; maintenance; hangar; rental cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"3823654a81fc7f85\""
+}

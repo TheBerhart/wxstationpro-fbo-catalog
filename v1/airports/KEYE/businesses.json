@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEYE",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jet Access",
+      "phone": "(317) 293-6935",
+      "website": "https://www.flyjetaccess.com/fbo-locations/eagle-creek-airport-eye/",
+      "email": null,
+      "street_address": "4101 Dandy Trail, Indianapolis, IN 46254",
+      "hours": "Mon-Fri 8 am-8 pm; Sat-Sun 8 am-7 pm; 24/7 call-out",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Indianapolis",
+      "state": "IN",
+      "airport_name": "Eagle Creek Airpark",
+      "icao": "KEYE",
+      "iata": "EYE",
+      "region": "US",
+      "services": "Full-service FBO; Jet A and 100LL; 24/7 call-out; maintenance and avionics; catering",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"4c799e17a0749ab6\""
+}

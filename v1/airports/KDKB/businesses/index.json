@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDKB",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "DeKalb Flight Center",
+      "phone": "815-901-8405",
+      "website": "https://www.cityofdekalb.com/1284/DeKalb-Taylor-Municipal-Airport",
+      "email": null,
+      "street_address": "3232 Pleasant Street, DeKalb, IL 60115",
+      "hours": "8:00 am-5:00 pm daily",
+      "freq": null,
+      "plus_code": null,
+      "city": "DeKalb",
+      "state": "IL",
+      "airport_name": "DeKalb Taylor Municipal Airport",
+      "icao": "KDKB",
+      "iata": "DKB",
+      "region": "US",
+      "services": "Full-service Jet A and 100LL; Jet A after-hours; 24-hour self-serve 100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"ab464cd03ff7672a\""
+}

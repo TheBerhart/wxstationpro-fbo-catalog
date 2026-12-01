@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K9I0",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Havana Regional Airport",
+      "phone": "309-696-4836",
+      "website": "https://havanaregionalairport.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Havana",
+      "state": "IL",
+      "airport_name": "Havana Regional Airport",
+      "icao": "K9I0",
+      "iata": "9I0",
+      "region": "US",
+      "services": "100LL self-serve 24/7 (card); crew car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"099c351d585a1748\""
+}

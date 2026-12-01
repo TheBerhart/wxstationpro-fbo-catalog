@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPEA",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Classic Aviation",
+      "phone": "641-628-9393",
+      "website": "https://flyclassicaviation.com/",
+      "email": null,
+      "street_address": "501 W 15th St, Pella, IA 50219",
+      "hours": "Mon-Sat dawn-dusk; Sun 1200-1700 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Pella",
+      "state": "IA",
+      "airport_name": "Pella Municipal Airport",
+      "icao": "KPEA",
+      "iata": "PEA",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66; flight instruction; maintenance; charter",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"09c150c6d2f49941\""
+}

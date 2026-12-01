@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMTW",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Manitowoc County Airport",
+      "phone": "920-683-4594",
+      "website": "https://manitowoccountywi.gov/departments/airport/",
+      "email": null,
+      "street_address": null,
+      "hours": "Line service 7:00 am-5:00 pm Mon-Fri, 7:00 am-1:00 pm Sat, none Sunday; self-serve 24 hours (NASR)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Manitowoc",
+      "state": "WI",
+      "airport_name": "Manitowoc County Airport",
+      "icao": "KMTW",
+      "iata": "MTW",
+      "region": "US",
+      "services": "100LL, Jet A and mogas (per NASR); Avfuel; county line service; self-serve 24 hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"39e7d8709d68ad54\""
+}

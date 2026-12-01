@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRID",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Richmond Municipal Airport",
+      "phone": "765-983-7296",
+      "website": "https://www.richmondindiana.gov/resources/municipal-airport",
+      "email": null,
+      "street_address": "5169 State Road 227 S, Richmond, IN 47374",
+      "hours": "7 days a week, 8 am-5:45 pm",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Richmond",
+      "state": "IN",
+      "airport_name": "Richmond Municipal Airport",
+      "icao": "KRID",
+      "iata": "RID",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Phillips 66; courtesy car; freight handling",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"7e3e7ac28ded5d24\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KISB",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Arnt Aviation",
+      "phone": "507-360-5506",
+      "website": null,
+      "email": null,
+      "street_address": "1928 Olive Ave, Sibley, IA 51249",
+      "hours": "Daily 0600-1800 (older DOT page)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Sibley",
+      "state": "IA",
+      "airport_name": "Sibley Municipal Airport",
+      "icao": "KISB",
+      "iata": "ISB",
+      "region": "US",
+      "services": "100LL and Mogas",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"ef13f60fd814c20a\""
+}

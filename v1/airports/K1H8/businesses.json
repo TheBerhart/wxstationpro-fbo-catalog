@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1H8",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sky’s the Limit",
+      "phone": "217-932-2078",
+      "website": null,
+      "email": null,
+      "street_address": "101 Airport Road #B, Casey, IL 62420",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Casey",
+      "state": "IL",
+      "airport_name": "Casey Municipal Airport",
+      "icao": "K1H8",
+      "iata": "1H8",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"dcbc84e1c833ff6c\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTRX",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Trenton Municipal Airport",
+      "phone": "660-359-2013",
+      "website": "https://trentonmo.com/government/departments/municipal-airport/",
+      "email": null,
+      "street_address": "1400 Airport Rd, Trenton, MO 64683",
+      "hours": "Fuel 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Trenton",
+      "state": "MO",
+      "airport_name": "Trenton Municipal Airport",
+      "icao": "KTRX",
+      "iata": "TRX",
+      "region": "US",
+      "services": "100LL and Jet A (PRIST) 24/7 self-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"8dc344561003005d\""
+}

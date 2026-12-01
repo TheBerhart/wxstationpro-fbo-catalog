@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHFY",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Indy South Greenwood Airport",
+      "phone": "317-881-0887",
+      "website": "http://www.greenwood.in.gov/department/index.php?structureid=37",
+      "email": null,
+      "street_address": "897 Airport Pkwy, Greenwood, IN 46143",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Greenwood",
+      "state": "IN",
+      "airport_name": "Indy South Greenwood Airport",
+      "icao": "KHFY",
+      "iata": "HFY",
+      "region": "US",
+      "services": "Jet A and 100LL by mobile truck and 24-hour self-serve; contract fuel; after-hours call-out; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"47e10e1671640a50\""
+}

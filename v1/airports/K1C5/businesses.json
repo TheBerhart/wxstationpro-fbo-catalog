@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1C5",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "JW Aviation",
+      "phone": "630-759-1555",
+      "website": "https://flyjwa.com/",
+      "email": null,
+      "street_address": "130 S. Clow International Pkwy, Suite B, Bolingbrook, IL 60490",
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Bolingbrook",
+      "state": "IL",
+      "airport_name": "Bolingbrook's Clow International Airport",
+      "icao": "K1C5",
+      "iata": "1C5",
+      "region": "US",
+      "services": "100LL, Avgas and Jet A fuel farm; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"d90bb9dee03c7023\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCTK",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ingersoll Airport",
+      "phone": "309-647-2072",
+      "website": "https://cantonpark.org/ingersoll-airport/",
+      "email": null,
+      "street_address": "26013 North Ingersoll Road, Canton, IL 61520",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Canton",
+      "state": "IL",
+      "airport_name": "Ingersoll Airport",
+      "icao": "KCTK",
+      "iata": "CTK",
+      "region": "US",
+      "services": "100LL; self-service 24/7 (card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"7097a04e6a7f602f\""
+}

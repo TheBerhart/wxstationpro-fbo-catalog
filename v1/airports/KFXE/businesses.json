@@ -3,7 +3,7 @@
   "airport_ident": "KFXE",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:39:11.632Z",
+  "generated_at": "2026-12-01T20:45:34.254Z",
   "count": 4,
   "businesses": [
     {
@@ -95,5 +95,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"5b31e0a5168ce2bc\""
+  "etag": "\"b503f730dd1177b6\""
 }

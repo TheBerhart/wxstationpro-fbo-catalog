@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KANQ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Falcon Aviation",
+      "phone": "260-665-3212",
+      "website": "https://falconaviationllc.com/",
+      "email": null,
+      "street_address": "5220 W US 20, Angola, IN 46703",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Angola",
+      "state": "IN",
+      "airport_name": "Tri-State Steuben County Airport",
+      "icao": "KANQ",
+      "iata": "ANQ",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"f2e772e7a7690cee\""
+}

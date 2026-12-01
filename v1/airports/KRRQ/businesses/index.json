@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRRQ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Chapin Aircraft Repair",
+      "phone": "605-988-4314",
+      "website": "https://rockrapids.com/city/airport/",
+      "email": null,
+      "street_address": "1357 Harding Ave, Rock Rapids, IA 51246",
+      "hours": "Mon-Fri 0900-1700; Sat 0900-1200 (DOT); fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Rock Rapids",
+      "state": "IA",
+      "airport_name": "Rock Rapids Municipal Airport",
+      "icao": "KRRQ",
+      "iata": "RRQ",
+      "region": "US",
+      "services": "100LL 24-hour credit-card fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"e9dcb4bbe3b193ee\""
+}

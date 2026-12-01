@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K2H2",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Elite Aircraft Services",
+      "phone": "417-236-4118",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Aurora",
+      "state": "MO",
+      "airport_name": "Jerry Sumners Sr. Aurora Municipal Airport",
+      "icao": "K2H2",
+      "iata": "2H2",
+      "region": "US",
+      "services": "100LL; flight instruction; annual inspections; rental",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"64f7381e89670c30\""
+}

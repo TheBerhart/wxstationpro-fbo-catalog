@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KVER",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "TIG-Air Aviation",
+      "phone": "660-882-7441",
+      "website": null,
+      "email": null,
+      "street_address": "20044 Pearre Ln, Boonville, MO 65233",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Boonville",
+      "state": "MO",
+      "airport_name": "Jesse Viertel Memorial Airport",
+      "icao": "KVER",
+      "iata": "VER",
+      "region": "US",
+      "services": "100LL and Jet A 24-hour self-service; flight instruction",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"928c3cf49a65d663\""
+}

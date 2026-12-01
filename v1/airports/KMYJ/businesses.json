@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMYJ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mexico Memorial Airport",
+      "phone": "573-581-0162",
+      "website": "https://www.mexicomissouri.net/111/Mexico-Memorial-Airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Fuel 24 hours",
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Mexico",
+      "state": "MO",
+      "airport_name": "Mexico Memorial Airport",
+      "icao": "KMYJ",
+      "iata": "MYJ",
+      "region": "US",
+      "services": "100LL, Mogas and Jet A 24 hours; courtesy car; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"9622debf7590f84d\""
+}

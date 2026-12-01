@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCKP",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Top Notch LLC",
+      "phone": "712-225-2810",
+      "website": null,
+      "email": null,
+      "street_address": "1201 S 2nd St, Cherokee, IA 51012",
+      "hours": "Mon-Fri 0800-1700 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Cherokee",
+      "state": "IA",
+      "airport_name": "Cherokee County Regional Airport",
+      "icao": "KCKP",
+      "iata": "CKP",
+      "region": "US",
+      "services": "100LL and Jet A; 24-hour credit-card fuel; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"14cc74946daf73ba\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3Y2",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "George L. Scott Municipal Airport",
+      "phone": "563-422-3908",
+      "website": "https://www.westunion.com/airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "West Union",
+      "state": "IA",
+      "airport_name": "George L. Scott Municipal Airport",
+      "icao": "K3Y2",
+      "iata": "3Y2",
+      "region": "US",
+      "services": "100LL and Jet A 24/7 pay-at-pump; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"fe03c34b804b2787\""
+}

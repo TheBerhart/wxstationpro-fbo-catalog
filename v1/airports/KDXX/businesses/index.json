@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDXX",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lac qui Parle County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "2240 231st Avenue, Madison, MN 56256",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Madison",
+      "state": "MN",
+      "airport_name": "Lac Qui Parle County Airport",
+      "icao": "KDXX",
+      "iata": "DXX",
+      "region": "US",
+      "services": "100LL (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"4a0f9da56c34be7d\""
+}

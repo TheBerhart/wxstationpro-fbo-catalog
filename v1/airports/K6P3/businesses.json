@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K6P3",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Waunakee Airport",
+      "phone": "(608) 698-9498",
+      "website": "https://www.waunakeeairport.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Waunakee",
+      "state": "WI",
+      "airport_name": "Waunakee Airport",
+      "icao": "K6P3",
+      "iata": "6P3",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"2b73874e9d305732\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLOT",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lewis University Airport",
+      "phone": "815-838-9497",
+      "website": "https://www.lewisu.edu/academics/aviation/aviation-services.htm",
+      "email": null,
+      "street_address": "1 Executive Terminal, George J. Michas Dr, Romeoville, IL 60446",
+      "hours": null,
+      "freq": null,
+      "plus_code": "86HHJW35+X37",
+      "city": "Romeoville",
+      "state": "IL",
+      "airport_name": "Lewis University Airport",
+      "icao": "KLOT",
+      "iata": "LOT",
+      "region": "US",
+      "services": "Full-service FBO; Phillips 66 fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"36d30b6d70fe6cb2\""
+}

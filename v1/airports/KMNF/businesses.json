@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMNF",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mountain View Airport",
+      "phone": "417-934-6806",
+      "website": "https://www.mountainviewmo.gov/1213/Airport",
+      "email": null,
+      "street_address": "316 Airport Rd, Mountain View, MO 65548",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Mountain View",
+      "state": "MO",
+      "airport_name": "Mountain View Airport",
+      "icao": "KMNF",
+      "iata": "MNF",
+      "region": "US",
+      "services": "100LL 24-hour self-service; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"5098e076eaab6a65\""
+}

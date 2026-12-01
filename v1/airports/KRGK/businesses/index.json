@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRGK",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Blue Airways",
+      "phone": "715-594-3999",
+      "website": "https://blue-airways.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Red Wing",
+      "state": "MN",
+      "airport_name": "Red Wing Regional Airport",
+      "icao": "KRGK",
+      "iata": "RGK",
+      "region": "US",
+      "services": "100LL; Jet A; ground handling; parking; maintenance; Garmin dealer",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"6af4078d5227112c\""
+}

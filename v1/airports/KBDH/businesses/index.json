@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBDH",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Oasis Aero",
+      "phone": "320-214-9669",
+      "website": "https://www.oasisaero.com/",
+      "email": null,
+      "street_address": "6600 Highway 40 West, Willmar, MN 56201",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Willmar",
+      "state": "MN",
+      "airport_name": "Willmar Municipal-John L Rice Field",
+      "icao": "KBDH",
+      "iata": "BDH",
+      "region": "US",
+      "services": "100LL; Jet A; full service FBO; Phillips 66; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"961815ac5ff96f66\""
+}

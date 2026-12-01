@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCLI",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Clintonville Municipal Airport",
+      "phone": "(715) 250-0220",
+      "website": "https://www.clintonvillewi.gov/public-works/page/clintonville-municipal-airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Clintonville",
+      "state": "WI",
+      "airport_name": "Clintonville Municipal Airport",
+      "icao": "KCLI",
+      "iata": "CLI",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24 hours (NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"7d20e242cac6a941\""
+}

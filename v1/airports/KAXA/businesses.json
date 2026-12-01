@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAXA",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Algona Aero Service",
+      "phone": "515-320-0870",
+      "website": "https://www.algonaiowa.gov/12625/airport",
+      "email": null,
+      "street_address": "2907 Hwy 18 W, Algona, IA 50511",
+      "hours": "Mon-Fri 0800-1700; Sat 0800-1200 (DOT)",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Algona",
+      "state": "IA",
+      "airport_name": "Algona Municipal Airport",
+      "icao": "KAXA",
+      "iata": "AXA",
+      "region": "US",
+      "services": "100LL and Jet A, 24-hour availability; Phillips 66; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"9c42ca5b66aa18f5\""
+}

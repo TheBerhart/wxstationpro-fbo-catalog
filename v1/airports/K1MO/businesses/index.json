@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1MO",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mountain Grove Memorial Airport",
+      "phone": null,
+      "website": "https://mountaingrovemo.gov/air-port/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Mountain Grove",
+      "state": "MO",
+      "airport_name": "Mountain Grove Memorial Airport",
+      "icao": "K1MO",
+      "iata": "1MO",
+      "region": "US",
+      "services": "100LL and Jet A self-service 24/7 (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"484ea646b9ef0ab0\""
+}

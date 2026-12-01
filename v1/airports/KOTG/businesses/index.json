@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOTG",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Integrity Aviation",
+      "phone": "507-376-9293",
+      "website": "https://www.integrityaviation.com/",
+      "email": null,
+      "street_address": "1698 Airport Road, Worthington, MN 56187",
+      "hours": "Fuel 24/7",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Worthington",
+      "state": "MN",
+      "airport_name": "Worthington Municipal Airport",
+      "icao": "KOTG",
+      "iata": "OTG",
+      "region": "US",
+      "services": "100LL; Jet A; full service FBO; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"64cc74bb34cfec8d\""
+}

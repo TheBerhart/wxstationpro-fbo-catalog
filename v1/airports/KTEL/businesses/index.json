@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTEL",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Perry County Airport",
+      "phone": "812-719-0047",
+      "website": "https://www.perrycountyairport.com/",
+      "email": "info@perrycountyairport.com",
+      "street_address": "11965 Old SR 37, Tell City, IN 47586",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Tell City",
+      "state": "IN",
+      "airport_name": "Perry County Municipal Airport",
+      "icao": "KTEL",
+      "iata": "TEL",
+      "region": "US",
+      "services": "100LL and MOGAS (per NASR); fuel page on airport site",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"6688deee97ca1bee\""
+}

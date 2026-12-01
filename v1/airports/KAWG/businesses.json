@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAWG",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Washington Municipal Airport",
+      "phone": "319-461-0359",
+      "website": null,
+      "email": null,
+      "street_address": "1625 S Airport Rd, Washington, IA 52353",
+      "hours": "Mon-Thu 0700-1500 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Washington",
+      "state": "IA",
+      "airport_name": "Washington Municipal Airport",
+      "icao": "KAWG",
+      "iata": "AWG",
+      "region": "US",
+      "services": "100LL and Jet A; self-service credit-card fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"4d59b043f7d17cf6\""
+}

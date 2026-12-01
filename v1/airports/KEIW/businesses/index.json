@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEIW",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hampton Flying Service",
+      "phone": "573-934-3734",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "New Madrid",
+      "state": "MO",
+      "airport_name": "New Madrid County Memorial Airport",
+      "icao": "KEIW",
+      "iata": "EIW",
+      "region": "US",
+      "services": "100LL attended",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"59f1373f2d3d7866\""
+}

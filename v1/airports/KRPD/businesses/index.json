@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRPD",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Rice Lake Air Center",
+      "phone": "(715) 458-4400",
+      "website": "https://www.ricelakeaircenter.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Rice Lake",
+      "state": "WI",
+      "airport_name": "Rice Lake Regional Airport-Carl's Field",
+      "icao": "KRPD",
+      "iata": "RPD",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Titan; full-service FBO; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"3b9702ffa06c1448\""
+}

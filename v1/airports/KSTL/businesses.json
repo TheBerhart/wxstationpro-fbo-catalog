@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KSTL",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:39:11.632Z",
-  "count": 1,
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 2,
   "businesses": [
+    {
+      "name": "ATS Jet Center",
+      "phone": "314-895-8788",
+      "website": "https://atsjetcenter.com",
+      "email": null,
+      "street_address": "130 Banshee Rd, Hazelwood, MO 63042",
+      "hours": null,
+      "freq": null,
+      "plus_code": "86CFQJ5M+2JH",
+      "city": "St. Louis",
+      "state": "MO",
+      "airport_name": "St. Louis Lambert International Airport",
+      "icao": "KSTL",
+      "iata": "STL",
+      "region": "US",
+      "services": "100LL and Jet A attended; general aviation FBO",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    },
     {
       "name": "Signature St. Louis",
       "phone": "(314) 731-7111",
@@ -29,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"5efe20133536d201\""
+  "etag": "\"12e66aff8435c30d\""
 }

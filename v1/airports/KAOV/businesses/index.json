@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAOV",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bill Martin Memorial Airport",
+      "phone": "417-683-5516",
+      "website": "https://www.avamissouri.org/241/Bill-Martin-Memorial-Airport",
+      "email": null,
+      "street_address": "1341 Airport Rd, Ava, MO 65608",
+      "hours": "Fuel 24 hours (self-service)",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Ava",
+      "state": "MO",
+      "airport_name": "Bill Martin Memorial Airport",
+      "icao": "KAOV",
+      "iata": "AOV",
+      "region": "US",
+      "services": "100LL 24-hour self-service; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"10c5de0bdc86d88f\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMZZ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Air Marion",
+      "phone": "(765) 674-7777",
+      "website": "https://airmarion.com/",
+      "email": "fly@airmarion.com",
+      "street_address": "5904 S Western Ave, Marion, IN 46953",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Marion",
+      "state": "IN",
+      "airport_name": "Marion Municipal Airport",
+      "icao": "KMZZ",
+      "iata": "MZZ",
+      "region": "US",
+      "services": "Jet-A and 100LL full service; 100LL self-serve 24/7; hangars; pilot lounge; courtesy car; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"85fcb13a56c13834\""
+}

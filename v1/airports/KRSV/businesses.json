@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRSV",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sky’s the Limit",
+      "phone": "618-586-2121",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Robinson",
+      "state": "IL",
+      "airport_name": "Crawford County Airport",
+      "icao": "KRSV",
+      "iata": "RSV",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"4c2751992c0b17a7\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KK26",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Carrollton Memorial Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Carrollton",
+      "state": "MO",
+      "airport_name": "Carrollton Memorial Airport",
+      "icao": "KK26",
+      "iata": "K26",
+      "region": "US",
+      "services": "100LL 24-hour self-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"39c454e403fcc979\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPPQ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pittsfield Penstone Municipal Airport",
+      "phone": "217-285-6027",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Pittsfield",
+      "state": "IL",
+      "airport_name": "Pittsfield Penstone Municipal Airport",
+      "icao": "KPPQ",
+      "iata": "PPQ",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0d22b4ca5430aaac\""
+}

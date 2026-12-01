@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC16",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Frasca Air Services",
+      "phone": "217-367-8441",
+      "website": null,
+      "email": null,
+      "street_address": "1402 Airport Rd, Urbana, IL 61802",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Urbana",
+      "state": "IL",
+      "airport_name": "Frasca Field",
+      "icao": "KC16",
+      "iata": "C16",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0953bf23008325c5\""
+}

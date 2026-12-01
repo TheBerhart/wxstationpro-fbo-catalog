@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLXT",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Summit Aero",
+      "phone": "816-969-1186",
+      "website": "https://cityofls.net/kclsregional/general-information",
+      "email": null,
+      "street_address": "2751 NE Douglas St, Lee's Summit, MO 64064",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Lee's Summit",
+      "state": "MO",
+      "airport_name": "Kansas City Lee's Summit Regional Airport",
+      "icao": "KLXT",
+      "iata": "LXT",
+      "region": "US",
+      "services": "Full-service FBO; fueling; pilot lounge; 100LL, Jet A and MOGAS per NASR/MoDOT",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"8929609a7e9e4714\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KRNV",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:39:11.632Z",
+  "generated_at": "2026-12-01T20:45:34.254Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"19f946d4c9592eea\""
+  "etag": "\"a6df7bc1df4d04ad\""
 }

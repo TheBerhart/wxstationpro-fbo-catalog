@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIWH",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Northern Indiana Aviation",
+      "phone": "260-563-4705",
+      "website": "https://wabashairport.com/",
+      "email": null,
+      "street_address": "283 W 400 S, Wabash, IN 46992",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Wabash",
+      "state": "IN",
+      "airport_name": "Wabash Municipal Airport",
+      "icao": "KIWH",
+      "iata": "IWH",
+      "region": "US",
+      "services": "Self-service 100LL and Jet A; full-service FBO; flight training; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"cd245799152c7684\""
+}

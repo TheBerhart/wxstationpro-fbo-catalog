@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRCM",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "UCM Aviation",
+      "phone": "660-543-4921",
+      "website": "https://www.ucmo.edu/offices/skyhaven-airport/",
+      "email": null,
+      "street_address": "160 NW 251 Rd, Warrensburg, MO 64093",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Warrensburg",
+      "state": "MO",
+      "airport_name": "Max B. Swisher Skyhaven Airport",
+      "icao": "KRCM",
+      "iata": "RCM",
+      "region": "US",
+      "services": "100LL and Jet A+ attended; tie-down; hangar; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"211e928f3230fd71\""
+}

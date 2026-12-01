@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0N0",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Aire Kare",
+      "phone": "816-781-4326",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Liberty",
+      "state": "MO",
+      "airport_name": "Roosterville Airport",
+      "icao": "K0N0",
+      "iata": "0N0",
+      "region": "US",
+      "services": "100LL and Mogas attended; storage; parking",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"bcedf1ea2e7e9b9d\""
+}

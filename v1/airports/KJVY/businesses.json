@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJVY",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Honaker Aviation",
+      "phone": "812-246-5491",
+      "website": "https://honakeraviation.com/",
+      "email": null,
+      "street_address": "7001 Airport Dr, Sellersburg, IN 47172",
+      "hours": null,
+      "freq": null,
+      "plus_code": "86CP9775+Q4W",
+      "city": "Sellersburg",
+      "state": "IN",
+      "airport_name": "Clark Regional Airport",
+      "icao": "KJVY",
+      "iata": "JVY",
+      "region": "US",
+      "services": "Full-service FBO; 100LL and Jet A (per NASR); Titan; maintenance; charter",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"50deab3a862e2bb7\""
+}

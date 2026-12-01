@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K8WC",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Washington County Airport",
+      "phone": "573-438-3582",
+      "website": "https://flywashcomo.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "Fuel 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Potosi",
+      "state": "MO",
+      "airport_name": "Washington County Airport",
+      "icao": "K8WC",
+      "iata": "8WC",
+      "region": "US",
+      "services": "100LL and Jet A 24/7 self-service; FBO pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"d33d93ed54272c5e\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMO3",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Stockton Lake Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Stockton",
+      "state": "MO",
+      "airport_name": "Stockton Lake Airport",
+      "icao": "KMO3",
+      "iata": "MO3",
+      "region": "US",
+      "services": "100LL 24-hour self-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"3f4efb49ddeca904\""
+}

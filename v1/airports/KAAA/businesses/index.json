@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAAA",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Logan County Airport",
+      "phone": "217-737-3517",
+      "website": null,
+      "email": null,
+      "street_address": "1351 Airport Rd, Lincoln, IL 62656",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Lincoln",
+      "state": "IL",
+      "airport_name": "Logan County Airport",
+      "icao": "KAAA",
+      "iata": "AAA",
+      "region": "US",
+      "services": "100LL; card pump on site",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"416512d892d6eb1e\""
+}

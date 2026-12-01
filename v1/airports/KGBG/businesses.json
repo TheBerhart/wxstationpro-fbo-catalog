@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGBG",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jet Air",
+      "phone": "309-342-3134",
+      "website": "https://jetairinc.com/kgbg/",
+      "email": null,
+      "street_address": "275 Lloyd Stearman Dr, Galesburg, IL 61401",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Galesburg",
+      "state": "IL",
+      "airport_name": "Galesburg Regional Airport-H. W. Timmons",
+      "icao": "KGBG",
+      "iata": "GBG",
+      "region": "US",
+      "services": "100LL full-service and self-serve; Jet A full-service; contract fuel; after-hours service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"9cce9af196827260\""
+}

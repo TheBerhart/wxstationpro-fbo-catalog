@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KVTI",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Vinton Veterans Memorial Airport",
+      "phone": "319-472-4707",
+      "website": "https://www.cityofvinton.org/veterans-memorial-airport",
+      "email": null,
+      "street_address": "IA-150, Vinton, IA 52349",
+      "hours": "Daily 0900-1800 (DOT); self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Vinton",
+      "state": "IA",
+      "airport_name": "Vinton Veterans Memorial Airpark",
+      "icao": "KVTI",
+      "iata": "VTI",
+      "region": "US",
+      "services": "100LL, Jet A and Mogas; 24-hour self-serve fuel (DOT)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"8401d8e74515feb4\""
+}

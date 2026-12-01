@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSKI",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Myers Flying Service",
+      "phone": "712-662-7801",
+      "website": null,
+      "email": null,
+      "street_address": "3062 280th St, Sac City, IA 50583",
+      "hours": "Variable (DOT); self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Sac City",
+      "state": "IA",
+      "airport_name": "Sac City Municipal Airport",
+      "icao": "KSKI",
+      "iata": "SKI",
+      "region": "US",
+      "services": "100LL 24-hour self-serve fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"488c04b2c2acbecb\""
+}

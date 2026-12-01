@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOKK",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Kokomo Municipal Airport",
+      "phone": "765-456-1742",
+      "website": "https://www.cityofkokomo.org/departments/airport/",
+      "email": null,
+      "street_address": "3637 E County Rd 400 N, Kokomo, IN 46901",
+      "hours": "Mon-Sat 8 am-5 pm; closed Sunday",
+      "freq": null,
+      "plus_code": null,
+      "city": "Kokomo",
+      "state": "IN",
+      "airport_name": "Kokomo Municipal Airport",
+      "icao": "KOKK",
+      "iata": "OKK",
+      "region": "US",
+      "services": "City-operated FBO; 100LL and Jet A (per NASR); hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"a6e8a832d5975545\""
+}

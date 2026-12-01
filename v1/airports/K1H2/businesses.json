@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1H2",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tate’s Flying Service",
+      "phone": "217-536-5312",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Effingham",
+      "state": "IL",
+      "airport_name": "Effingham County Memorial Airport",
+      "icao": "K1H2",
+      "iata": "1H2",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"8a0dcab029f65eb3\""
+}

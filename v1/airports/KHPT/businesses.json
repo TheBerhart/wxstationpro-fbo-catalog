@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHPT",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Schumann Aviation",
+      "phone": "641-456-9000",
+      "website": "https://schumannaviation.com/contact_us",
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Fri 8 am-5 pm; most Saturdays 8 am-noon",
+      "freq": null,
+      "plus_code": null,
+      "city": "Hampton",
+      "state": "IA",
+      "airport_name": "Hampton Municipal Airport",
+      "icao": "KHPT",
+      "iata": "HPT",
+      "region": "US",
+      "services": "100LL and Jet A; self-service credit-card fuel (DOT); tie-downs; overnight hangar parking",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"a1602a367b8cf289\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOOA",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Classic Aviation",
+      "phone": "641-933-4316",
+      "website": null,
+      "email": null,
+      "street_address": "2973 Urbana Ave, Oskaloosa, IA 52577",
+      "hours": "Mon-Fri 0800-1700 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Oskaloosa",
+      "state": "IA",
+      "airport_name": "Oskaloosa Municipal Airport",
+      "icao": "KOOA",
+      "iata": "OOA",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"4d607903949a485d\""
+}

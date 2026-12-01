@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KASW",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Warsaw Municipal Airport",
+      "phone": "574-372-9541",
+      "website": "https://warsaw.in.gov/92/Airport",
+      "email": null,
+      "street_address": "3000 Airport Dr, Warsaw, IN 46582",
+      "hours": "Mon-Fri 7 am-7 pm; Sat-Sun 8 am-4 pm",
+      "freq": null,
+      "plus_code": "86HP75H3+CPQ",
+      "city": "Warsaw",
+      "state": "IN",
+      "airport_name": "Warsaw Municipal Airport",
+      "icao": "KASW",
+      "iata": "ASW",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); Phillips 66; Titan; courtesy cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0d451802b5b92d65\""
+}

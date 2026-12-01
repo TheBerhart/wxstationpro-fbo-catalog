@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3I3",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Brown Flying School",
+      "phone": "812-466-2229",
+      "website": "https://brownflyingschool.com/",
+      "email": null,
+      "street_address": "6898 N Clinton St, Terre Haute, IN 47805",
+      "hours": "Sun-up to sun-down, 7 days a week",
+      "freq": null,
+      "plus_code": null,
+      "city": "Terre Haute",
+      "state": "IN",
+      "airport_name": "Sky King Airport",
+      "icao": "K3I3",
+      "iata": "3I3",
+      "region": "US",
+      "services": "100LL full service; tie-down; T-hangars; maintenance; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"e168fe018f3f38e3\""
+}

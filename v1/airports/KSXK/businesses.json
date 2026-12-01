@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSXK",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Air Flair",
+      "phone": "712-567-1000",
+      "website": "https://www.airflairinc.com/web/line-services/",
+      "email": null,
+      "street_address": "3153 460th St, Maurice, IA 51036",
+      "hours": "Mon-Fri 0600-1800; Sat 0800-1500",
+      "freq": null,
+      "plus_code": null,
+      "city": "Maurice",
+      "state": "IA",
+      "airport_name": "Sioux County Regional Airport",
+      "icao": "KSXK",
+      "iata": "SXK",
+      "region": "US",
+      "services": "100LL and Jet A+ full and self service; over-the-wing and single-point; line service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"67fd31398a2b99ba\""
+}

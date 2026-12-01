@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KH96",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Benton Municipal Airport",
+      "phone": "618-439-6131",
+      "website": "https://bentonil.com/?page_id=180",
+      "email": null,
+      "street_address": null,
+      "hours": "Office M-F 7:30 am-4:00 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Benton",
+      "state": "IL",
+      "airport_name": "Benton Municipal Airport",
+      "icao": "KH96",
+      "iata": "H96",
+      "region": "US",
+      "services": "100LL self-serve 24 hr (card); crew car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"12280286c89376fa\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3CK",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lake in the Hills Airport",
+      "phone": "815-479-7960",
+      "website": "https://www.lith.org/government/departments/public-works/airport",
+      "email": null,
+      "street_address": "8397 Pyott Road, Lake in the Hills, IL 60156",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Lake in the Hills",
+      "state": "IL",
+      "airport_name": "Lake in the Hills Airport",
+      "icao": "K3CK",
+      "iata": "3CK",
+      "region": "US",
+      "services": "Full-service and 24/7 self-service 100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"62cc3ff46a437c94\""
+}

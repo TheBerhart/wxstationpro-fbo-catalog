@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRZL",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jasper County Airport",
+      "phone": "219-866-2100",
+      "website": "https://www.in.gov/jaspercountyairport/airport/",
+      "email": "Info@JasperCountyAirport.com",
+      "street_address": "2326 W Clark St, Rensselaer, IN 47978",
+      "hours": "Airport, fuel and terminal services 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Rensselaer",
+      "state": "IN",
+      "airport_name": "Jasper County Airport",
+      "icao": "KRZL",
+      "iata": "RZL",
+      "region": "US",
+      "services": "100LL; pre-blended Jet A; 24/7 fuel and terminal services",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"df1fb8e7cbc92484\""
+}

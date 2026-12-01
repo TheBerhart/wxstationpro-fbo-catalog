@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KUBE",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cumberland Municipal Airport",
+      "phone": "715-205-4474",
+      "website": "https://cityofcumberland.net/airport/",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve; call 715-205-4474 for other hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Cumberland",
+      "state": "WI",
+      "airport_name": "Cumberland Municipal Airport",
+      "icao": "KUBE",
+      "iata": "UBE",
+      "region": "US",
+      "services": "100LL and Swift UL94 self-serve",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"eb8ec4e575a89ede\""
+}

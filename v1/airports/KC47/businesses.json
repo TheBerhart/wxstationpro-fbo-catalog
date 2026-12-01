@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC47",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Portage Municipal Airport",
+      "phone": "608-742-2176",
+      "website": "https://portagewi.gov/airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24 hours (NASR)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Portage",
+      "state": "WI",
+      "airport_name": "Portage Municipal Airport",
+      "icao": "KC47",
+      "iata": "C47",
+      "region": "US",
+      "services": "100LL and UL91 (per WisDOT directory) self-serve",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ed2c9696fa1bf78b\""
+}

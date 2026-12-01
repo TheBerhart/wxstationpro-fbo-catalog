@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTYQ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jet Access",
+      "phone": "(317) 769-4487",
+      "website": "https://www.flyjetaccess.com/fbo-locations/indianapolis-executive-airport-tyq/",
+      "email": null,
+      "street_address": "11329 IN-32, Zionsville, IN 46077",
+      "hours": "Daily 6 am-8 pm; 24/7 call-out",
+      "freq": null,
+      "plus_code": null,
+      "city": "Zionsville",
+      "state": "IN",
+      "airport_name": "Indianapolis Executive Airport",
+      "icao": "KTYQ",
+      "iata": "TYQ",
+      "region": "US",
+      "services": "Full-service FBO; Jet A and 100LL (self-serve 100LL); overnight heated hangar; deicing; catering; 24/7 call-out",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"bfc43640a0f4524b\""
+}

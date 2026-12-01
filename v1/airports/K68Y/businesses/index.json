@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K68Y",
+  "updated_at": "2025-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wells Aviation",
+      "phone": "507-553-3100",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Wells",
+      "state": "MN",
+      "airport_name": "Wells Municipal Airport",
+      "icao": "K68Y",
+      "iata": "68Y",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-12-01"
+    }
+  ],
+  "etag": "\"01452f6140ab8698\""
+}

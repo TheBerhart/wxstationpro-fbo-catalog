@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC62",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Falcon Aviation",
+      "phone": "260-665-3212",
+      "website": "https://www.kendallvillein.gov/departments/Airport/FalconAviation",
+      "email": null,
+      "street_address": "363 Airport Rd, Kendallville, IN 46755",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Kendallville",
+      "state": "IN",
+      "airport_name": "Kendallville Municipal Airport",
+      "icao": "KC62",
+      "iata": "C62",
+      "region": "US",
+      "services": "100LL; Jet A with Prist; self-serve credit-card pump; tie-downs; hangars; flight instruction",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"101d6632f7f1efc6\""
+}

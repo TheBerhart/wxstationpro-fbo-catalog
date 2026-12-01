@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTVK",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Centerville Municipal Airport",
+      "phone": "641-895-6844",
+      "website": "https://www.centerville-ia.org/departments/airport-ktvk",
+      "email": null,
+      "street_address": "20320 545th St, Centerville, IA 52544",
+      "hours": "Office Mon-Fri 8:30 am-5 pm; pumps and terminal 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Centerville",
+      "state": "IA",
+      "airport_name": "Centerville Municipal Airport",
+      "icao": "KTVK",
+      "iata": "TVK",
+      "region": "US",
+      "services": "100LL, Jet A and Mogas 24/7 credit-card pumps; Phillips 66; terminal open 24/7; tug",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0d1f9b65d50f84c0\""
+}

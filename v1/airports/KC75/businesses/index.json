@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC75",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Marshall County Airport",
+      "phone": "309-246-2870",
+      "website": "https://marshallcountyairport.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Lacon",
+      "state": "IL",
+      "airport_name": "Marshall County Airport",
+      "icao": "KC75",
+      "iata": "C75",
+      "region": "US",
+      "services": "100LL self-serve; fuel discounts for tenants",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"18ab91d5e60e57e2\""
+}

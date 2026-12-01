@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KK33",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Salem Memorial Airport",
+      "phone": "573-729-4811",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Salem",
+      "state": "MO",
+      "airport_name": "Salem Memorial Airport",
+      "icao": "KK33",
+      "iata": "K33",
+      "region": "US",
+      "services": "100LL 24-hour self-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"ea8fcad0f46c7aa1\""
+}

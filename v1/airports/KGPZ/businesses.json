@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGPZ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "AirWays Aviation Center",
+      "phone": "218-326-1226",
+      "website": "https://www.airwaysaviationcenter.com/",
+      "email": null,
+      "street_address": "2002 Airport Road, Grand Rapids, MN 55744",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Grand Rapids",
+      "state": "MN",
+      "airport_name": "Grand Rapids-Itasca County-Gordon Newstrom Field",
+      "icao": "KGPZ",
+      "iata": "GPZ",
+      "region": "US",
+      "services": "100LL; Jet A; hangar rentals; maintenance; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0595ef1d9dc9f73a\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSQI",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sauk Valley Aviation",
+      "phone": "815-213-7939",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Sterling/Rock Falls",
+      "state": "IL",
+      "airport_name": "Whiteside County Airport-Jos. H. Bittorf Field",
+      "icao": "KSQI",
+      "iata": "SQI",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"45473950012616de\""
+}

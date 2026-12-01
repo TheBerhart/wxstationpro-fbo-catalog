@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KY01",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Waukon Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Waukon",
+      "state": "IA",
+      "airport_name": "Waukon Municipal Airport",
+      "icao": "KY01",
+      "iata": "Y01",
+      "region": "US",
+      "services": "100LL (unattended)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"e907a84306872b79\""
+}

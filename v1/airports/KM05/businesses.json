@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM05",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Dyersburg Avionics",
+      "phone": "573-333-4296",
+      "website": "https://www.dyersburgavionics.com",
+      "email": null,
+      "street_address": "2204 Airport Rd, Caruthersville, MO 63830",
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Caruthersville",
+      "state": "MO",
+      "airport_name": "Caruthersville Memorial Airport",
+      "icao": "KM05",
+      "iata": "M05",
+      "region": "US",
+      "services": "100LL; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"a112bc1664b2943f\""
+}

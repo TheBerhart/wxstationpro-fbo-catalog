@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K02C",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Brookfield Aero",
+      "phone": "(262) 781-4213",
+      "website": "https://capitoldriveairport.github.io/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": "86MH3RM9+XWQ",
+      "city": "Brookfield",
+      "state": "WI",
+      "airport_name": "Capitol Drive Airport",
+      "icao": "K02C",
+      "iata": "02C",
+      "region": "US",
+      "services": "100LL and 91UL mogas self-serve; volunteer FBO",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"eeb664031b4cf1b5\""
+}

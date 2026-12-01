@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFWC",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fairfield Municipal Airport",
+      "phone": "618-842-9587",
+      "website": "https://www.fairfield-il.com/airport",
+      "email": null,
+      "street_address": "883 US Hwy 45, Fairfield, IL 62837",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Fairfield",
+      "state": "IL",
+      "airport_name": "Fairfield Municipal Airport",
+      "icao": "KFWC",
+      "iata": "FWC",
+      "region": "US",
+      "services": "Fuel farm; self-serve after hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0449ab1168035153\""
+}

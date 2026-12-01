@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOWA",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Langer Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "3400 W Frontage Rd, Owatonna, MN 55060",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Owatonna",
+      "state": "MN",
+      "airport_name": "Owatonna Degner Regional Airport",
+      "icao": "KOWA",
+      "iata": "OWA",
+      "region": "US",
+      "services": "100LL and Jet A (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"2ed96cba77dbddb0\""
+}

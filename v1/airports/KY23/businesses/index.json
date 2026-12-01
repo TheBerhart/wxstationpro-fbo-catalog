@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KY23",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Chetek Municipal-Southworth Airport",
+      "phone": "(715) 925-1036",
+      "website": "https://cityofchetekwi.us/airport/",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24 hours (NASR)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Chetek",
+      "state": "WI",
+      "airport_name": "Chetek Municipal-Southworth Airport",
+      "icao": "KY23",
+      "iata": "Y23",
+      "region": "US",
+      "services": "100LL self-serve (pay at the pump)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"e855ac099d0a3879\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSMD",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Smith Field Aero Center",
+      "phone": null,
+      "website": "https://fwaerocenter.com/",
+      "email": null,
+      "street_address": "426 W Ludwig Rd, Fort Wayne, IN 46825",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Fort Wayne",
+      "state": "IN",
+      "airport_name": "Smith Field Airport",
+      "icao": "KSMD",
+      "iata": "SMD",
+      "region": "US",
+      "services": "Full and self-serve fuel; oil; T-hangars; tie-downs; crew car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"001cc58480a37e41\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIOW",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jet Air",
+      "phone": "319-248-1200",
+      "website": "https://jetairinc.com/kiow/",
+      "email": null,
+      "street_address": "1801 S Riverside Dr, Iowa City, IA 52246",
+      "hours": "Daily 0700-2100 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Iowa City",
+      "state": "IA",
+      "airport_name": "Iowa City Municipal Airport",
+      "icao": "KIOW",
+      "iata": "IOW",
+      "region": "US",
+      "services": "100LL and Jet A full and self service; courtesy cars; lounge; oxygen; lavatory; contract fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"25e219acc15262ed\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIJX",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jacksonville Municipal Airport",
+      "phone": "217-243-5824",
+      "website": "https://www.flyijx.com/",
+      "email": null,
+      "street_address": "1956 Baldwin Rd, Jacksonville, IL 62650",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Jacksonville",
+      "state": "IL",
+      "airport_name": "Jacksonville Municipal Airport",
+      "icao": "KIJX",
+      "iata": "IJX",
+      "region": "US",
+      "services": "Full-service fuel (100LL, Jet A); after-hours self-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"fdbea60b59e5225f\""
+}

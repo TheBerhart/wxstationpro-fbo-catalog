@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJOT",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Joliet Regional Airport",
+      "phone": "815-741-7267",
+      "website": "https://jolietpark.org/joliet-regional-airport",
+      "email": null,
+      "street_address": "4000 W Jefferson St, Joliet, IL 60431",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Joliet",
+      "state": "IL",
+      "airport_name": "Joliet Regional Airport",
+      "icao": "KJOT",
+      "iata": "JOT",
+      "region": "US",
+      "services": "Phillips 66 100LL and Jet A; 24-hour self-service; 91 octane",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"37fdf95bc7c39855\""
+}

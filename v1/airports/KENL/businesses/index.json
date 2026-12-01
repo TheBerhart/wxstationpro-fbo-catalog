@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KENL",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Airgo",
+      "phone": "618-533-1643",
+      "website": "https://flyairgo.com/",
+      "email": null,
+      "street_address": "2331 E Calumet St, Centralia, IL 62801",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Centralia",
+      "state": "IL",
+      "airport_name": "Centralia Municipal Airport",
+      "icao": "KENL",
+      "iata": "ENL",
+      "region": "US",
+      "services": "Fuel and maintenance 24 hr via self-service terminals; on-call service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"f63a933d2586a5a2\""
+}

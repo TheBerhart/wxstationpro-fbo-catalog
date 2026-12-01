@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KROX",
+  "updated_at": "2025-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Roseau Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "31072 420th Avenue, Roseau, MN 56751",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Roseau",
+      "state": "MN",
+      "airport_name": "Roseau Municipal-Rudy Billberg Field",
+      "icao": "KROX",
+      "iata": "ROX",
+      "region": "US",
+      "services": "100LL and Jet A (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-12-01"
+    }
+  ],
+  "etag": "\"73847be93b35d2dc\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLRJ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ultra Flight",
+      "phone": "712-546-1732",
+      "website": "https://www.lemarsiowa.com/162/Airport",
+      "email": null,
+      "street_address": "1327 Hawkeye Ave, Le Mars, IA 51031",
+      "hours": "Mon-Fri 0800-1700; Sat 0800-1300 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Le Mars",
+      "state": "IA",
+      "airport_name": "Le Mars Municipal Airport",
+      "icao": "KLRJ",
+      "iata": "LRJ",
+      "region": "US",
+      "services": "100LL and Jet A by fuel truck (over-wing and single point); pilots lounge; crew car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"234240848f14342a\""
+}

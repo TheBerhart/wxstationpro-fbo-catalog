@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMUT",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jet Air",
+      "phone": "563-263-8672",
+      "website": "https://jetairinc.com/kmut/",
+      "email": null,
+      "street_address": "5701 S Hwy 61, Muscatine, IA 52761",
+      "hours": "After-hours service available",
+      "freq": null,
+      "plus_code": null,
+      "city": "Muscatine",
+      "state": "IA",
+      "airport_name": "Muscatine Municipal Airport",
+      "icao": "KMUT",
+      "iata": "MUT",
+      "region": "US",
+      "services": "100LL full and self service; Jet A full service; courtesy cars; lounge; oxygen; lavatory; after-hours service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"4d1a689830ad70c0\""
+}

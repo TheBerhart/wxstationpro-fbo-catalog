@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K06C",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Holiday Airways",
+      "phone": "847-812-7000",
+      "website": "https://www.flyholidayairways.com/fbo-services",
+      "email": "fbo@flyholidayairways.com",
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Schaumburg",
+      "state": "IL",
+      "airport_name": "Schaumburg Regional Airport",
+      "icao": "K06C",
+      "iata": "06C",
+      "region": "US",
+      "services": "Full-service 100LL and Jet A+; transient parking; hangar; rental cars; crew car (2-hour limit)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"38b31560c6f00837\""
+}

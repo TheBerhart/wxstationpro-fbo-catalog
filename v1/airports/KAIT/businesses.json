@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAIT",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Adventure North Flying Service",
+      "phone": "218-634-1923",
+      "website": "https://www.adventurenorthflyingservice.com/",
+      "email": null,
+      "street_address": "1190 Air Park Drive, Aitkin, MN 56431",
+      "hours": "Fuel 24/7 with credit card; full service by arrangement",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Aitkin",
+      "state": "MN",
+      "airport_name": "Aitkin Municipal-Steve Kurtz Field",
+      "icao": "KAIT",
+      "iata": "AIT",
+      "region": "US",
+      "services": "100LL; Jet A; courtesy car; hangar; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"ba2d53ae563011ec\""
+}

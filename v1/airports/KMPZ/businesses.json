@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMPZ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Air Advantage",
+      "phone": "319-385-8122",
+      "website": null,
+      "email": null,
+      "street_address": "1720 Lexington Ave, Mount Pleasant, IA 52641",
+      "hours": "Mon-Fri 0800-1700; Sat-Sun on call (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Mount Pleasant",
+      "state": "IA",
+      "airport_name": "Mount Pleasant Municipal Airport",
+      "icao": "KMPZ",
+      "iata": "MPZ",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0adc98255879d0a9\""
+}

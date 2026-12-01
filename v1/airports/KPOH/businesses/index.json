@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPOH",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pocahontas Municipal Airport",
+      "phone": "712-335-3308",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Pocahontas",
+      "state": "IA",
+      "airport_name": "Pocahontas Municipal Airport",
+      "icao": "KPOH",
+      "iata": "POH",
+      "region": "US",
+      "services": "100LL self-serve (DOT)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"c90be77073eb94a4\""
+}

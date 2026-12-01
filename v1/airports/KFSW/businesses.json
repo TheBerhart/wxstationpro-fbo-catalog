@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFSW",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fort Madison Municipal Airport",
+      "phone": "319-372-1138",
+      "website": null,
+      "email": null,
+      "street_address": "50 Airport Rd, Fort Madison, IA 52627",
+      "hours": "Self-service (DOT)",
+      "freq": null,
+      "plus_code": "86GCMM5F+CH7",
+      "city": "Fort Madison",
+      "state": "IA",
+      "airport_name": "Fort Madison Municipal Airport",
+      "icao": "KFSW",
+      "iata": "FSW",
+      "region": "US",
+      "services": "100LL self-service credit-card fuel; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"7ebf7280309ac291\""
+}

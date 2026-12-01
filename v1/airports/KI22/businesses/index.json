@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KI22",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Randolph County Airport",
+      "phone": "765-584-3611",
+      "website": "https://www.in.gov/counties/randolph/departments/airport/",
+      "email": null,
+      "street_address": "2937 E State Road 32, Winchester, IN 47394",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Winchester",
+      "state": "IN",
+      "airport_name": "Randolph County Airport",
+      "icao": "KI22",
+      "iata": "I22",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); refueling; hangars; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"df2a291709f531b3\""
+}

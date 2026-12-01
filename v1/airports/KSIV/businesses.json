@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSIV",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sullivan County Airport",
+      "phone": "812-268-6959",
+      "website": "https://www.sullivancounty.in.gov/living-here/roads-parking-and-transit/airport/",
+      "email": null,
+      "street_address": "2001 N County Rd 200 W, Sullivan, IN 47882",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Sullivan",
+      "state": "IN",
+      "airport_name": "Sullivan County Airport",
+      "icao": "KSIV",
+      "iata": "SIV",
+      "region": "US",
+      "services": "Fuel (100LL and Jet A per NASR) and hangar storage through the airport manager",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"028bc4165127b24f\""
+}

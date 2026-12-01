@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KK96",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tuscola Airport",
+      "phone": "217-840-3934",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Tuscola",
+      "state": "IL",
+      "airport_name": "Tuscola Airport",
+      "icao": "KK96",
+      "iata": "K96",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"4ab658920dfd29be\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDCY",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Daviess County Airport",
+      "phone": "812-254-9934",
+      "website": "https://www.daviess.org/1180/Daviess-County-Airport---KDCY",
+      "email": null,
+      "street_address": "1728 E 250 N, Washington, IN 47501",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Washington",
+      "state": "IN",
+      "airport_name": "Daviess County Airport",
+      "icao": "KDCY",
+      "iata": "DCY",
+      "region": "US",
+      "services": "100LL; Jet A; FBO lounge; courtesy transportation; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"3be20c1faec8c794\""
+}

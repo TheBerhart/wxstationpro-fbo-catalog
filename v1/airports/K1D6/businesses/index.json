@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1D6",
+  "updated_at": "2025-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hector Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "78980 State Highway 4, Hector, MN 55342",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Hector",
+      "state": "MN",
+      "airport_name": "Hector Municipal Airport",
+      "icao": "K1D6",
+      "iata": "1D6",
+      "region": "US",
+      "services": "100LL (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-12-01"
+    }
+  ],
+  "etag": "\"8ffc09267b926b36\""
+}

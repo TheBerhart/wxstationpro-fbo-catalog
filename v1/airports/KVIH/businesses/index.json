@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KVIH",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Rolla National Airport",
+      "phone": "573-299-4498",
+      "website": "https://www.rollacity.org/departments/airport/about.php",
+      "email": null,
+      "street_address": "631 Airport Dr, Rolla, MO 65401",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Vichy",
+      "state": "MO",
+      "airport_name": "Rolla National Airport",
+      "icao": "KVIH",
+      "iata": "VIH",
+      "region": "US",
+      "services": "100LL and Jet A attended; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"1b5506978a78a8a9\""
+}

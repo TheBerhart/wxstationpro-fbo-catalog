@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEOS",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Neosho Hugh Robinson Airport",
+      "phone": "417-451-8098",
+      "website": "https://neoshomo.gov/160/Airport",
+      "email": null,
+      "street_address": "1400 Terry Johnson Dr, Neosho, MO 64850",
+      "hours": "Fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Neosho",
+      "state": "MO",
+      "airport_name": "Neosho Hugh Robinson Airport",
+      "icao": "KEOS",
+      "iata": "EOS",
+      "region": "US",
+      "services": "100LL and Jet A; 24-hour fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"46709361c92901d1\""
+}

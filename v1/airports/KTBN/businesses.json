@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTBN",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Waynesville Aviation",
+      "phone": "573-329-4216",
+      "website": "https://www.flyflw.com",
+      "email": null,
+      "street_address": "Bldg 5017 Iowa Ave, Fort Leonard Wood, MO 65473",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Fort Leonard Wood",
+      "state": "MO",
+      "airport_name": "Waynesville-St. Robert Regional Airport",
+      "icao": "KTBN",
+      "iata": "TBN",
+      "region": "US",
+      "services": "100LL 24-hour self-service; Jet A attended; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"f5244263e0eacf7e\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFTT",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Elton Hensley Memorial Airport",
+      "phone": "573-592-3111",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": "86C9RXRX+R2W",
+      "city": "Fulton",
+      "state": "MO",
+      "airport_name": "Elton Hensley Memorial Airport",
+      "icao": "KFTT",
+      "iata": "FTT",
+      "region": "US",
+      "services": "100LL 24-hour self-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"52ae8a51c73b551c\""
+}

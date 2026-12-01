@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAHH",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Amery Municipal Airport",
+      "phone": "(715) 268-3410",
+      "website": "https://amerywisconsin.org/153/Airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24/7",
+      "freq": null,
+      "plus_code": "86Q97JMH+867",
+      "city": "Amery",
+      "state": "WI",
+      "airport_name": "Amery Municipal Airport",
+      "icao": "KAHH",
+      "iata": "AHH",
+      "region": "US",
+      "services": "100LL and Jet A (Prist) self-serve 24/7",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"9daf3ce5bc07a41a\""
+}

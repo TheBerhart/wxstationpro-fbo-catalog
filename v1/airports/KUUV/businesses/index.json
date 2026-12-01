@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KUUV",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sullivan Regional Airport",
+      "phone": "573-468-2631",
+      "website": "https://www.sullivan.mo.us/departments/sullivan_regional_airport/index.php",
+      "email": null,
+      "street_address": "1249 Airport Rd, Sullivan, MO 63080",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Sullivan",
+      "state": "MO",
+      "airport_name": "Sullivan Regional Airport",
+      "icao": "KUUV",
+      "iata": "UUV",
+      "region": "US",
+      "services": "100LL 24-hour self-service; Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0b2b3ea29b1b28c4\""
+}

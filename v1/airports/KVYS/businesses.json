@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KVYS",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Illinois Valley Regional Airport",
+      "phone": "815-223-8441",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Peru",
+      "state": "IL",
+      "airport_name": "Illinois Valley Regional Airport-Walter A. Duncan Field",
+      "icao": "KVYS",
+      "iata": "VYS",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"c1673dc826b8bb75\""
+}

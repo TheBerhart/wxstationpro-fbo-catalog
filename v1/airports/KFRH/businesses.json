@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFRH",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "French Lick Municipal Airport",
+      "phone": "812-936-2222",
+      "website": "http://www.frenchlickairport.com/",
+      "email": null,
+      "street_address": "9764 W County Rd 375 S, French Lick, IN 47432",
+      "hours": "Fueling Mon-Fri 9 am-5 pm CT, Sat 9 am-noon, Sun call ahead; self-serve 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "French Lick",
+      "state": "IN",
+      "airport_name": "French Lick Municipal Airport",
+      "icao": "KFRH",
+      "iata": "FRH",
+      "region": "US",
+      "services": "100LL and Jet A (Titan); self-serve 24/7; assisted fueling in office hours; hangars; courtesy vehicle",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"83f90acb19ea3389\""
+}

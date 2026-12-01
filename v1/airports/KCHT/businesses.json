@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCHT",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Chillicothe Municipal Airport",
+      "phone": "660-646-5270",
+      "website": "https://www.chillicothecity.org/1215/Municipal-Airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Fuel 24/7",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Chillicothe",
+      "state": "MO",
+      "airport_name": "Chillicothe Municipal Airport",
+      "icao": "KCHT",
+      "iata": "CHT",
+      "region": "US",
+      "services": "100LL 24/7 self-service; full-service on request; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"f0911ff4d2276cd0\""
+}

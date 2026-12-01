@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0C1",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Triple R Air",
+      "phone": "816-935-9156",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Dearborn",
+      "state": "MO",
+      "airport_name": "Triple R Airport",
+      "icao": "K0C1",
+      "iata": "0C1",
+      "region": "US",
+      "services": "100LL 24-hour self-service; flight instruction; rental; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"3a7e62a36e34d9da\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KW22",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:39:11.632Z",
+  "generated_at": "2026-12-01T20:45:34.254Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"7e8ca08c6e0dd6ba\""
+  "etag": "\"8f604c067d5ee11c\""
 }

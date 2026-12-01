@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC25",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Swieter Aircraft Services",
+      "phone": "319-352-3158",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Sat 0800-1700; Sun 1200-1700 (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Waverly",
+      "state": "IA",
+      "airport_name": "Waverly Municipal Airport",
+      "icao": "KC25",
+      "iata": "C25",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"c6d81377d95af392\""
+}

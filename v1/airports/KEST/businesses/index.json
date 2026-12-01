@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEST",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Estherville Aviation",
+      "phone": "712-362-2761",
+      "website": "https://esthervilleaviation.com/",
+      "email": null,
+      "street_address": "1672 425th Ave, Estherville, IA 51334",
+      "hours": "Daily dawn-dusk (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Estherville",
+      "state": "IA",
+      "airport_name": "Estherville Municipal Airport",
+      "icao": "KEST",
+      "iata": "EST",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"bb8170d08f51526a\""
+}

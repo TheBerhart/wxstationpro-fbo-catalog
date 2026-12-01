@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K18Y",
+  "updated_at": "2025-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Milaca Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "10726 155th Street, Milaca, MN 56353",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Milaca",
+      "state": "MN",
+      "airport_name": "Milaca Municipal Airport",
+      "icao": "K18Y",
+      "iata": "18Y",
+      "region": "US",
+      "services": "100LL (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-12-01"
+    }
+  ],
+  "etag": "\"73b672258441af6b\""
+}

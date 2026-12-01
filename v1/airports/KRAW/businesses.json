@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRAW",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Warsaw Municipal Airport",
+      "phone": "660-438-5522",
+      "website": "https://www.warsawmo.gov/airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Fuel 24 hours (self-service)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Warsaw",
+      "state": "MO",
+      "airport_name": "Warsaw Municipal Airport",
+      "icao": "KRAW",
+      "iata": "RAW",
+      "region": "US",
+      "services": "100LL 24-hour credit-card self-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"264eddf894246b20\""
+}

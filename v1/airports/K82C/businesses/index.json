@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K82C",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mauston-New Lisbon Union Airport",
+      "phone": "(608) 347-7027",
+      "website": "https://82charlie.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24 hours (NASR)",
+      "freq": null,
+      "plus_code": null,
+      "city": "New Lisbon",
+      "state": "WI",
+      "airport_name": "Mauston-New Lisbon Union Airport",
+      "icao": "K82C",
+      "iata": "82C",
+      "region": "US",
+      "services": "100LL and Jet A self-serve",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ccf97267ec43502a\""
+}

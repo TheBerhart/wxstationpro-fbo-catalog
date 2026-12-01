@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDVN",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jet Air",
+      "phone": "563-391-5650",
+      "website": "https://jetairinc.com/kdvn/",
+      "email": null,
+      "street_address": "9230 Harrison St, Davenport, IA 52806",
+      "hours": "After-hours service available",
+      "freq": null,
+      "plus_code": null,
+      "city": "Davenport",
+      "state": "IA",
+      "airport_name": "Davenport Municipal Airport",
+      "icao": "KDVN",
+      "iata": "DVN",
+      "region": "US",
+      "services": "100LL full and self service; Jet A full service; courtesy cars; lounge; oxygen; lavatory; after-hours service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"7f33e16deac54f19\""
+}

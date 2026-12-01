@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTAZ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Taylorville Municipal Airport",
+      "phone": "217-824-9313",
+      "website": "https://taylorville.net/airport/",
+      "email": null,
+      "street_address": "1501 S Spresser Street, Taylorville, IL 62568",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Taylorville",
+      "state": "IL",
+      "airport_name": "Taylorville Municipal Airport",
+      "icao": "KTAZ",
+      "iata": "TAZ",
+      "region": "US",
+      "services": "100LL and Jet A; 24-hour credit-card fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"45963f567a46283b\""
+}

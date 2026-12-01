@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KSUS",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T20:39:11.632Z",
-  "count": 2,
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 3,
   "businesses": [
+    {
+      "name": "Aero Charter Jet Center",
+      "phone": "636-449-5150",
+      "website": "https://www.aerocharter.com/",
+      "email": null,
+      "street_address": "501 Turbine Ave, Chesterfield, MO 63005",
+      "hours": null,
+      "freq": "130.9",
+      "plus_code": null,
+      "city": "Chesterfield",
+      "state": "MO",
+      "airport_name": "Spirit of St. Louis Airport",
+      "icao": "KSUS",
+      "iata": "SUS",
+      "region": "US",
+      "services": "Jet A; 100LL; FBO; aircraft maintenance; storage; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    },
     {
       "name": "Million Air St. Louis",
       "phone": "(866) 532-0408",
@@ -51,5 +73,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"2c8bb54da5e7b8ef\""
+  "etag": "\"a3c2f83b046c8744\""
 }

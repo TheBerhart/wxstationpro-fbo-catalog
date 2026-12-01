@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KACQ",
+  "updated_at": "2025-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Langer Aviation",
+      "phone": "507-835-5920",
+      "website": null,
+      "email": null,
+      "street_address": "35493 110th Street, Waseca, MN 56093",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Waseca",
+      "state": "MN",
+      "airport_name": "Waseca Municipal-Maynard Richard Stensrud Field",
+      "icao": "KACQ",
+      "iata": "ACQ",
+      "region": "US",
+      "services": "100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-12-01"
+    }
+  ],
+  "etag": "\"9153a7419780b35d\""
+}

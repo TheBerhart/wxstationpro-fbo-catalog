@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAJG",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mount Carmel Municipal Airport",
+      "phone": "618-948-2413",
+      "website": "https://www.cityofmtcarmel.com/airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Mount Carmel",
+      "state": "IL",
+      "airport_name": "Mount Carmel Municipal Airport",
+      "icao": "KAJG",
+      "iata": "AJG",
+      "region": "US",
+      "services": "Full-service and 24/7 self-serve fuel (card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"2e80f8f2e00dcdf5\""
+}

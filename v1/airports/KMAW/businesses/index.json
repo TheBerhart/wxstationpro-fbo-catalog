@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMAW",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "First Flight",
+      "phone": "573-776-4406",
+      "website": "https://www.maldenmo.com/departments/airport_industrial_park/fuel_runway.php",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Malden",
+      "state": "MO",
+      "airport_name": "Malden Regional Airport",
+      "icao": "KMAW",
+      "iata": "MAW",
+      "region": "US",
+      "services": "100LL 24-hour self-service; Jet A+ call-out; hangar rental",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"561f9b5cfc077200\""
+}

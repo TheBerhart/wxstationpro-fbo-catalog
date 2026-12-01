@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBUM",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Butler Memorial Airport",
+      "phone": "660-679-4013",
+      "website": null,
+      "email": null,
+      "street_address": "1415 Orange St, Butler, MO 64730",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Butler",
+      "state": "MO",
+      "airport_name": "Butler Memorial Airport",
+      "icao": "KBUM",
+      "iata": "BUM",
+      "region": "US",
+      "services": "100LL 24-hour self-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"9681892cdde0f6a8\""
+}

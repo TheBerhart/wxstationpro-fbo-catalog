@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIIB",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "P&N Flight and Charter",
+      "phone": "319-777-9488",
+      "website": null,
+      "email": null,
+      "street_address": "1684 230th St, Independence, IA 50644",
+      "hours": "Daily 0800-1630; other times on request (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Independence",
+      "state": "IA",
+      "airport_name": "Independence Municipal Airport",
+      "icao": "KIIB",
+      "iata": "IIB",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"beaa198db0ab18ff\""
+}

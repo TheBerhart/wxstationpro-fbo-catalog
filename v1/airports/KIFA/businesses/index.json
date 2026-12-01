@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIFA",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Touch N Go Aviation",
+      "phone": "515-290-5450",
+      "website": null,
+      "email": null,
+      "street_address": "16041 Hwy 65, Iowa Falls, IA 50126",
+      "hours": "Mon-Fri 0800-1600; after hours on request (DOT)",
+      "freq": null,
+      "plus_code": "86J8FP9P+XJ3",
+      "city": "Iowa Falls",
+      "state": "IA",
+      "airport_name": "Iowa Falls Municipal Airport",
+      "icao": "KIFA",
+      "iata": "IFA",
+      "region": "US",
+      "services": "100LL and Jet A; 24-hour self-serve fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"07415a9b40000ba7\""
+}

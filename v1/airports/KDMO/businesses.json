@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDMO",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sedalia Regional Airport",
+      "phone": "660-826-4128",
+      "website": null,
+      "email": null,
+      "street_address": "1900 E Boonville, Sedalia, MO 65301",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Sedalia",
+      "state": "MO",
+      "airport_name": "Sedalia Regional Airport",
+      "icao": "KDMO",
+      "iata": "DMO",
+      "region": "US",
+      "services": "100LL self-service; Jet A+ attended; line service; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"29415c70b47f8099\""
+}

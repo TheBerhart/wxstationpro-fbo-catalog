@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM30",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Metropolis Municipal Airport",
+      "phone": "618-524-6765",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Metropolis",
+      "state": "IL",
+      "airport_name": "Metropolis Municipal Airport",
+      "icao": "KM30",
+      "iata": "M30",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"20b729faf23af124\""
+}

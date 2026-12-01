@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC81",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Campbell Airport",
+      "phone": "847-276-5683",
+      "website": "https://www.campbellairport.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Grayslake",
+      "state": "IL",
+      "airport_name": "Campbell Airport",
+      "icao": "KC81",
+      "iata": "C81",
+      "region": "US",
+      "services": "100LL fuel; aircraft parking; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"5b8764b99856dae6\""
+}

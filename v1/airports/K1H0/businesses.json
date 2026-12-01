@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1H0",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Creve Coeur Airport",
+      "phone": "314-878-9575",
+      "website": "https://www.crevecoeurairport.com/",
+      "email": null,
+      "street_address": "3127 Creve Coeur Mill Rd, St Louis, MO 63146",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Maryland Heights",
+      "state": "MO",
+      "airport_name": "Creve Coeur Airport",
+      "icao": "K1H0",
+      "iata": "1H0",
+      "region": "US",
+      "services": "100LL and Jet A 24-hour self-service; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"c4a9c68b93a33fb8\""
+}

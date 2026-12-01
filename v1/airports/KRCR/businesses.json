@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRCR",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fulton County Airport",
+      "phone": "574-223-5384",
+      "website": "https://www.fultoncountyairport.net/",
+      "email": null,
+      "street_address": "545 N State Rd 25, Rochester, IN 46975",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Rochester",
+      "state": "IN",
+      "airport_name": "Fulton County Airport",
+      "icao": "KRCR",
+      "iata": "RCR",
+      "region": "US",
+      "services": "100LL self-serve; Jet A; T-hangars and box hangars; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"8a9d174810b49951\""
+}

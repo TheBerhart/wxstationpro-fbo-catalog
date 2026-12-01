@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPQN",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Country Aire",
+      "phone": "507-562-2332",
+      "website": "https://www.countryaire.net/",
+      "email": null,
+      "street_address": "1302 13th St SE, Pipestone, MN 56164",
+      "hours": "Self-service fuel 24 hours",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Pipestone",
+      "state": "MN",
+      "airport_name": "Pipestone Municipal Airport",
+      "icao": "KPQN",
+      "iata": "PQN",
+      "region": "US",
+      "services": "100LL; Jet A; 24-hour self-service fuel; rental car; courtesy car; pre-heat",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"02b500033f0ccf43\""
+}

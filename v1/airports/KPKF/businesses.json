@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPKF",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Park Falls Municipal Airport",
+      "phone": "(715) 762-2436",
+      "website": "https://cityofparkfallswi.gov/municipal-airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24 hours (NASR)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Park Falls",
+      "state": "WI",
+      "airport_name": "Park Falls Municipal Airport",
+      "icao": "KPKF",
+      "iata": "PKF",
+      "region": "US",
+      "services": "100LL self-serve",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"b05e432525051f5b\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLXL",
+  "updated_at": "2025-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Big Sky Aviation",
+      "phone": "320-616-5525",
+      "website": null,
+      "email": null,
+      "street_address": "13129 Airport Road, Little Falls, MN 56345",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Little Falls",
+      "state": "MN",
+      "airport_name": "Little Falls-Morrison County-Lindbergh Field",
+      "icao": "KLXL",
+      "iata": "LXL",
+      "region": "US",
+      "services": "100LL and UL91/UL94 (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-12-01"
+    }
+  ],
+  "etag": "\"9db756ad66e14a89\""
+}

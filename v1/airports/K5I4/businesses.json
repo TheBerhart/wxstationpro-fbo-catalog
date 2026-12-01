@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K5I4",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sheridan Airport",
+      "phone": "317-758-4161",
+      "website": "http://www.sheridanairport.com/",
+      "email": null,
+      "street_address": "7045 Jerkwater Rd, Sheridan, IN 46069",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Sheridan",
+      "state": "IN",
+      "airport_name": "Sheridan Airport",
+      "icao": "K5I4",
+      "iata": "5I4",
+      "region": "US",
+      "services": "100LL (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"a12c7ed1e93b2cff\""
+}

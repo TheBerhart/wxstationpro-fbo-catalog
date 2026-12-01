@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KD39",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sauk Centre Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Sauk Centre",
+      "state": "MN",
+      "airport_name": "Sauk Centre Municipal Airport",
+      "icao": "KD39",
+      "iata": "D39",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"3929aa6a735ecbdd\""
+}

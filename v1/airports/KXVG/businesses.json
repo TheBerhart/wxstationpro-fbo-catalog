@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KXVG",
+  "updated_at": "2025-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Longville Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "5220 State Highway 84, Longville, MN 56655",
+      "hours": "Fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Longville",
+      "state": "MN",
+      "airport_name": "Longville Municipal Airport",
+      "icao": "KXVG",
+      "iata": "XVG",
+      "region": "US",
+      "services": "100LL (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-12-01"
+    }
+  ],
+  "etag": "\"2a3fd8ff2e37e46c\""
+}

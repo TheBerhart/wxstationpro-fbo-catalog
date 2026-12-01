@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHNR",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "SNP Aviation",
+      "phone": "712-744-3366",
+      "website": null,
+      "email": null,
+      "street_address": "610 US-59, Harlan, IA 51537",
+      "hours": "Oct-Mar Mon-Fri 0800-1600; summer longer (DOT)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Harlan",
+      "state": "IA",
+      "airport_name": "Harlan Municipal Airport",
+      "icao": "KHNR",
+      "iata": "HNR",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"de8c92c2dd037a20\""
+}

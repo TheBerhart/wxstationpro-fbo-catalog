@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGGP",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Logansport/Cass County Airport",
+      "phone": "574-753-4300",
+      "website": "https://lccaa.info/",
+      "email": null,
+      "street_address": "3735 S Airport Rd, Logansport, IN 46947",
+      "hours": "Mon-Sun 9 am-5 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Logansport",
+      "state": "IN",
+      "airport_name": "Logansport/Cass County Airport",
+      "icao": "KGGP",
+      "iata": "GGP",
+      "region": "US",
+      "services": "100LL; Jet A; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"93b4306ba052d0af\""
+}

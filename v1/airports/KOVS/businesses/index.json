@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOVS",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Boscobel Airport",
+      "phone": "608-375-5001",
+      "website": "https://boscobelwisconsin.com/economic-development/airport/",
+      "email": null,
+      "street_address": "100 James Dr, Boscobel, WI 53805",
+      "hours": "Self-serve 24/7; FBO Monday-Friday or by appointment",
+      "freq": null,
+      "plus_code": null,
+      "city": "Boscobel",
+      "state": "WI",
+      "airport_name": "Boscobel Airport",
+      "icao": "KOVS",
+      "iata": "OVS",
+      "region": "US",
+      "services": "100LL self-serve 24/7 (Phillips 66); FBO building; prop balancing",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"97d5b23c74d3b958\""
+}

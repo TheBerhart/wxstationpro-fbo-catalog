@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHYR",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sawyer County Airport",
+      "phone": "715-634-4624",
+      "website": "http://www.sawyercounty.gov/153/Airport",
+      "email": null,
+      "street_address": "10930N Airport Road, Hayward, WI 54843",
+      "hours": null,
+      "freq": null,
+      "plus_code": "86RC2HG3+WPV",
+      "city": "Hayward",
+      "state": "WI",
+      "airport_name": "Sawyer County Airport",
+      "icao": "KHYR",
+      "iata": "HYR",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"bcdf539ad81f3beb\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KC17",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Luxair Aviation",
+      "phone": "319-377-1111",
+      "website": "https://www.luxairaviation.com/fuel-and-servicing",
+      "email": null,
+      "street_address": "1690 Marion Airport Rd, Marion, IA 52302",
+      "hours": "Self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Marion",
+      "state": "IA",
+      "airport_name": "Marion Municipal Airport",
+      "icao": "KC17",
+      "iata": "C17",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24 hours; servicing by arrangement",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"ee579c011cbde286\""
+}

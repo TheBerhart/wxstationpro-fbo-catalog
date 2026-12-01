@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHHG",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Patriot Aviation",
+      "phone": "260-356-8515",
+      "website": "https://www.patriot-aviation.com/fbo",
+      "email": null,
+      "street_address": "1365 Warren Rd, Huntington, IN 46750",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Huntington",
+      "state": "IN",
+      "airport_name": "Huntington Municipal Airport",
+      "icao": "KHHG",
+      "iata": "HHG",
+      "region": "US",
+      "services": "Full-service FBO; Jet A and 100LL fuel trucks; ground handling; hangars; 24-hour call-out",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"23b51ffc27916741\""
+}

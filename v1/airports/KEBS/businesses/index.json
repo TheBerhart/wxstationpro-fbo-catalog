@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEBS",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Storm Flying Service",
+      "phone": "515-832-3723",
+      "website": "https://www.stormflyingservice.com/en/airport_information/",
+      "email": null,
+      "street_address": "1524 240th St, Webster City, IA 50595",
+      "hours": "Attended 0700-dusk; self-service 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Webster City",
+      "state": "IA",
+      "airport_name": "Webster City Municipal Airport",
+      "icao": "KEBS",
+      "iata": "EBS",
+      "region": "US",
+      "services": "100LL and Jet A full service or 24-hour self-service; flight training; charter",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"71313d9f580de4de\""
+}

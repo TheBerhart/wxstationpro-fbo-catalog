@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KUGN",
-  "updated_at": "2026-09-10T00:00:00Z",
+  "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-09-14T03:42:19.963Z",
+  "generated_at": "2026-12-01T20:45:34.254Z",
   "count": 1,
   "businesses": [
     {
-      "name": "Signature Waukegan",
-      "phone": "(847) 336-9220",
-      "website": "https://www.signatureaviation.com/locations/UGN",
-      "email": "UGN@signatureaviation.com",
-      "street_address": "3550 N Mcaree Road",
-      "hours": "24 hours a day/7 days a week",
-      "freq": "131.85",
-      "plus_code": "86JJC48M+V4M",
+      "name": "North Shore Jet Center",
+      "phone": "847-847-5311",
+      "website": "https://northshorejetcenter.com/",
+      "email": "CSR@northshorejetcenter.com",
+      "street_address": "3550 N McAree Rd, Waukegan, IL 60087",
+      "hours": "0500-2200 CT",
+      "freq": null,
+      "plus_code": null,
       "city": "Waukegan",
       "state": "IL",
-      "airport_name": null,
+      "airport_name": "Waukegan National Airport",
       "icao": "KUGN",
       "iata": "UGN",
       "region": "US",
-      "services": null,
+      "services": "Avfuel Jet A and Avgas; ground handling; customs; deicing; hangars; crew cars",
       "enrichment_status": "enriched",
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-09-10"
+      "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"29119ef91f00cdbe\""
+  "etag": "\"56b174fcde5540bf\""
 }

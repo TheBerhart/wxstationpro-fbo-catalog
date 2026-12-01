@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFWB",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Branson West Jet Center",
+      "phone": "417-272-3921",
+      "website": "https://bransonwestjetcenter.com/",
+      "email": null,
+      "street_address": "393 Aero Dr, Branson West, MO 65737",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Branson West",
+      "state": "MO",
+      "airport_name": "Branson West Municipal Airport-Emerson Field",
+      "icao": "KFWB",
+      "iata": "FWB",
+      "region": "US",
+      "services": "Full-service FBO; 100LL and Jet A; line service; crew car; hangar",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"44cb2b731dcb71d2\""
+}

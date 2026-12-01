@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGRE",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Greenville Municipal Airport",
+      "phone": "618-664-0926",
+      "website": "https://www.greenvilleillinois.com/municipalairport",
+      "email": null,
+      "street_address": "1374 Sky Lane, Greenville, IL 62246",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Greenville",
+      "state": "IL",
+      "airport_name": "Greenville Airport",
+      "icao": "KGRE",
+      "iata": "GRE",
+      "region": "US",
+      "services": "Jet A, 100LL and auto fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"f847856a6772eb58\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KK57",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wing Nuts Flying Circus",
+      "phone": "816-244-6927",
+      "website": "https://wingnutsflyingcircus.com",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Tarkio",
+      "state": "MO",
+      "airport_name": "Gould Peterson Municipal Airport",
+      "icao": "KK57",
+      "iata": "K57",
+      "region": "US",
+      "services": "100LL 24-hour self-service; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"8a233d3d7d7ac34c\""
+}

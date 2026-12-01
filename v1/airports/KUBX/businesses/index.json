@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KUBX",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cuba Municipal Airport",
+      "phone": "573-885-2479",
+      "website": null,
+      "email": null,
+      "street_address": "1312 State Hwy DD, Cuba, MO 65453",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Cuba",
+      "state": "MO",
+      "airport_name": "Cuba Municipal Airport",
+      "icao": "KUBX",
+      "iata": "UBX",
+      "region": "US",
+      "services": "100LL 24-hour self-service; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"a1f1471a70ab08e5\""
+}

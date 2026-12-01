@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSER",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Freeman Municipal Airport",
+      "phone": "812-522-2031",
+      "website": "https://seymourin.org/index.php/offices/aviation-airport",
+      "email": null,
+      "street_address": "1025 A Ave, Seymour, IN 47274",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Seymour",
+      "state": "IN",
+      "airport_name": "Freeman Municipal Airport",
+      "icao": "KSER",
+      "iata": "SER",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"5caf92eaaaf96874\""
+}

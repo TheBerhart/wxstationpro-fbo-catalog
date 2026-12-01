@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K57C",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "East Troy Municipal Airport",
+      "phone": "(262) 642-5008",
+      "website": "https://easttroywi.gov/airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "East Troy",
+      "state": "WI",
+      "airport_name": "East Troy Municipal Airport",
+      "icao": "K57C",
+      "iata": "57C",
+      "region": "US",
+      "services": "100LL and Jet A self-serve; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"4914df6c0c133550\""
+}

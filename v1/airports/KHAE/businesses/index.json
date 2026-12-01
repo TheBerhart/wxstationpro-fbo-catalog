@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHAE",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:45:34.254Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hannibal Regional Airport",
+      "phone": "573-406-3728",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Hannibal",
+      "state": "MO",
+      "airport_name": "Hannibal Regional Airport",
+      "icao": "KHAE",
+      "iata": "HAE",
+      "region": "US",
+      "services": "100LL and Jet A 24-hour self-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0995cf9a91b9d1f6\""
+}
