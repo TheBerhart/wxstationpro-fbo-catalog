@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0I8",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cynthiana-Harrison County Airport",
+      "phone": "859-234-8477",
+      "website": null,
+      "email": null,
+      "street_address": "582 Airfield Ln, Cynthiana, KY 41031",
+      "hours": null,
+      "freq": null,
+      "plus_code": "86CQ9P85+7V6",
+      "city": "Cynthiana",
+      "state": "KY",
+      "airport_name": "Cynthiana-Harrison County Airport",
+      "icao": "K0I8",
+      "iata": "0I8",
+      "region": "US",
+      "services": "100LL (per NASR and Titan)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"c8fad248b7228e31\""
+}

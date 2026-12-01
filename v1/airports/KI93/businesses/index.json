@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KI93",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Breckinridge County Airport",
+      "phone": "270-756-2153",
+      "website": null,
+      "email": null,
+      "street_address": "368 Airport Rd, Hardinsburg, KY 40143",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Hardinsburg",
+      "state": "KY",
+      "airport_name": "Breckinridge County Airport",
+      "icao": "KI93",
+      "iata": "I93",
+      "region": "US",
+      "services": "100LL (per NASR and Titan)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"1ec638a893506410\""
+}

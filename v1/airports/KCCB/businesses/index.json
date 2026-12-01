@@ -3,7 +3,7 @@
   "airport_ident": "KCCB",
   "updated_at": "2026-09-29T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
+  "generated_at": "2026-12-01T20:39:11.632Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-29"
     }
   ],
-  "etag": "\"9d4a3b62f68aa840\""
+  "etag": "\"a332c7510a623657\""
 }

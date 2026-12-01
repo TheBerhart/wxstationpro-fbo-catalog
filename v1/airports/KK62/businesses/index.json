@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KK62",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gene Snyder Airport",
+      "phone": "859-654-1200",
+      "website": "https://www.k62airport.com/",
+      "email": null,
+      "street_address": "400 Gene Snyder Airport Dr, Falmouth, KY 41040",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Falmouth",
+      "state": "KY",
+      "airport_name": "Gene Snyder Airport",
+      "icao": "KK62",
+      "iata": "K62",
+      "region": "US",
+      "services": "100LL self-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"e75fb515396451f1\""
+}

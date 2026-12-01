@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDYA",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Demopolis Regional Airport",
+      "phone": "334-289-0455",
+      "website": null,
+      "email": null,
+      "street_address": "744 Boykin Field Rd, Demopolis, AL 36732",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Demopolis",
+      "state": "AL",
+      "airport_name": "Demopolis Regional Airport",
+      "icao": "KDYA",
+      "iata": "DYA",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"362f5d1a7a540275\""
+}

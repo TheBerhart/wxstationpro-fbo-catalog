@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCRX",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Corinth Alcorn County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "56 County Road 613, Corinth, MS 38834",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Corinth",
+      "state": "MS",
+      "airport_name": "Roscoe Turner Field",
+      "icao": "KCRX",
+      "iata": "CRX",
+      "region": "US",
+      "services": "100LL and Jet A, 24-hour credit-card fueling (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"88a1ad20eef82061\""
+}

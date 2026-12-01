@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMBO",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Madison Air",
+      "phone": "601-853-1960",
+      "website": "https://madison-air.com/",
+      "email": "csr@madison-air.com",
+      "street_address": "Bruce Campbell Field, Madison, MS 39110",
+      "hours": "Mon-Fri 6 am-7 pm; Sat-Sun 7 am-5 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Madison",
+      "state": "MS",
+      "airport_name": "Bruce Campbell Field",
+      "icao": "KMBO",
+      "iata": "MBO",
+      "region": "US",
+      "services": "Fuel (100LL and Jet A-1+ per NASR); terminal; hangars; snooze room; showers; conference room; rental car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"bfc152a91eb1f0c6\""
+}

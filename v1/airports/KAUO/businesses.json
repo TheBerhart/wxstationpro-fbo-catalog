@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAUO",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Auburn University Regional Airport",
+      "phone": "334-844-4597",
+      "website": "https://auoairport.com/",
+      "email": "airport@auburn.edu",
+      "street_address": "2150 Bent Creek Rd, Auburn, AL 36830",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": "864PJH78+RWM",
+      "city": "Auburn",
+      "state": "AL",
+      "airport_name": "Auburn University Regional Airport",
+      "icao": "KAUO",
+      "iata": "AUO",
+      "region": "US",
+      "services": "Full-service FBO; Phillips 66 fuels (100LL and Jet A per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0f5fee03f6accbd9\""
+}

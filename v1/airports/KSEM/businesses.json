@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSEM",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Selma FBO",
+      "phone": "334-875-2189",
+      "website": "https://www.selma-fbo.com/",
+      "email": null,
+      "street_address": "202 Craig Industrial Park, Selma, AL 36701",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Selma",
+      "state": "AL",
+      "airport_name": "Craig Field Airport",
+      "icao": "KSEM",
+      "iata": "SEM",
+      "region": "US",
+      "services": "Full-service Jet A; self-service 100LL; concierge; rental car; DLA fuel coordination; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"4fa0f88f313b88ce\""
+}

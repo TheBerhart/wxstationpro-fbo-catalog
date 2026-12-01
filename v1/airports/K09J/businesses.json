@@ -3,7 +3,7 @@
   "airport_ident": "K09J",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-11-30T23:41:43.272Z",
+  "generated_at": "2026-12-01T20:39:11.632Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"5fc68048abf47a5d\""
+  "etag": "\"de0e0b1edf4c71f2\""
 }

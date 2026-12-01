@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K23M",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Quitman-Clarke County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "429 County Rd 153, Quitman, MS 39355",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Quitman",
+      "state": "MS",
+      "airport_name": "Quitman-Clarke County Airport",
+      "icao": "K23M",
+      "iata": "23M",
+      "region": "US",
+      "services": "100LL self-service, 24-hour credit card (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"3d1afbbd6b34e054\""
+}

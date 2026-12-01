@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSME",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lake Cumberland Regional Airport",
+      "phone": "606-679-7908",
+      "website": "https://www.flylcra.com/contact/",
+      "email": "fbo@flylcra.com",
+      "street_address": "500 W.O. Newell Dr, Somerset, KY 42503",
+      "hours": "Sun-Sat 7 am-6 pm; 24/7 self-serve",
+      "freq": "123.075",
+      "plus_code": null,
+      "city": "Somerset",
+      "state": "KY",
+      "airport_name": "Lake Cumberland Regional Airport",
+      "icao": "KSME",
+      "iata": "SME",
+      "region": "US",
+      "services": "100LL and Jet A; full-serve in attended hours, self-serve 24/7; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"405691192eb5d6fa\""
+}

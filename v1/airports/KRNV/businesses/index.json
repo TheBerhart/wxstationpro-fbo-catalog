@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRNV",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Air Repair, Inc.",
+      "phone": "662-846-0228",
+      "website": "https://www.airrepairinc.com/krnv-pilot-information",
+      "email": null,
+      "street_address": "920 Airport Service Road, Cleveland, MS 38732",
+      "hours": "Office Mon-Fri 8 am-5 pm; self-serve fuel 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Cleveland",
+      "state": "MS",
+      "airport_name": "Cleveland Municipal Airport",
+      "icao": "KRNV",
+      "iata": "RNV",
+      "region": "US",
+      "services": "100LL and Jet A self-service 24/7; aviation fuel farm operator; maintenance; parts",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"19f946d4c9592eea\""
+}

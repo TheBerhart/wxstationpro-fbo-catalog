@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFGX",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fleming-Mason Airport",
+      "phone": "606-742-2411",
+      "website": "https://www.cityofmaysvilleky.gov/government/boards_and_commissions/fleming_mason_airport_baord.php",
+      "email": null,
+      "street_address": "7079 Airport Rd, Maysville, KY 41056",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Flemingsburg",
+      "state": "KY",
+      "airport_name": "Fleming-Mason Airport",
+      "icao": "KFGX",
+      "iata": "FGX",
+      "region": "US",
+      "services": "100LL and Jet A+ (per NASR and Titan)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"5e2f18256b0b87d8\""
+}

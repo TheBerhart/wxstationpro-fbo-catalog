@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPYP",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Centre-Piedmont-Cherokee County Regional Airport",
+      "phone": "256-927-1805",
+      "website": null,
+      "email": null,
+      "street_address": "8850 Highway 9 S, Centre, AL 35960",
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Centre",
+      "state": "AL",
+      "airport_name": "Centre-Piedmont-Cherokee County Regional Airport",
+      "icao": "KPYP",
+      "iata": "PYP",
+      "region": "US",
+      "services": "100LL; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"19ee90ae5ca9d2a1\""
+}

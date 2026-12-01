@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIOB",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Kentucky Airmotive",
+      "phone": "859-498-1000",
+      "website": "https://www.kyairmotive.net/fbo-services",
+      "email": null,
+      "street_address": "709 Airport Rd, Mt. Sterling, KY 40353",
+      "hours": "Office 7 am-6 pm, 7 days a week",
+      "freq": null,
+      "plus_code": null,
+      "city": "Mount Sterling",
+      "state": "KY",
+      "airport_name": "Mount Sterling-Montgomery County Airport",
+      "icao": "KIOB",
+      "iata": "IOB",
+      "region": "US",
+      "services": "Full-service and self-service 100LL and Jet A; Titan; maintenance; charter",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"619f3457ec92f103\""
+}

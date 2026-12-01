@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHDL",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Headland Municipal Airport",
+      "phone": "334-693-9415",
+      "website": "https://www.flyheadland.org/",
+      "email": "flyheadland@gmail.com",
+      "street_address": "230 Airport Road, Headland, AL 36345",
+      "hours": "Office Mon-Fri 8 am-5 pm; self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Headland",
+      "state": "AL",
+      "airport_name": "Headland Municipal Airport",
+      "icao": "KHDL",
+      "iata": "HDL",
+      "region": "US",
+      "services": "100LL; Jet A; 24-hour self-serve; courtesy vehicle; maintenance (Aerostar)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"fe57aeba658783c8\""
+}

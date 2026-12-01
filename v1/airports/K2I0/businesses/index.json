@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K2I0",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Madisonville Regional Airport",
+      "phone": "270-821-3453",
+      "website": "https://www.madisonvilleairport.com/fueling",
+      "email": "airport@madisonvillegov.com",
+      "street_address": "162 Airport Rd, Madisonville, KY 42431",
+      "hours": "Mon-Sat 8 am-5 pm; 24-hour self-serve",
+      "freq": null,
+      "plus_code": null,
+      "city": "Madisonville",
+      "state": "KY",
+      "airport_name": "Madisonville Regional Airport",
+      "icao": "K2I0",
+      "iata": "2I0",
+      "region": "US",
+      "services": "100LL and Jet A+ (full service in business hours; 24-hour self-serve); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"b888780cb22d1adf\""
+}

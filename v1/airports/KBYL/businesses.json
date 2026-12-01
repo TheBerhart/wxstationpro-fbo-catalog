@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBYL",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Williamsburg-Whitley County Airport",
+      "phone": "606-549-2688",
+      "website": "https://kbylairport.com/services/",
+      "email": "wwairport@att.net",
+      "street_address": "994 Aviation Blvd, Williamsburg, KY 40769",
+      "hours": "Mon-Fri 9 am-6 pm; Sat-Sun 1 pm-6 pm; 24-hour self-serve fuel",
+      "freq": null,
+      "plus_code": null,
+      "city": "Williamsburg",
+      "state": "KY",
+      "airport_name": "Williamsburg-Whitley County Airport",
+      "icao": "KBYL",
+      "iata": "BYL",
+      "region": "US",
+      "services": "24-hour self-serve fuel (100LL and Jet A+ per NASR); hangars; tie-downs; courtesy vehicle; Wi-Fi",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"10b08620b965e29e\""
+}

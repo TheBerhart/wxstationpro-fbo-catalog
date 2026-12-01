@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KI50",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Powell County Airport",
+      "phone": "606-663-9430",
+      "website": null,
+      "email": null,
+      "street_address": "316 Airport Rd, Stanton, KY 40380",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Stanton",
+      "state": "KY",
+      "airport_name": "Stanton Airport",
+      "icao": "KI50",
+      "iata": "I50",
+      "region": "US",
+      "services": "100LL (per NASR and Titan)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0430972831d48447\""
+}

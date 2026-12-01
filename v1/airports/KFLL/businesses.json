@@ -3,7 +3,7 @@
   "airport_ident": "KFLL",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
+  "generated_at": "2026-12-01T20:39:11.632Z",
   "count": 4,
   "businesses": [
     {
@@ -95,5 +95,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"50961ffc66f4511e\""
+  "etag": "\"5fb0e9f9337c75ba\""
 }

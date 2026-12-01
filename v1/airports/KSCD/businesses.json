@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSCD",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Merkel Field",
+      "phone": "256-245-3246",
+      "website": "https://flykscd.com/",
+      "email": "MerkelField@gmail.com",
+      "street_address": "195 Airport Rd, Sylacauga, AL 35151",
+      "hours": "Staff Mon-Fri 8 am-4 pm; after hours on request",
+      "freq": null,
+      "plus_code": null,
+      "city": "Sylacauga",
+      "state": "AL",
+      "airport_name": "Merkel Field Sylacauga Municipal Airport",
+      "icao": "KSCD",
+      "iata": "SCD",
+      "region": "US",
+      "services": "100LL self-serve; Jet A full service; FBO lounge; after-hours access",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"3bdec33bcc3de8b0\""
+}

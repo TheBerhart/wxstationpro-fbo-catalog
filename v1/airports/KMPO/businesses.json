@@ -3,7 +3,7 @@
   "airport_ident": "KMPO",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
+  "generated_at": "2026-12-01T20:39:11.632Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"dd6d242b0b7f946d\""
+  "etag": "\"30a616c1e74e07ed\""
 }

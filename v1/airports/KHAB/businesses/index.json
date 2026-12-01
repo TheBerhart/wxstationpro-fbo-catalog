@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHAB",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Marion County-Rankin Fite Airport",
+      "phone": "205-921-9585",
+      "website": null,
+      "email": null,
+      "street_address": "550 Pyle Drive, Hamilton, AL 35570",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Hamilton",
+      "state": "AL",
+      "airport_name": "Marion County-Rankin Fite Airport",
+      "icao": "KHAB",
+      "iata": "HAB",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"09ac639bc3497434\""
+}

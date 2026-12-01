@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K08A",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wetumpka Municipal Airport",
+      "phone": "334-567-5147",
+      "website": "https://wetumpkaal.gov/304/Wetumpka-Municipal-Airport",
+      "email": null,
+      "street_address": "1285 AL-14, Elmore, AL 36025",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Wetumpka",
+      "state": "AL",
+      "airport_name": "Wetumpka Municipal Airport",
+      "icao": "K08A",
+      "iata": "08A",
+      "region": "US",
+      "services": "100LL self-service 24/7",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0d803a06b60c1caf\""
+}

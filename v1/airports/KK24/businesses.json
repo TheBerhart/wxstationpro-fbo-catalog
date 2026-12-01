@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KK24",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Russell County Airport",
+      "phone": "270-343-6644",
+      "website": "https://www.russellcountyairport.com/",
+      "email": null,
+      "street_address": "678 C Smith Rd, Jamestown, KY 42629",
+      "hours": "24/7 self-serve",
+      "freq": null,
+      "plus_code": null,
+      "city": "Jamestown",
+      "state": "KY",
+      "airport_name": "Russell County Airport",
+      "icao": "KK24",
+      "iata": "K24",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24/7; hangars; tie-downs; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"c376b163bd2aad3b\""
+}

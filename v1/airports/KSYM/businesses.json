@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSYM",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Holley Aviation",
+      "phone": "606-776-6211",
+      "website": "https://mrcairport.org/fbo/",
+      "email": "holleyaviation@windstream.net",
+      "street_address": "685 Caudill Cemetery Rd, Morehead, KY 40351",
+      "hours": "Open 7 days a week",
+      "freq": null,
+      "plus_code": null,
+      "city": "Morehead",
+      "state": "KY",
+      "airport_name": "Morehead-Rowan County Clyde A. Thomas Regional Airport",
+      "icao": "KSYM",
+      "iata": "SYM",
+      "region": "US",
+      "services": "100LL and Jet A+ (per Titan and NASR); aircraft maintenance; flight instruction; aircraft rental",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"08b19eb2c905628a\""
+}

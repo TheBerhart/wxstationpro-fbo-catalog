@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KT36",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Paul Pittman Memorial Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "141 Airport Road, Tylertown, MS 39667",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Tylertown",
+      "state": "MS",
+      "airport_name": "Paul Pittman Memorial Airport",
+      "icao": "KT36",
+      "iata": "T36",
+      "region": "US",
+      "services": "100LL, 24-hour credit-card fueling (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"d13bab1ff0b739fd\""
+}

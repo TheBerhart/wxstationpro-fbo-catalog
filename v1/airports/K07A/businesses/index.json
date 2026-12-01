@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K07A",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Franklin Field Airport",
+      "phone": null,
+      "website": "https://franklinfieldairport.com/",
+      "email": null,
+      "street_address": "3405 Hwy 110, Union Springs, AL 36089",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Union Springs",
+      "state": "AL",
+      "airport_name": "Franklin Field",
+      "icao": "K07A",
+      "iata": "07A",
+      "region": "US",
+      "services": "100LL; courtesy car; conference room",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"7a7b89d132700118\""
+}

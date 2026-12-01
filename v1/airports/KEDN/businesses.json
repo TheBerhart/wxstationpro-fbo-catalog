@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEDN",
+  "updated_at": "2026-08-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Enterprise Municipal Airport",
+      "phone": "334-348-2676",
+      "website": "https://www.enterpriseal.gov/services/airport.php",
+      "email": null,
+      "street_address": "863 Aviation Blvd, Enterprise, AL 36330",
+      "hours": "Mon-Fri 7:30 am-4:30 pm",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Enterprise",
+      "state": "AL",
+      "airport_name": "Enterprise Municipal Airport",
+      "icao": "KEDN",
+      "iata": "EDN",
+      "region": "US",
+      "services": "100LL; Jet A with Prist; crew car; credit cards",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-08-01"
+    }
+  ],
+  "etag": "\"5c25f38a13620793\""
+}

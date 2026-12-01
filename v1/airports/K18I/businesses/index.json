@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K18I",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "McCreary County Airport",
+      "phone": "606-376-2413",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Pine Knot",
+      "state": "KY",
+      "airport_name": "McCreary County Airport",
+      "icao": "K18I",
+      "iata": "18I",
+      "region": "US",
+      "services": "100LL (per NASR and Titan)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"cdb967db544d6b4b\""
+}

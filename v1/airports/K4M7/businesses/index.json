@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4M7",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Russellville-Logan County Airport",
+      "phone": "270-726-3214",
+      "website": "https://4m7airport.com/fuel",
+      "email": "4m7airport@gmail.com",
+      "street_address": "385 Airport Rd, Russellville, KY 42276",
+      "hours": "Terminal 9 am-6 pm daily; fuel self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Russellville",
+      "state": "KY",
+      "airport_name": "Russellville-Logan County Airport",
+      "icao": "K4M7",
+      "iata": "4M7",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24 hours (Shell); courtesy car; pilot lounge with showers",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"22b5df658c65909b\""
+}

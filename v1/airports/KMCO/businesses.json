@@ -3,7 +3,7 @@
   "airport_ident": "KMCO",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
+  "generated_at": "2026-12-01T20:39:11.632Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"87d7e7b08956a6a5\""
+  "etag": "\"8396906dab56132f\""
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPQL",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Southern Sky Aviation",
+      "phone": "228-474-1000",
+      "website": "https://southernskyaviation.com/fbo/trent-lott-pql/",
+      "email": "kpql@southernskyaviation.com",
+      "street_address": "8301 Saracennia Road, Moss Point, MS 39563",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Pascagoula",
+      "state": "MS",
+      "airport_name": "Trent Lott International Airport",
+      "icao": "KPQL",
+      "iata": "PQL",
+      "region": "US",
+      "services": "Jet A and 100LL; line service; U.S. Customs port of entry; crew support",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"3af1e4be4aaaf18b\""
+}

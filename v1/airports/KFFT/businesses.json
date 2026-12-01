@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFFT",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Capital City Airport",
+      "phone": "502-564-3714",
+      "website": "https://transportation.ky.gov/sites/CCA/Pages/Fuel.aspx",
+      "email": null,
+      "street_address": "90 Airport Rd, Frankfort, KY 40601",
+      "hours": "Mon-Fri 7 am-10 pm; Sat-Sun 9 am-6 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Frankfort",
+      "state": "KY",
+      "airport_name": "Capital City Airport",
+      "icao": "KFFT",
+      "iata": "FFT",
+      "region": "US",
+      "services": "100LL and Jet A (self-serve discount); Titan contract fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"ec55b657e6718082\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCKM",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fletcher Field",
+      "phone": "662-624-5554",
+      "website": null,
+      "email": null,
+      "street_address": "55 Airport Rd, Clarksdale, MS 38645",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Clarksdale",
+      "state": "MS",
+      "airport_name": "Fletcher Field",
+      "icao": "KCKM",
+      "iata": "CKM",
+      "region": "US",
+      "services": "100LL and Jet A, 24-hour credit-card fueling (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"cda4be84898d5954\""
+}

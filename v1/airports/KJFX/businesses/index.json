@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJFX",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sanders Aviation",
+      "phone": "205-384-4359",
+      "website": "https://sandersaviation.com/",
+      "email": null,
+      "street_address": "20 Ellis Haynes Dr, Jasper, AL 35503",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Jasper",
+      "state": "AL",
+      "airport_name": "Walker County-Bevill Field",
+      "icao": "KJFX",
+      "iata": "JFX",
+      "region": "US",
+      "services": "Full-service FBO; fuel (100LL and Jet A per NASR); maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"c2054a0d96d78abe\""
+}

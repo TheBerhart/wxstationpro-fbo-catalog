@@ -3,7 +3,7 @@
   "airport_ident": "KSTS",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
+  "generated_at": "2026-12-01T20:39:11.632Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"5367b5348d3f25a3\""
+  "etag": "\"b09999b3cb65d464\""
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLUL",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Laurel Airport Authority",
+      "phone": "601-426-2626",
+      "website": "https://flylaurel.com/facilities/",
+      "email": null,
+      "street_address": "112 Base Dr, Laurel, MS 39440",
+      "hours": "Daily 7:30 am-6:00 pm; after-hours service available",
+      "freq": "123.05",
+      "plus_code": null,
+      "city": "Laurel",
+      "state": "MS",
+      "airport_name": "Hesler-Noble Field",
+      "icao": "KLUL",
+      "iata": "LUL",
+      "region": "US",
+      "services": "Jet A, Jet A-1+ and 100LL full service; Phillips 66; minor airframe and powerplant repair; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"e148094fcb3402a9\""
+}

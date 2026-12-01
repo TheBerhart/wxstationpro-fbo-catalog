@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOSX",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Kosciusko-Attala County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "2629 Attala Rd 2221, Kosciusko, MS 39090",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Kosciusko",
+      "state": "MS",
+      "airport_name": "Kosciusko-Attala County Airport",
+      "icao": "KOSX",
+      "iata": "OSX",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"4608b85c0d3d1a6e\""
+}

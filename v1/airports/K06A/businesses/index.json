@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K06A",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Golden Eagle Aviation",
+      "phone": "334-727-6485",
+      "website": null,
+      "email": null,
+      "street_address": "1721 Gen. Benjamin O Davis Drive, Tuskegee, AL 36083",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Tuskegee",
+      "state": "AL",
+      "airport_name": "Moton Field Municipal Airport",
+      "icao": "K06A",
+      "iata": "06A",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"923fac838e0c6c3f\""
+}

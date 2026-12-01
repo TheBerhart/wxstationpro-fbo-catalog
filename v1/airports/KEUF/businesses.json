@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEUF",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Eufaula Jet Center",
+      "phone": "334-687-2051",
+      "website": null,
+      "email": null,
+      "street_address": "1730 North Eufaula Ave, Eufaula, AL 36027",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Eufaula",
+      "state": "AL",
+      "airport_name": "Weedon Field",
+      "icao": "KEUF",
+      "iata": "EUF",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR); Phillips 66; hangars; GPU",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"bd40df3f6af42eac\""
+}

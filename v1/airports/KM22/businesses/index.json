@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM22",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Blue Diamond Aviation",
+      "phone": "256-331-9000",
+      "website": null,
+      "email": null,
+      "street_address": "13365 Hwy 243, Russellville, AL 35654",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Russellville",
+      "state": "AL",
+      "airport_name": "Bill Pugh Field",
+      "icao": "KM22",
+      "iata": "M22",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); hangars; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"422a4f0af99bdfd6\""
+}

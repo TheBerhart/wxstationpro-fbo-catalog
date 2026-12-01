@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDCU",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pryor Flight Center",
+      "phone": "256-521-5030",
+      "website": "https://flydcu.com/",
+      "email": "FrontDesk@FlyDCU.com",
+      "street_address": "22511 Stearman Way, Tanner, AL 35671",
+      "hours": null,
+      "freq": null,
+      "plus_code": "866MM352+GRF",
+      "city": "Decatur",
+      "state": "AL",
+      "airport_name": "Pryor Field Regional Airport",
+      "icao": "KDCU",
+      "iata": "DCU",
+      "region": "US",
+      "services": "Jet A; 100LL; ramp services; GPU; lav; maintenance; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"55835d9ad4039f82\""
+}

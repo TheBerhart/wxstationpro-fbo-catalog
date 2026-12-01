@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDVK",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Danville-Boyle County Airport",
+      "phone": "859-854-5994",
+      "website": "https://www.danvilleairport.com/services/",
+      "email": null,
+      "street_address": "420 Airport Rd, Danville, KY 40422",
+      "hours": "Office daily to 6 pm; 24-hour self-serve; after-hours service on request",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Danville",
+      "state": "KY",
+      "airport_name": "Danville-Boyle County Airport (Stuart Powell Field)",
+      "icao": "KDVK",
+      "iata": "DVK",
+      "region": "US",
+      "services": "100LL and Jet A (24-hour self-serve; full service in business hours); Shell brand via Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"30ba75bea15094b1\""
+}

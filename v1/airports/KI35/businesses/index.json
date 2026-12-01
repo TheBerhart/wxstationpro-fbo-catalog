@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KI35",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Harlan County Airport",
+      "phone": "606-573-9140",
+      "website": null,
+      "email": null,
+      "street_address": "1494 Hwy 1084, Baxter, KY 40806",
+      "hours": null,
+      "freq": null,
+      "plus_code": "868RVJ5R+5C4",
+      "city": "Harlan",
+      "state": "KY",
+      "airport_name": "Tucker-Guthrie Memorial Airport",
+      "icao": "KI35",
+      "iata": "I35",
+      "region": "US",
+      "services": "100LL and Jet A+ (per NASR and Titan)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"399993892f945f86\""
+}

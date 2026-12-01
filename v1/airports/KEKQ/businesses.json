@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEKQ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wayne County Airport",
+      "phone": "606-348-7700",
+      "website": "https://www.waynecountyairport.com/",
+      "email": null,
+      "street_address": "519 Airport Rd, Monticello, KY 42633",
+      "hours": "24/7 with access code; staffed Mon-Fri 10 am-3 pm ET",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Monticello",
+      "state": "KY",
+      "airport_name": "Wayne County Airport",
+      "icao": "KEKQ",
+      "iata": "EKQ",
+      "region": "US",
+      "services": "100LL and Jet A, self-service only (24/7 with access code); refreshments",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"f698a57cc8f3c87e\""
+}

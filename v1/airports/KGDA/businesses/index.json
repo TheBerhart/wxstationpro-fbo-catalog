@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGDA",
+  "updated_at": "2026-10-20T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Marion-Crittenden County Airport",
+      "phone": "270-965-4242",
+      "website": null,
+      "email": null,
+      "street_address": "500 Airport Rd, Marion, KY 42064",
+      "hours": "24 hours (per Phillips 66)",
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Marion",
+      "state": "KY",
+      "airport_name": "Marion-Crittenden County-James C. Johnson Regional Airport",
+      "icao": "KGDA",
+      "iata": "GDA",
+      "region": "US",
+      "services": "100LL and Jet A self-service; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-10-20"
+    }
+  ],
+  "etag": "\"de9b468d0bd78620\""
+}

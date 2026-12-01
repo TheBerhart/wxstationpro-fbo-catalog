@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMVC",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Monroeville Aviation",
+      "phone": "251-575-4235",
+      "website": null,
+      "email": null,
+      "street_address": "225 Airport Road, Monroeville, AL 36460",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Monroeville",
+      "state": "AL",
+      "airport_name": "Monroe County Aeroplex",
+      "icao": "KMVC",
+      "iata": "MVC",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"b8f7b06bfac6c18b\""
+}

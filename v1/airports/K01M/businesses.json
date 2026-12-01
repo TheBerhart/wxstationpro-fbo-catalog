@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K01M",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Nix Flying Service",
+      "phone": null,
+      "website": "https://co.tishomingo.ms.us/airport/",
+      "email": null,
+      "street_address": "20 Airport Rd, Belmont, MS 38827",
+      "hours": "Fuel 24 hours by credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Belmont",
+      "state": "MS",
+      "airport_name": "Tishomingo County Airport",
+      "icao": "K01M",
+      "iata": "01M",
+      "region": "US",
+      "services": "100LL and Jet A, 24-hour credit-card fueling; FBO and ground support",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"317e78d684344603\""
+}

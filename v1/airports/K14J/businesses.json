@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K14J",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Carl Folsom Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "301 Larkin Rd, Elba, AL 36323",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Elba",
+      "state": "AL",
+      "airport_name": "Carl Folsom Airport",
+      "icao": "K14J",
+      "iata": "14J",
+      "region": "US",
+      "services": "100LL (per NASR); 24-hour credit-card fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"cbb6668b6bb89ca8\""
+}

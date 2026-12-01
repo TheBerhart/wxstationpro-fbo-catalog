@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K5R4",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lightning Aviation",
+      "phone": "251-943-5214",
+      "website": "https://www.lightningaviationfoley.com/",
+      "email": "lightningaviationfbo@gmail.com",
+      "street_address": "510 Airport Dr, Foley, AL 36535",
+      "hours": "Mon-Fri 8 am-5 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Foley",
+      "state": "AL",
+      "airport_name": "Holk Field at Foley Municipal Airport",
+      "icao": "K5R4",
+      "iata": "5R4",
+      "region": "US",
+      "services": "100LL (self-serve available); tie-downs; maintenance; flight training; FAA PSI test center",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"936b7d0975d8be8b\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDWU",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ashland Regional Airport",
+      "phone": "606-494-2034",
+      "website": null,
+      "email": null,
+      "street_address": "501 Scott St, Worthington, KY 41183",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Ashland",
+      "state": "KY",
+      "airport_name": "Ashland Regional Airport",
+      "icao": "KDWU",
+      "iata": "DWU",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR and Titan)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"e15e21811775744d\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K8GK",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gallatin County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Sparta",
+      "state": "KY",
+      "airport_name": "Gallatin County Airport",
+      "icao": "K8GK",
+      "iata": "8GK",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); new fueling system (2025)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"45d4686f86c6a48d\""
+}

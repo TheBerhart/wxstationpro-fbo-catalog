@@ -3,7 +3,7 @@
   "airport_ident": "KPAH",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
+  "generated_at": "2026-12-01T20:39:11.632Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"be6605d275cbfe4c\""
+  "etag": "\"95d266e231fe72bd\""
 }

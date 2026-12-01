@@ -3,7 +3,7 @@
   "airport_ident": "PHNL",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
+  "generated_at": "2026-12-01T20:39:11.632Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"e7dfc14ec93662d7\""
+  "etag": "\"63c3ad1bb1c6a57d\""
 }

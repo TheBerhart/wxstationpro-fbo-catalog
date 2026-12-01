@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4A9",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Isbell Field Airport",
+      "phone": "256-845-9129",
+      "website": "https://fortpayne.org/city-services/airport/",
+      "email": null,
+      "street_address": "2200 Terminal Drive, Fort Payne, AL 35968",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Fort Payne",
+      "state": "AL",
+      "airport_name": "Isbell Field",
+      "icao": "K4A9",
+      "iata": "4A9",
+      "region": "US",
+      "services": "100LL; Jet A; ground handling; courtesy cars; pilot lounge; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"798a57d4a607f2c3\""
+}

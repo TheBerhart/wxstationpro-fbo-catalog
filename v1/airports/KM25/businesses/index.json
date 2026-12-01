@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM25",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mayfield-Graves County Airport",
+      "phone": "270-247-6878",
+      "website": "https://www.flytomayfield.com/",
+      "email": null,
+      "street_address": "227 Airport Dr, Mayfield, KY 42066",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Mayfield",
+      "state": "KY",
+      "airport_name": "Mayfield-Graves County Airport",
+      "icao": "KM25",
+      "iata": "M25",
+      "region": "US",
+      "services": "100LL and Jet A+ (per NASR and Titan); line service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"d8eb82ab42028e10\""
+}

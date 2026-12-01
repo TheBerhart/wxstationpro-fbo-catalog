@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM23",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "James H. Easom Field",
+      "phone": "601-683-6181",
+      "website": "https://www.newtonms.org/james-h-easom-field-airport",
+      "email": null,
+      "street_address": "Okeefe Road, Newton, MS 39345",
+      "hours": "Fuel 24/7 by credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Newton",
+      "state": "MS",
+      "airport_name": "James H. Easom Field",
+      "icao": "KM23",
+      "iata": "M23",
+      "region": "US",
+      "services": "100LL self-serve credit-card pump 24/7 (per NASR); courtesy shuttle; terminal",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"e0982e2e6be82dc9\""
+}

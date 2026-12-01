@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM41",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Holly Springs-Marshall County Airport",
+      "phone": "662-252-3916",
+      "website": "https://marshall-county.com/holly-springs-marshall-county-airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Holly Springs",
+      "state": "MS",
+      "airport_name": "Holly Springs-Marshall County Airport",
+      "icao": "KM41",
+      "iata": "M41",
+      "region": "US",
+      "services": "100LL and Jet A, 24-hour credit-card fueling (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"2275055a42fbd8ba\""
+}

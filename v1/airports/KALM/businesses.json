@@ -3,7 +3,7 @@
   "airport_ident": "KALM",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
+  "generated_at": "2026-12-01T20:39:11.632Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"3317a0f89c1c8b5b\""
+  "etag": "\"af355c2c5e7c05f0\""
 }

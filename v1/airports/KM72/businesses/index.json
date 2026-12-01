@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM72",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "New Albany-Union County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1034 County Road, New Albany, MS 38652",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "New Albany",
+      "state": "MS",
+      "airport_name": "New Albany-Union County Airport",
+      "icao": "KM72",
+      "iata": "M72",
+      "region": "US",
+      "services": "100LL, 24-hour credit-card fueling (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"912d67c6cf4fff07\""
+}

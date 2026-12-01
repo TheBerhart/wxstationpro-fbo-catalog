@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEKX",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Elizabethtown Flying Service",
+      "phone": "270-737-8388",
+      "website": "https://www.flyekx.com/",
+      "email": "customerservice@flyekx.com",
+      "street_address": "1828 Kitty Hawk Dr, Elizabethtown, KY 42701",
+      "hours": "Mon-Fri 8 am-6 pm; Sat-Sun 9 am-5 pm; self-serve fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Elizabethtown",
+      "state": "KY",
+      "airport_name": "Elizabethtown Regional Airport (Addington Field)",
+      "icao": "KEKX",
+      "iata": "EKX",
+      "region": "US",
+      "services": "100LL and Jet A (Titan); self-serve 24 hours; Jet A with Prist; maintenance; aircraft rental; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0d4e0ab8b06ab38a\""
+}

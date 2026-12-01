@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KGAD",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
-  "count": 1,
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Gadsden Aviation",
@@ -27,7 +27,29 @@
       "confidence": "medium",
       "source": "google_places|operator_website",
       "source_updated_at": "2026-10-20"
+    },
+    {
+      "name": "Northeast Alabama Regional Aviation",
+      "phone": "256-442-3313",
+      "website": "https://www.gadsdenairport.com/",
+      "email": "info@gadsdenairport.com",
+      "street_address": "185 Ira Gray Dr, Gadsden, AL 35904",
+      "hours": "Mon-Fri 8 am-6 pm; Sat 9 am-5 pm; Sun closed",
+      "freq": "122.725",
+      "plus_code": null,
+      "city": "Gadsden",
+      "state": "AL",
+      "airport_name": "Northeast Alabama Regional Airport",
+      "icao": "KGAD",
+      "iata": "GAD",
+      "region": "US",
+      "services": "100LL self and full service; Jet A+ full service; Titan; courtesy cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"59cc8ce828454f8a\""
+  "etag": "\"75642b6b1811ef4e\""
 }

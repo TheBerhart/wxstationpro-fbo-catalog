@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM43",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Steverson Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "199 Airport Rd, Prentiss, MS 39474",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Prentiss",
+      "state": "MS",
+      "airport_name": "Prentiss-Jefferson Davis County Airport",
+      "icao": "KM43",
+      "iata": "M43",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"e27e39d1832d9054\""
+}

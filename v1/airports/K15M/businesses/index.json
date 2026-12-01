@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K15M",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Iuka Airport",
+      "phone": null,
+      "website": "https://k15m.com/",
+      "email": "info@k15m.com",
+      "street_address": null,
+      "hours": "Self-serve fuel 24 hours by credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Iuka",
+      "state": "MS",
+      "airport_name": "Iuka Airport",
+      "icao": "K15M",
+      "iata": "15M",
+      "region": "US",
+      "services": "100LL self-service, 24-hour credit-card fueling",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"90cabbebd0518092\""
+}

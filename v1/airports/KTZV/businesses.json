@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTZV",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tompkinsville-Monroe County Airport",
+      "phone": "270-487-0678",
+      "website": null,
+      "email": null,
+      "street_address": "661 Lyons Chapel Rd, Tompkinsville, KY 42167",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Tompkinsville",
+      "state": "KY",
+      "airport_name": "Tompkinsville-Monroe County Airport",
+      "icao": "KTZV",
+      "iata": "TZV",
+      "region": "US",
+      "services": "100LL (per NASR and Titan)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"c4e86363e291902d\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBFZ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Albertville Regional Airport",
+      "phone": "256-891-8205",
+      "website": "https://www.cityofalbertville.com/226/Albertville-Regional-Airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Albertville",
+      "state": "AL",
+      "airport_name": "Albertville Regional Airport-Thomas J. Brumlik Field",
+      "icao": "KBFZ",
+      "iata": "BFZ",
+      "region": "US",
+      "services": "100LL; Jet A; pilot lounge; conference room",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"f9bfa6f151cb238e\""
+}

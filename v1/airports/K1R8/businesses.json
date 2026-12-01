@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1R8",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Baldwin Aviation",
+      "phone": "251-937-2900",
+      "website": "https://bayminette.gov/services/airport",
+      "email": null,
+      "street_address": "11981 Airport Rd, Bay Minette, AL 36507",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Bay Minette",
+      "state": "AL",
+      "airport_name": "Bay Minette Municipal Airport",
+      "icao": "K1R8",
+      "iata": "1R8",
+      "region": "US",
+      "services": "Full-service fuel (100LL and Jet A+ per NASR); ground services; 24-hour 100LL self-service per NASR",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"6e59737e815d52be\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHEZ",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Natchez-Adams County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "434 Airport Rd, Natchez, MS 39120",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Natchez",
+      "state": "MS",
+      "airport_name": "Natchez-Adams County Airport",
+      "icao": "KHEZ",
+      "iata": "HEZ",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"834f4f38594172c1\""
+}

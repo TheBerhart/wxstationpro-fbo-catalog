@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K27K",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Georgetown-Scott County Regional Airport",
+      "phone": "502-863-6320",
+      "website": "https://www.flygeorgetown.com/home",
+      "email": "admin@flygeorgetown.com",
+      "street_address": "6206 Paris Pike, Georgetown, KY 40324",
+      "hours": "Mon-Fri 8 am-7 pm; Sat 8 am-6 pm; Sun 9 am-5 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Georgetown",
+      "state": "KY",
+      "airport_name": "Georgetown-Scott County Regional Airport",
+      "icao": "K27K",
+      "iata": "27K",
+      "region": "US",
+      "services": "100LL and Jet A (full service and self-serve); Titan; freight handling; FBO lobby",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"88549f50df5cb71d\""
+}

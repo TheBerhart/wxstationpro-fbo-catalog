@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K25M",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ripley Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Ripley",
+      "state": "MS",
+      "airport_name": "Ripley Airport",
+      "icao": "K25M",
+      "iata": "25M",
+      "region": "US",
+      "services": "100LL and Jet A, 24-hour credit-card fueling (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"ffd82ea4098ed0d3\""
+}

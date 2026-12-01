@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K12J",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Aviation Specialists",
+      "phone": "251-867-9997",
+      "website": null,
+      "email": null,
+      "street_address": "205 Airport Dr, Brewton, AL 36426",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Brewton",
+      "state": "AL",
+      "airport_name": "Brewton Municipal Airport",
+      "icao": "K12J",
+      "iata": "12J",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"05bc625467ca7382\""
+}

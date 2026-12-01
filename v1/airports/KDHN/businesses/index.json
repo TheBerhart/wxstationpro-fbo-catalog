@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KDHN",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
-  "count": 1,
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Aero-One Aviation",
@@ -27,7 +27,29 @@
       "confidence": "high",
       "source": "operator_website",
       "source_updated_at": "2026-10-20"
+    },
+    {
+      "name": "Flightline of Dothan",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "751 Flightline Dr, Dothan, AL 36303",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Dothan",
+      "state": "AL",
+      "airport_name": "Dothan Regional Airport",
+      "icao": "KDHN",
+      "iata": "DHN",
+      "region": "US",
+      "services": "FBO full service; fuel truck; maintenance; catering (World Fuel services list)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"8a8561272a9f71e4\""
+  "etag": "\"191b6909e9029ff4\""
 }

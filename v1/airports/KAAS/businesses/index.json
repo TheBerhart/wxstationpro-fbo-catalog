@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAAS",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Taylor County Airport",
+      "phone": "270-789-4182",
+      "website": "https://taylorcountyky.gov/airport",
+      "email": null,
+      "street_address": "360 Airport Rd, Campbellsville, KY 42718",
+      "hours": "Staffed Mon-Fri 8 am-5 pm; after-hours fuel by credit card",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Campbellsville",
+      "state": "KY",
+      "airport_name": "Taylor County Airport",
+      "icao": "KAAS",
+      "iata": "AAS",
+      "region": "US",
+      "services": "100LL and Jet A; after-hours fuel with credit card",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"9662402704f6db5c\""
+}

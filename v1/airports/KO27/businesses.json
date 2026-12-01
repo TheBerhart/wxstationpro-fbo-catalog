@@ -3,7 +3,7 @@
   "airport_ident": "KO27",
   "updated_at": "2026-11-25T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
+  "generated_at": "2026-12-01T20:39:11.632Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-25"
     }
   ],
-  "etag": "\"8ace6f7743289da1\""
+  "etag": "\"b59ae13fe4bef13d\""
 }

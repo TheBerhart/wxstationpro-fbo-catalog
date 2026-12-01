@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0J4",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sunshine Aero Florala",
+      "phone": "334-858-6720",
+      "website": null,
+      "email": null,
+      "street_address": "5706 Smyrna Road, Florala, AL 36442",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Florala",
+      "state": "AL",
+      "airport_name": "Florala Municipal Airport",
+      "icao": "K0J4",
+      "iata": "0J4",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); Phillips 66; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"b123ad22ce915aa6\""
+}

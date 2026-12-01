@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM40",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Monroe County Airport",
+      "phone": "662-369-4800",
+      "website": "http://airport.monroems.com/",
+      "email": null,
+      "street_address": "50068 Airport Road, Aberdeen, MS 39730",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Aberdeen",
+      "state": "MS",
+      "airport_name": "Monroe County Airport",
+      "icao": "KM40",
+      "iata": "M40",
+      "region": "US",
+      "services": "Avgas and Jet A; tie-downs; T-hangars; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"a6037f6c86ea63bc\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KJYL",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
+  "generated_at": "2026-12-01T20:39:11.632Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"f0fa32f7cec89649\""
+  "etag": "\"7b8dd9ec2a39aa4e\""
 }

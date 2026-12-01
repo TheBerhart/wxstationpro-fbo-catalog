@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEKY",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bessemer Municipal Airport",
+      "phone": "205-428-9292",
+      "website": "https://www.bessemerairportauthority.com/services",
+      "email": "flyEKY@bessemerairportauthority.com",
+      "street_address": "900 Mitchell Field Road, Bessemer, AL 35022",
+      "hours": null,
+      "freq": null,
+      "plus_code": "865M837G+7V5",
+      "city": "Bessemer",
+      "state": "AL",
+      "airport_name": "Bessemer Municipal Airport",
+      "icao": "KEKY",
+      "iata": "EKY",
+      "region": "US",
+      "services": "100LL; Jet A; Jet A+; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"3506f23f420a3bda\""
+}

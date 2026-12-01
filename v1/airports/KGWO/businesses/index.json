@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGWO",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cotton Belt Aviation",
+      "phone": "662-455-4111",
+      "website": null,
+      "email": null,
+      "street_address": "528 Airport Rd, Greenwood, MS 38930",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Greenwood",
+      "state": "MS",
+      "airport_name": "Greenwood-Leflore Airport",
+      "icao": "KGWO",
+      "iata": "GWO",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Titan; FBO",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"b32d56cbe6b011a5\""
+}

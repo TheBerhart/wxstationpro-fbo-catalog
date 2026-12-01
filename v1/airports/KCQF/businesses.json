@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCQF",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Flightline First Fairhope",
+      "phone": "251-572-4626",
+      "website": "https://www.flightlinefirst.aero/",
+      "email": null,
+      "street_address": "16797 Edward Laird Way, Fairhope, AL 36532",
+      "hours": "Daily 7 am-8 pm; after hours on request",
+      "freq": null,
+      "plus_code": null,
+      "city": "Fairhope",
+      "state": "AL",
+      "airport_name": "H. L. Sonny Callahan Airport",
+      "icao": "KCQF",
+      "iata": "CQF",
+      "region": "US",
+      "services": "Jet A+; 100LL; crew cars; catering; snooze room; contract fuel (Titan)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"0ecae90b94fd8fcf\""
+}

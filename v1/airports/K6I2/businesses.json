@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K6I2",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lebanon-Springfield Airport",
+      "phone": "859-336-3818",
+      "website": "https://fly6i2.com/",
+      "email": "Contact.K6i2@gmail.com",
+      "street_address": "650 Airport Ln, Springfield, KY 40069",
+      "hours": "Full serve when staffed; self-serve 24/7",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Springfield",
+      "state": "KY",
+      "airport_name": "Lebanon-Springfield Airport (George Hoerter Field)",
+      "icao": "K6I2",
+      "iata": "6I2",
+      "region": "US",
+      "services": "100LL and Jet A (full serve when staffed; self-serve 24/7); pilot lounge; courtesy transportation",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"1d3e85b734736eaf\""
+}

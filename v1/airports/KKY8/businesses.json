@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KKY8",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hancock County Airport",
+      "phone": "270-295-4100",
+      "website": null,
+      "email": null,
+      "street_address": "500 Airport Rd, Lewisport, KY 42351",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Lewisport",
+      "state": "KY",
+      "airport_name": "Hancock County Airport (Ron Lewis Field)",
+      "icao": "KKY8",
+      "iata": "KY8",
+      "region": "US",
+      "services": "100LL and Jet A+ (per NASR and Titan)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"720b1132824d4e1f\""
+}

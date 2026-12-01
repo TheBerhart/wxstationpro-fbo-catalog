@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM95",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Richard Arthur Field",
+      "phone": "205-932-3819",
+      "website": "https://fayetteal.org/economic-development/airport/",
+      "email": null,
+      "street_address": "100 21st Street NE, Fayette, AL 35555",
+      "hours": "Office Mon-Fri 9 am-4 pm; fuel 24 hours self-service",
+      "freq": null,
+      "plus_code": null,
+      "city": "Fayette",
+      "state": "AL",
+      "airport_name": "Richard Arthur Field",
+      "icao": "KM95",
+      "iata": "M95",
+      "region": "US",
+      "services": "100LL and Jet A self-service 24 hours; courtesy car; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"44f534a74d6b184a\""
+}

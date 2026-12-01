@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTWT",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sturgis Municipal Airport",
+      "phone": "270-333-4487",
+      "website": "https://sturgisairport.com/Services.html",
+      "email": "info@sturgisairport.com",
+      "street_address": "580 Pryor Blvd, Sturgis, KY 42459",
+      "hours": "After-hours fueling by arrangement",
+      "freq": null,
+      "plus_code": null,
+      "city": "Sturgis",
+      "state": "KY",
+      "airport_name": "Sturgis Municipal Airport",
+      "icao": "KTWT",
+      "iata": "TWT",
+      "region": "US",
+      "services": "100LL (self and full service) and Jet A (full service); Titan; pilot lounge; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"759d8daab2c2a6d7\""
+}

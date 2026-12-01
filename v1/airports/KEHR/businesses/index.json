@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEHR",
+  "updated_at": "2026-11-18T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Don Davis Aviation",
+      "phone": "270-826-6000",
+      "website": "https://www.dondavisaviation.com/fbo-services",
+      "email": null,
+      "street_address": "2154 Hwy 136 W, Henderson, KY 42420",
+      "hours": "Mon-Fri 7 am-sunset; Sat-Sun 8 am-sunset; after-hours by call",
+      "freq": null,
+      "plus_code": null,
+      "city": "Henderson",
+      "state": "KY",
+      "airport_name": "Henderson City-County Airport",
+      "icao": "KEHR",
+      "iata": "EHR",
+      "region": "US",
+      "services": "Full-service FBO; 100LL and Jet A; Phillips 66; line service on call 24/7; crew cars; maintenance; charter; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-11-18"
+    }
+  ],
+  "etag": "\"00425de4b0504024\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K71J",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ozark Airport Blackwell Field",
+      "phone": "334-445-5045",
+      "website": "https://www.ozarkal.gov/airport",
+      "email": "ozarkairport@ozarkal.gov",
+      "street_address": "3247 South US Highway 231, Ozark, AL 36360",
+      "hours": "Office Mon-Fri 8 am-5 pm; 100LL self-serve 24/7",
+      "freq": "122.7",
+      "plus_code": "863PC9MF+4HQ",
+      "city": "Ozark",
+      "state": "AL",
+      "airport_name": "Ozark-Blackwell Field Airport",
+      "icao": "K71J",
+      "iata": "71J",
+      "region": "US",
+      "services": "100LL self-serve 24/7; Jet A full service weekdays; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"b9be3c692df70ee1\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KMYF",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
+  "generated_at": "2026-12-01T20:39:11.632Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"5ba24db37f90b323\""
+  "etag": "\"9d8cd51c4539da0b\""
 }

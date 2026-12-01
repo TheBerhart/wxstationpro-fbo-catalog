@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGNF",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Grenada Municipal Airport",
+      "phone": "662-230-3646",
+      "website": "https://cityofgrenada.net/government/departments/airport",
+      "email": "airport@cityofgrenada.ms",
+      "street_address": "950 L.D. Boone Rd, Grenada, MS 38901",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Grenada",
+      "state": "MS",
+      "airport_name": "Grenada Municipal Airport",
+      "icao": "KGNF",
+      "iata": "GNF",
+      "region": "US",
+      "services": "100LL and Jet A fuel (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"353ddd7d37480d08\""
+}

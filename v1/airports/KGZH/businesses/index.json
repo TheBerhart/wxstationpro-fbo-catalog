@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGZH",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Evergreen Regional Airport",
+      "phone": null,
+      "website": "https://www.evergreenal.org/middleton-field.html",
+      "email": null,
+      "street_address": "14134 US-84, Evergreen, AL 36401",
+      "hours": "FBO 5 days 8 am-5 pm; self-service fuel 24 hours",
+      "freq": "122.7",
+      "plus_code": "863JCX94+VGG",
+      "city": "Evergreen",
+      "state": "AL",
+      "airport_name": "Evergreen Regional Airport-Middleton Field",
+      "icao": "KGZH",
+      "iata": "GZH",
+      "region": "US",
+      "services": "100LL and Jet A self-service 24/7; full-service Jet A; courtesy car; crew lounge; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"1354d5c0bc5b3137\""
+}

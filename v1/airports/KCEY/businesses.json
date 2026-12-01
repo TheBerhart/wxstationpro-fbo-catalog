@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCEY",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Murray-Calloway County Airport",
+      "phone": "270-489-2414",
+      "website": "http://www.murraykyleoakley.com/",
+      "email": null,
+      "street_address": "544 Airfield Ln, Murray, KY 42071",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Murray",
+      "state": "KY",
+      "airport_name": "Murray-Calloway County Airport (Kyle-Oakley Field)",
+      "icao": "KCEY",
+      "iata": "CEY",
+      "region": "US",
+      "services": "100LL and Jet A with prist (Shell); pilot lounge; flight planning area",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"edc4eba302a6b107\""
+}

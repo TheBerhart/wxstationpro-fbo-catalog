@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMPE",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Express Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1036 Saxon Airport Rd, Philadelphia, MS 39350",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Philadelphia",
+      "state": "MS",
+      "airport_name": "Philadelphia Municipal Airport",
+      "icao": "KMPE",
+      "iata": "MPE",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR); Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"ca25290b2a84e076\""
+}

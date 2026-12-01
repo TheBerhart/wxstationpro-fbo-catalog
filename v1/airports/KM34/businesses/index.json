@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM34",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Kentucky Dam State Park Airport",
+      "phone": "270-362-4271",
+      "website": null,
+      "email": null,
+      "street_address": "113 Administrative Dr, Gilbertsville, KY 42044",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Gilbertsville",
+      "state": "KY",
+      "airport_name": "Kentucky Dam State Park Airport",
+      "icao": "KM34",
+      "iata": "M34",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"b3cc7b69cf1317a2\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHKS",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Skyport Aviation",
+      "phone": null,
+      "website": "https://jmaa.com/hawkins-field/",
+      "email": "CustomerServiceHKS@SkyportAviation.com",
+      "street_address": "596 West Ramp St, Jackson, MS 39201",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Jackson",
+      "state": "MS",
+      "airport_name": "Hawkins Field",
+      "icao": "KHKS",
+      "iata": "HKS",
+      "region": "US",
+      "services": "Fueling; terminal and hangar space; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"b3b744995db10a17\""
+}

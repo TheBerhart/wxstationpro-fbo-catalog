@@ -3,7 +3,7 @@
   "airport_ident": "K59B",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
+  "generated_at": "2026-12-01T20:39:11.632Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"2d695fe1ad1b7ea3\""
+  "etag": "\"8bb99729d750b48e\""
 }

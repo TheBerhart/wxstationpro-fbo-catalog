@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM21",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Muhlenberg County Airport",
+      "phone": "270-338-9419",
+      "website": null,
+      "email": null,
+      "street_address": "399 Airport Rd, Greenville, KY 42345",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Greenville",
+      "state": "KY",
+      "airport_name": "Muhlenberg County Airport",
+      "icao": "KM21",
+      "iata": "M21",
+      "region": "US",
+      "services": "100LL and Jet A+ (per NASR and Titan)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"2f35c3e3826e2363\""
+}

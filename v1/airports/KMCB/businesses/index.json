@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMCB",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Air Services of Mississippi",
+      "phone": "601-684-8950",
+      "website": null,
+      "email": null,
+      "street_address": "2051 John E Lewis Dr, McComb, MS 39648",
+      "hours": null,
+      "freq": "123.05",
+      "plus_code": null,
+      "city": "McComb",
+      "state": "MS",
+      "airport_name": "McComb-Pike County Airport",
+      "icao": "KMCB",
+      "iata": "MCB",
+      "region": "US",
+      "services": "100LL and Jet A-1+ (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"4456a88f9dd39e5d\""
+}

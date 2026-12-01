@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K04A",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Frank Sikes Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1571 Airport Rd, Luverne, AL 36049",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Luverne",
+      "state": "AL",
+      "airport_name": "Frank Sikes Airport",
+      "icao": "K04A",
+      "iata": "04A",
+      "region": "US",
+      "services": "100LL self-serve (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"4c9f2bca28364d72\""
+}

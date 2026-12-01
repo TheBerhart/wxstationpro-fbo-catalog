@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1M4",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Posey Field Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "721 County Rd 51, Haleyville, AL 35565",
+      "hours": "Fuel unavailable weekends except by prior approval (NASR)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Haleyville",
+      "state": "AL",
+      "airport_name": "Posey Field",
+      "icao": "K1M4",
+      "iata": "1M4",
+      "region": "US",
+      "services": "100LL; Jet A+ (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"9732ec1e3e00cf91\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KALX",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Alexander City Flying Service",
+      "phone": "256-329-9057",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Alexander City",
+      "state": "AL",
+      "airport_name": "Thomas C. Russell Field",
+      "icao": "KALX",
+      "iata": "ALX",
+      "region": "US",
+      "services": "100LL; Jet A (per NASR); Titan; 24-hour credit-card fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"cc5fe07dbfe3f5de\""
+}

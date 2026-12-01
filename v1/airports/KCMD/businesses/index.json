@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCMD",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cullman Regional Airport",
+      "phone": "256-775-1011",
+      "website": "https://www.co.cullman.al.us/cra/airport.html",
+      "email": null,
+      "street_address": "231 County Rd 1360, Vinemont, AL 35179",
+      "hours": null,
+      "freq": null,
+      "plus_code": "866M749R+G22",
+      "city": "Cullman",
+      "state": "AL",
+      "airport_name": "Cullman Regional Airport-Folsom Field",
+      "icao": "KCMD",
+      "iata": "CMD",
+      "region": "US",
+      "services": "Full- and self-service AVGAS; full-service Jet A; Epic Fuels",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"66727d863f390cbc\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLMS",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Louisville-Winston County Airport",
+      "phone": null,
+      "website": "https://www.cityoflouisvillems.com/airport.html",
+      "email": null,
+      "street_address": "674 Airport Ave, Louisville, MS 39339",
+      "hours": "Self-serve fuel 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Louisville",
+      "state": "MS",
+      "airport_name": "Louisville-Winston County Airport",
+      "icao": "KLMS",
+      "iata": "LMS",
+      "region": "US",
+      "services": "Jet A and 100LL, 24x7 self-serve; Titan",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"60b0e732f702562d\""
+}

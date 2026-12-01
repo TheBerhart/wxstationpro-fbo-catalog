@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K8M1",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Booneville-Baldwyn Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "178 County Road 7450, Baldwyn, MS 38824",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Baldwyn",
+      "state": "MS",
+      "airport_name": "Booneville-Baldwyn Airport",
+      "icao": "K8M1",
+      "iata": "8M1",
+      "region": "US",
+      "services": "100LL and Jet A, 24-hour credit-card fueling (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"80e28d7644fe2c74\""
+}

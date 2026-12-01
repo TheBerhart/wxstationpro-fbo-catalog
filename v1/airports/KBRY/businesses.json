@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBRY",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Samuels Field Aviation",
+      "phone": "502-348-7858",
+      "website": "https://www.cityofbardstown.org/visitors/airport/",
+      "email": "airboard@bardstowncable.net",
+      "street_address": "1924-B Boston Rd, Bardstown, KY 40004",
+      "hours": "24-hour self-service fuel",
+      "freq": null,
+      "plus_code": null,
+      "city": "Bardstown",
+      "state": "KY",
+      "airport_name": "Samuels Field (Bardstown-Nelson County Airport)",
+      "icao": "KBRY",
+      "iata": "BRY",
+      "region": "US",
+      "services": "100LL and Jet A, 24-hour self-service with credit cards",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"3234ea58262ec10d\""
+}

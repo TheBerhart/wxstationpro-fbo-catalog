@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0R1",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Atmore Municipal Airport",
+      "phone": "251-359-1733",
+      "website": "https://www.cityofatmore.gov/169/Atmore-Municipal-Airport-0R1",
+      "email": null,
+      "street_address": "15 Beacon Ln, Atmore, AL 36502",
+      "hours": "Mon-Fri 8 am-5 pm (except holidays)",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Atmore",
+      "state": "AL",
+      "airport_name": "Atmore Municipal Airport",
+      "icao": "K0R1",
+      "iata": "0R1",
+      "region": "US",
+      "services": "100LL; crew car; pilot lounge; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"35d0bb252f756a93\""
+}

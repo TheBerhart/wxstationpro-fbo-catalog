@@ -3,7 +3,7 @@
   "airport_ident": "KEDC",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
+  "generated_at": "2026-12-01T20:39:11.632Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"ec1fd63b52d0a221\""
+  "etag": "\"5a84244f4463bb1d\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KSRB",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T18:03:32.080Z",
+  "generated_at": "2026-12-01T20:39:11.632Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"49b5944c6df6e788\""
+  "etag": "\"4f50cf5c5734cc2e\""
 }

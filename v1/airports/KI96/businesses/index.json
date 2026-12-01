@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KI96",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Columbia-Adair County Airport",
+      "phone": "270-459-0385",
+      "website": null,
+      "email": null,
+      "street_address": "735 Country Club Rd, Columbia, KY 42728",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Columbia",
+      "state": "KY",
+      "airport_name": "Columbia-Adair County Airport",
+      "icao": "KI96",
+      "iata": "I96",
+      "region": "US",
+      "services": "100LL (per NASR and Titan)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"574993ef000da0a0\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K2M0",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-01T20:39:11.632Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Princeton-Caldwell County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Princeton",
+      "state": "KY",
+      "airport_name": "Princeton-Caldwell County Airport",
+      "icao": "K2M0",
+      "iata": "2M0",
+      "region": "US",
+      "services": "100LL (per NASR and World Fuel)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"030bb8db2fde548b\""
+}
