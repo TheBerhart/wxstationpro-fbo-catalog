@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS03",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Skinner Aviation",
+      "phone": "(541) 482-7675",
+      "website": "http://skinneraviation.com/",
+      "email": null,
+      "street_address": "403 Dead Indian Memorial Road, Ashland, OR 97520",
+      "hours": "Mon-Sat 8 am-5 pm; Sun 9 am-5 pm",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Ashland",
+      "state": "OR",
+      "airport_name": "Ashland Municipal Airport-Sumner Parker Field",
+      "icao": "KS03",
+      "iata": "S03",
+      "region": "US",
+      "services": "100LL and Jet A, self-service 24/7 or by truck; tie-downs; pilots lounge; repair and maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"04989e89c92c6645\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KMIC",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T21:55:56.523Z",
+  "generated_at": "2026-12-03T18:21:24.386Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"aba1842d4e1b47f9\""
+  "etag": "\"ad72e0824c43ae12\""
 }

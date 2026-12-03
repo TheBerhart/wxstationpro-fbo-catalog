@@ -3,7 +3,7 @@
   "airport_ident": "KB19",
   "updated_at": "2026-03-24T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T21:55:56.523Z",
+  "generated_at": "2026-12-03T18:21:24.386Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-03-24"
     }
   ],
-  "etag": "\"29d8442c4be3d716\""
+  "etag": "\"8f777c7faf780c50\""
 }

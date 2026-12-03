@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOKH",
+  "updated_at": "2026-02-17T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "DeLaurentis Airport",
+      "phone": null,
+      "website": "https://delaurentisairport.com/",
+      "email": "contact@delaurentisairport.com",
+      "street_address": "1140 N Monroe Landing Rd, Oak Harbor, WA 98277",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Oak Harbor",
+      "state": "WA",
+      "airport_name": "DeLaurentis Airport",
+      "icao": "KOKH",
+      "iata": "OKH",
+      "region": "US",
+      "services": "100LL; Jet A (per WSDOT and NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-02-17"
+    }
+  ],
+  "etag": "\"6cdee6ae34e9569b\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBOK",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Brookings Flying Club",
+      "phone": "541-247-3215",
+      "website": "https://brookingsflyingclub.org/about-kbok/",
+      "email": null,
+      "street_address": "17330 Parkview Dr, Brookings, OR 97415",
+      "hours": "Fuel 24 hours, self-service",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Brookings",
+      "state": "OR",
+      "airport_name": "Brookings Airport",
+      "icao": "KBOK",
+      "iata": "BOK",
+      "region": "US",
+      "services": "100LL and Jet A self-service 24/7 (club operates the fuel concession)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"e5e136850c39b393\""
+}

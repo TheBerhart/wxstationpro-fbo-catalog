@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS21",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sunriver Airport",
+      "phone": "541-593-4603",
+      "website": "http://sunriverfbo.com/",
+      "email": null,
+      "street_address": "57200 River Road, Sunriver, OR 97707",
+      "hours": "Self-serve 24 hours",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Sunriver",
+      "state": "OR",
+      "airport_name": "Sunriver Airport",
+      "icao": "KS21",
+      "iata": "S21",
+      "region": "US",
+      "services": "Self-service fuel 24 hours; full service in business hours (100LL and Jet A per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"b0654a97343a9e5d\""
+}

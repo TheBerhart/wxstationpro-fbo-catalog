@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K77S",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hobby Field Airport",
+      "phone": "541-895-2913",
+      "website": "https://www.ci.creswell.or.us/page/airport",
+      "email": null,
+      "street_address": "83501 N Melton Rd, Creswell, OR 97426",
+      "hours": "Fuel 24/7, card lock",
+      "freq": "122.7",
+      "plus_code": "84MRWXJR+4QX",
+      "city": "Creswell",
+      "state": "OR",
+      "airport_name": "Hobby Field",
+      "icao": "K77S",
+      "iata": "77S",
+      "region": "US",
+      "services": "24/7 self-service card-lock fuel (100LL and Jet A per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"e3c06326970838e0\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCLS",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Chehalis-Centralia Airport",
+      "phone": "(360) 748-1230",
+      "website": "https://www.chehaliscentraliaairport.com/",
+      "email": null,
+      "street_address": "880 NW Airport Rd, Chehalis, WA 98532",
+      "hours": "Fueling staff 7 am-3 pm",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Chehalis",
+      "state": "WA",
+      "airport_name": "Chehalis-Centralia Airport",
+      "icao": "KCLS",
+      "iata": "CLS",
+      "region": "US",
+      "services": "100LL self-serve; Jet A self-serve and full service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"bd7a63e482e4a11f\""
+}

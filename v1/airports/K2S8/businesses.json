@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K2S8",
+  "updated_at": "2026-02-17T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wilbur Municipal Airport",
+      "phone": "509-647-5821",
+      "website": "https://www.wilburwa.gov/1193/Wilbur-Airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Wilbur",
+      "state": "WA",
+      "airport_name": "Wilbur Municipal Airport",
+      "icao": "K2S8",
+      "iata": "2S8",
+      "region": "US",
+      "services": "100LL; Jet A (per WSDOT and NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-02-17"
+    }
+  ],
+  "etag": "\"653b023af2da9822\""
+}

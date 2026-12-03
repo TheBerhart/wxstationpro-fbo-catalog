@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KMFR",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T21:55:56.523Z",
-  "count": 1,
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 2,
   "businesses": [
+    {
+      "name": "Jet Center Medford",
+      "phone": "541-770-5314",
+      "website": "https://jetcentermfr.com/fbo-services/",
+      "email": null,
+      "street_address": "5000 Cirrus Drive, Medford, OR 97504",
+      "hours": "Line service Mon-Fri 7 am-6 pm; Sat-Sun 8 am-5 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Medford",
+      "state": "OR",
+      "airport_name": "Rogue Valley International-Medford Airport",
+      "icao": "KMFR",
+      "iata": "MFR",
+      "region": "US",
+      "services": "Full-service FBO; fuel with volume discounts; hangars; maintenance and avionics; pilot and passenger lounges; courtesy vehicle",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    },
     {
       "name": "Million Air Medford",
       "phone": "(541) 842-2254",
@@ -29,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"261fc9ca6e08132c\""
+  "etag": "\"43aa473b3653bdf9\""
 }

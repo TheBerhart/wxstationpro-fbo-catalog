@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K63S",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Colville Municipal Airport",
+      "phone": "(509) 685-9056",
+      "website": "https://www.colville.wa.us/pview.aspx?id=35827&catid=461",
+      "email": null,
+      "street_address": "173 A-N Airport Dr, Colville, WA 99114",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Colville",
+      "state": "WA",
+      "airport_name": "Colville Municipal Airport",
+      "icao": "K63S",
+      "iata": "63S",
+      "region": "US",
+      "services": "100LL self-serve (24-hour credit card); Jet A+ (per NASR); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"40db5804c02cb52b\""
+}

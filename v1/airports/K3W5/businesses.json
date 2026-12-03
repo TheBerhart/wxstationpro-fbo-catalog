@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3W5",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mears Field",
+      "phone": "360-853-8401",
+      "website": "http://www.townofconcrete.com/airport/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Concrete",
+      "state": "WA",
+      "airport_name": "Mears Field",
+      "icao": "K3W5",
+      "iata": "3W5",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"2a96bf309f95ba10\""
+}

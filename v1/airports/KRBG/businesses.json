@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRBG",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Western Oregon Aviation",
+      "phone": "(541) 430-8339",
+      "website": "http://www.westernoregonaviation.com/",
+      "email": null,
+      "street_address": "2251 Aviation Drive Suite A, Roseburg, OR 97470",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Roseburg",
+      "state": "OR",
+      "airport_name": "Roseburg Regional Airport",
+      "icao": "KRBG",
+      "iata": "RBG",
+      "region": "US",
+      "services": "Fuel per locators (100LL and Jet A per NASR); flight training; pilot supplies",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"5dddc62f4372ee78\""
+}

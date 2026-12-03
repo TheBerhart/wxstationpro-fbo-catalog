@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHRI",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hermiston Municipal Airport",
+      "phone": "541-567-3694",
+      "website": "https://www.hermiston.or.us/airport",
+      "email": null,
+      "street_address": "1600 E Airport Way, Hermiston, OR 97838",
+      "hours": "Fuel 24 hours, self-service",
+      "freq": null,
+      "plus_code": null,
+      "city": "Hermiston",
+      "state": "OR",
+      "airport_name": "Hermiston Municipal Airport",
+      "icao": "KHRI",
+      "iata": "HRI",
+      "region": "US",
+      "services": "100LL and Jet A (with Prist) 24-hour self-service; courtesy cars; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"145fe5d9e9955907\""
+}

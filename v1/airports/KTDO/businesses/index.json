@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTDO",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ed Carlson Memorial Field",
+      "phone": null,
+      "website": "https://lewiscountywa.gov/departments/airports/ed-carlson-memorial-field-south-lewis-county-airport-tdo/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Toledo",
+      "state": "WA",
+      "airport_name": "Ed Carlson Memorial Field-South Lewis County Airport",
+      "icao": "KTDO",
+      "iata": "TDO",
+      "region": "US",
+      "services": "100LL self-serve (24/7)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"8e5a4a0eae5bed55\""
+}

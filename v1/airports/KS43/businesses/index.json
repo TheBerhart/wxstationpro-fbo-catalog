@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS43",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Snohomish Flying Service",
+      "phone": "360-568-1541",
+      "website": "https://www.snohomishflying.com/",
+      "email": null,
+      "street_address": "9900 Airport Way Suite C, Snohomish, WA 98296",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Snohomish",
+      "state": "WA",
+      "airport_name": "Harvey Field",
+      "icao": "KS43",
+      "iata": "S43",
+      "region": "US",
+      "services": "100LL and Jet A (24/7 self-serve; fuel truck 9-5 daily); line service; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"7c2fe429f3e1ea34\""
+}

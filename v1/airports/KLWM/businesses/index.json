@@ -3,7 +3,7 @@
   "airport_ident": "KLWM",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T21:55:56.523Z",
+  "generated_at": "2026-12-03T18:21:24.386Z",
   "count": 4,
   "businesses": [
     {
@@ -95,5 +95,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"b819003fa0b240c4\""
+  "etag": "\"786487b82992c732\""
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K9S9",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lexington Airport",
+      "phone": "541-989-9500",
+      "website": "https://www.morrowcountyor.gov/publicworks/page/morrow-county-lexington-airport-9s9",
+      "email": null,
+      "street_address": "65820 Airport Rd, Lexington, OR 97839",
+      "hours": "Fuel 24 hours, self-service",
+      "freq": null,
+      "plus_code": null,
+      "city": "Lexington",
+      "state": "OR",
+      "airport_name": "Lexington Airport",
+      "icao": "K9S9",
+      "iata": "9S9",
+      "region": "US",
+      "services": "100LL 24-hour credit-card self-service; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"aa95a4b2a0c0fb7f\""
+}

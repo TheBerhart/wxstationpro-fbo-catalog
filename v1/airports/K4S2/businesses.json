@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4S2",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "FlyIt Academy",
+      "phone": "541-386-1133",
+      "website": "https://www.flyitacademy.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Hood River",
+      "state": "OR",
+      "airport_name": "Ken Jernstedt Airfield",
+      "icao": "K4S2",
+      "iata": "4S2",
+      "region": "US",
+      "services": "100LL self-service fuel and fueling assistance; flight training; aircraft rental; maintenance; courtesy vehicle",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"3fd91701a4ed0edd\""
+}

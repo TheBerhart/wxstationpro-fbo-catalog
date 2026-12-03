@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBVS",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Corporate Air Center",
+      "phone": "360-757-7757",
+      "website": "https://corporateaircenter.com/",
+      "email": null,
+      "street_address": "15452 Airport Dr, Burlington, WA 98233",
+      "hours": "Mon-Fri 7 am-7 pm; Sat-Sun 7 am-5 pm; 24/7 callout",
+      "freq": "123.075",
+      "plus_code": "84WVFHCP+QP4",
+      "city": "Burlington",
+      "state": "WA",
+      "airport_name": "Skagit Regional Airport",
+      "icao": "KBVS",
+      "iata": "BVS",
+      "region": "US",
+      "services": "100LL (self-serve and full service); Jet A (full service); line service; crew car; 24/7 callout",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"6cb1f30fc76b2562\""
+}

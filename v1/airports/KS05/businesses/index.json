@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS05",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bandon Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Bandon",
+      "state": "OR",
+      "airport_name": "Bandon State Airport",
+      "icao": "KS05",
+      "iata": "S05",
+      "region": "US",
+      "services": "100LL fuel per NASR",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"96e60cde31a2090d\""
+}

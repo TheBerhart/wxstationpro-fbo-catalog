@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTMK",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tillamook Municipal Airport",
+      "phone": "(503) 842-7152",
+      "website": "https://www.potb.org/tillamook-municipal-airport-tmk",
+      "email": null,
+      "street_address": null,
+      "hours": "Fuel 24/7",
+      "freq": null,
+      "plus_code": "84QRC59J+JP4",
+      "city": "Tillamook",
+      "state": "OR",
+      "airport_name": "Tillamook Municipal Airport",
+      "icao": "KTMK",
+      "iata": "TMK",
+      "region": "US",
+      "services": "100LL and Jet A, 24/7 fuel system; pilots room; courtesy cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"391dd1378cc70555\""
+}

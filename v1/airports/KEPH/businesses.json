@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEPH",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Port of Ephrata",
+      "phone": "509-754-3508",
+      "website": "https://portofephrata.gov/airport-information/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Ephrata",
+      "state": "WA",
+      "airport_name": "Ephrata Municipal Airport",
+      "icao": "KEPH",
+      "iata": "EPH",
+      "region": "US",
+      "services": "100LL (24 hours); Jet A by call-out",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"670f899a4b018652\""
+}

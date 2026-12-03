@@ -3,7 +3,7 @@
   "airport_ident": "KEZZ",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T21:55:56.523Z",
+  "generated_at": "2026-12-03T18:21:24.386Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"8feee6f0e5d47dfc\""
+  "etag": "\"a4b15fce31de1426\""
 }

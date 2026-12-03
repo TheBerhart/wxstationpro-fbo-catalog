@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPLU",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pierce County Airport-Thun Field",
+      "phone": "(253) 798-6000",
+      "website": "https://www.piercecountywa.gov/1633/Pierce-County-Airport---Thun-Field-PLU",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": "84VV4P36+84F",
+      "city": "Puyallup",
+      "state": "WA",
+      "airport_name": "Pierce County Airport-Thun Field",
+      "icao": "KPLU",
+      "iata": "PLU",
+      "region": "US",
+      "services": "100LL (24-hour credit card); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"9c99c7947203abe9\""
+}

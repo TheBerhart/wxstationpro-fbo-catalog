@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KRNT",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T21:55:56.523Z",
-  "count": 1,
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 2,
   "businesses": [
+    {
+      "name": "Ace Aviation",
+      "phone": "425-204-0845",
+      "website": "https://www.aceaviationinc.com/",
+      "email": null,
+      "street_address": "289 E Perimeter Rd, Renton, WA 98057",
+      "hours": null,
+      "freq": null,
+      "plus_code": "84VVFQPQ+FP4",
+      "city": "Renton",
+      "state": "WA",
+      "airport_name": "Renton Municipal Airport",
+      "icao": "KRNT",
+      "iata": "RNT",
+      "region": "US",
+      "services": "100LL (24-hour credit card); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    },
     {
       "name": "Vesper Aviation",
       "phone": "(425) 228-9510",
@@ -29,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"8f04a813416fd7ca\""
+  "etag": "\"e86a52cdc9fc4784\""
 }

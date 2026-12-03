@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDEW",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Deer Park Municipal Airport",
+      "phone": "509-276-3379",
+      "website": "https://www.cityofdeerparkwa.com/?SEC=0E05D246-1A99-4481-AF88-40E389886DFD",
+      "email": null,
+      "street_address": "712 N Cedar Rd, Deer Park, WA 99006",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Deer Park",
+      "state": "WA",
+      "airport_name": "Deer Park Municipal Airport",
+      "icao": "KDEW",
+      "iata": "DEW",
+      "region": "US",
+      "services": "100LL (24-hour credit card); Jet A call ahead; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"f06b335d4c761dee\""
+}

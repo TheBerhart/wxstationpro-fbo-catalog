@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLGD",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Union County Airport",
+      "phone": "541-963-6615",
+      "website": "https://unioncountyor.gov/public-works/airport/",
+      "email": null,
+      "street_address": "60175 Pierce Rd, La Grande, OR 97850",
+      "hours": "Daily 8 am-5 pm",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "La Grande",
+      "state": "OR",
+      "airport_name": "La Grande/Union County Airport",
+      "icao": "KLGD",
+      "iata": "LGD",
+      "region": "US",
+      "services": "100LL and Jet A; after-hours call-out; courtesy cars by appointment",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"81beabaca9de1661\""
+}

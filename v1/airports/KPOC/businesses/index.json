@@ -3,7 +3,7 @@
   "airport_ident": "KPOC",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T21:55:56.523Z",
+  "generated_at": "2026-12-03T18:21:24.386Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"cc00ee784f2c2171\""
+  "etag": "\"ac8814f8e11df781\""
 }

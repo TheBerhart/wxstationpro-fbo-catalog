@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K8S4",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Stangel Flight Service",
+      "phone": "541-426-4919",
+      "website": "https://www.enterpriseoregon.gov/about/page/city-airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Enterprise",
+      "state": "OR",
+      "airport_name": "Enterprise Municipal Airport",
+      "icao": "K8S4",
+      "iata": "8S4",
+      "region": "US",
+      "services": "100LL fuel; hangar space",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"5c249929adddbb32\""
+}

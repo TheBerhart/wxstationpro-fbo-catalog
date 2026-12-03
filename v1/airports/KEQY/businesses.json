@@ -3,7 +3,7 @@
   "airport_ident": "KEQY",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T21:55:56.523Z",
+  "generated_at": "2026-12-03T18:21:24.386Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"103340f7bd2cc5d7\""
+  "etag": "\"f36d38d5a223bb3b\""
 }

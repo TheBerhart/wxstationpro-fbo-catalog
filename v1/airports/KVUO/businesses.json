@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KVUO",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Aero Maintenance Flight Center",
+      "phone": "(360) 735-9441",
+      "website": "https://www.aeromt.com/",
+      "email": null,
+      "street_address": "101 E Reserve St, Vancouver, WA 98661",
+      "hours": "Winter (Oct 1-Mar 31) 8 am-5 pm; Summer (Apr 1-Sep 30) 8 am-6 pm",
+      "freq": null,
+      "plus_code": "84QVJ8CV+RR2",
+      "city": "Vancouver",
+      "state": "WA",
+      "airport_name": "Pearson Field",
+      "icao": "KVUO",
+      "iata": "VUO",
+      "region": "US",
+      "services": "100LL (24-hour credit card per WSDOT); aircraft rental; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"df8e776e5c80ec6a\""
+}

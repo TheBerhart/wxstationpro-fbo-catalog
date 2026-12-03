@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K73S",
+  "updated_at": "2026-02-17T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Willard Field",
+      "phone": "(509) 284-3861",
+      "website": "https://www.tekoawa.com/airport-willard-field",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Tekoa",
+      "state": "WA",
+      "airport_name": "Willard Field",
+      "icao": "K73S",
+      "iata": "73S",
+      "region": "US",
+      "services": "100LL (24-hour credit card per WSDOT)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-02-17"
+    }
+  ],
+  "etag": "\"6032658af6ceb9c2\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS95",
+  "updated_at": "2026-02-17T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Martin Field",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "College Place",
+      "state": "WA",
+      "airport_name": "Martin Field",
+      "icao": "KS95",
+      "iata": "S95",
+      "region": "US",
+      "services": "100LL (24-hour credit card per WSDOT)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-02-17"
+    }
+  ],
+  "etag": "\"aaed6f549d56413e\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS20",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Goldendale Municipal Airport",
+      "phone": "509-773-3771",
+      "website": "https://www.ci.goldendale.wa.us/public-works/goldendale-municipal-airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Goldendale",
+      "state": "WA",
+      "airport_name": "Goldendale Municipal Airport",
+      "icao": "KS20",
+      "iata": "S20",
+      "region": "US",
+      "services": "100LL cardlock (24/7)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"badd4dde41c2233e\""
+}

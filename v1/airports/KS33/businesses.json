@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS33",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Madras Municipal Airport",
+      "phone": "541-475-6947",
+      "website": "https://www.madras.gov/1308/Airport-Industrial-Center",
+      "email": null,
+      "street_address": "2028 NW Berg Dr, Madras, OR 97741",
+      "hours": "Self-service 24/7; full service business hours or by appointment",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Madras",
+      "state": "OR",
+      "airport_name": "Madras Municipal Airport",
+      "icao": "KS33",
+      "iata": "S33",
+      "region": "US",
+      "services": "100LL and Jet A self-service 24/7; full service in business hours; courtesy cars; pilot lounge; tent camping",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"0b575f8b34509901\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS36",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Crest Airfield",
+      "phone": "425-533-9651",
+      "website": "https://crestairfield.aero/",
+      "email": "info@crestairfield.aero",
+      "street_address": "29300 179th Pl SE, Kent, WA 98042",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": "84VV8VQW+XMV",
+      "city": "Covington",
+      "state": "WA",
+      "airport_name": "Crest Airfield",
+      "icao": "KS36",
+      "iata": "S36",
+      "region": "US",
+      "services": "100LL self-serve (24-hour credit card); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"81568df780579e16\""
+}

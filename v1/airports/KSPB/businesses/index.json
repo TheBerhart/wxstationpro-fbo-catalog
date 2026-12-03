@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSPB",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "TransWestern Aviation",
+      "phone": "503-543-3121",
+      "website": "https://www.transwesternaviation.com/",
+      "email": null,
+      "street_address": "53894 Airport Road, Scappoose, OR 97056",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Scappoose",
+      "state": "OR",
+      "airport_name": "Scappoose Industrial Airpark",
+      "icao": "KSPB",
+      "iata": "SPB",
+      "region": "US",
+      "services": "Fuel sales (100LL and Jet A per NASR); courtesy cars; conference room; showers; charter through Norton Aviation LLC",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"6b849f803b9b5cb2\""
+}

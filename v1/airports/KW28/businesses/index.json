@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KW28",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sequim Valley Airport",
+      "phone": "(360) 351-4556",
+      "website": "https://sequimvalleyairport.com/",
+      "email": null,
+      "street_address": "468 Dorothy Hunt Ln, Sequim, WA 98382",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": "84WR3RX6+MWQ",
+      "city": "Sequim",
+      "state": "WA",
+      "airport_name": "Sequim Valley Airport",
+      "icao": "KW28",
+      "iata": "W28",
+      "region": "US",
+      "services": "100LL self-serve (24 hours); Titan; FBO; aircraft maintenance on field",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"3564cca97b50579c\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4S1",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gold Beach Municipal Airport",
+      "phone": "541-247-6269",
+      "website": "https://portofgoldbeach.com/airport/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Gold Beach",
+      "state": "OR",
+      "airport_name": "Gold Beach Municipal Airport",
+      "icao": "K4S1",
+      "iata": "4S1",
+      "region": "US",
+      "services": "100LL self-service 24/7; tie-downs; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"cb2968c7b9dbc9aa\""
+}

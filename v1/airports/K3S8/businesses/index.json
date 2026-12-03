@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3S8",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pacific Aviation Northwest",
+      "phone": "(541) 479-2230",
+      "website": "https://pacificaviationnw.com/",
+      "email": null,
+      "street_address": "2244 Carton Way, Grants Pass, OR 97526",
+      "hours": null,
+      "freq": null,
+      "plus_code": "84JRGJ56+M9V",
+      "city": "Grants Pass",
+      "state": "OR",
+      "airport_name": "Grants Pass Airport",
+      "icao": "K3S8",
+      "iata": "3S8",
+      "region": "US",
+      "services": "FBO: refueling, ground handling, pilot lounge; aircraft maintenance; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"fd53d52f1ff898eb\""
+}

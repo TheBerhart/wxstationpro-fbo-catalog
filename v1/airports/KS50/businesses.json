@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS50",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Auburn Municipal Airport",
+      "phone": "253-333-6821",
+      "website": "https://auburnmunicipalairport.com/",
+      "email": "Airport@auburnwa.gov",
+      "street_address": null,
+      "hours": null,
+      "freq": "122.975",
+      "plus_code": "84VV8QGF+WVG",
+      "city": "Auburn",
+      "state": "WA",
+      "airport_name": "Auburn Municipal Airport",
+      "icao": "KS50",
+      "iata": "S50",
+      "region": "US",
+      "services": "100LL (24-hour credit card); Jet-A via Cascade Helicopter; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"b2f02ea81379cc4f\""
+}

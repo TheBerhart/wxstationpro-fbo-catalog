@@ -3,7 +3,7 @@
   "airport_ident": "KHWD",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T21:55:56.523Z",
+  "generated_at": "2026-12-03T18:21:24.386Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"fe80f37bba6a7e4b\""
+  "etag": "\"0b9a7d8a809b2adc\""
 }

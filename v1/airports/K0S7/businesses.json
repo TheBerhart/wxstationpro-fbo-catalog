@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0S7",
+  "updated_at": "2026-02-17T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Dorothy Scott International Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Oroville",
+      "state": "WA",
+      "airport_name": "Dorothy Scott International Airport",
+      "icao": "K0S7",
+      "iata": "0S7",
+      "region": "US",
+      "services": "100LL (24-hour credit card per WSDOT)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-02-17"
+    }
+  ],
+  "etag": "\"9602b31d6fd29774\""
+}

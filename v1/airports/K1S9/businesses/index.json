@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1S9",
+  "updated_at": "2026-02-17T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Chewelah Municipal Airport",
+      "phone": "509-935-3133",
+      "website": "https://www.cityofchewelah.org/1224/Airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Chewelah",
+      "state": "WA",
+      "airport_name": "Chewelah Municipal Airport",
+      "icao": "K1S9",
+      "iata": "1S9",
+      "region": "US",
+      "services": "100LL and Jet A (24-hour self-service per WSDOT)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-02-17"
+    }
+  ],
+  "etag": "\"b3c798486377fb48\""
+}

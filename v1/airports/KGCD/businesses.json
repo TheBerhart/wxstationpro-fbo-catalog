@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGCD",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Grant County Regional Airport",
+      "phone": "541-620-2239",
+      "website": "https://grantcountyoregon.net/150/Airport",
+      "email": null,
+      "street_address": "72000 Airport Road, John Day, OR 97845",
+      "hours": "Oct-Jun daily 8 am-4 pm; Jul-Sep daily 7 am-7 pm",
+      "freq": null,
+      "plus_code": "85P3C23Q+77X",
+      "city": "John Day",
+      "state": "OR",
+      "airport_name": "Grant County Regional/Ogilvie Field",
+      "icao": "KGCD",
+      "iata": "GCD",
+      "region": "US",
+      "services": "Fuel (100LL and Jet A per NASR); courtesy cars; pilot lounge with shower",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"4a2ad645dbf81a49\""
+}

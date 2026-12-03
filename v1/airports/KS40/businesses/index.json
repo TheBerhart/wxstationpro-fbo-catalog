@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS40",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Prosser Airport",
+      "phone": "509-375-3060",
+      "website": "https://portofbenton.com/our-properties-facilities/airports/prosser-airport/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Prosser",
+      "state": "WA",
+      "airport_name": "Prosser Airport",
+      "icao": "KS40",
+      "iata": "S40",
+      "region": "US",
+      "services": "100LL self-serve (24-hour credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"fd46aeeddae7310b\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K7S3",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Twin Oaks Airpark",
+      "phone": "503-451-3480",
+      "website": "https://www.twinoaksairpark.com/",
+      "email": "twinoaksairpark@gmail.com",
+      "street_address": "12405 SW River Rd, Hillsboro, OR 97123",
+      "hours": "Open 6 am-11 pm (per Phillips 66)",
+      "freq": "123.05",
+      "plus_code": null,
+      "city": "Hillsboro",
+      "state": "OR",
+      "airport_name": "Stark's Twin Oaks Airpark",
+      "icao": "K7S3",
+      "iata": "7S3",
+      "region": "US",
+      "services": "Self-service fuel (100LL per NASR); FBO lounge with free Wi-Fi; flight training; aircraft rental; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"12a12e6e60c15540\""
+}

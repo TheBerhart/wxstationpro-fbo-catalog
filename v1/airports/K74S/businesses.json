@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K74S",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Anacortes Airport",
+      "phone": "360-299-1828",
+      "website": "https://www.portofanacortes.com/airport/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "128.25",
+      "plus_code": null,
+      "city": "Anacortes",
+      "state": "WA",
+      "airport_name": "Anacortes Airport",
+      "icao": "K74S",
+      "iata": "74S",
+      "region": "US",
+      "services": "100LL (24-hour credit card); Jet A (per WSDOT); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"700a1ff0847f9514\""
+}

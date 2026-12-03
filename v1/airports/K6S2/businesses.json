@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K6S2",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Florence Municipal Airport",
+      "phone": "541-997-8069",
+      "website": "https://www.ci.florence.or.us/525/Airport",
+      "email": null,
+      "street_address": "2001 Airport Way, Florence, OR 97439",
+      "hours": "Fuel 24/7; pilot lounge 8:30 am-4:30 pm daily",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Florence",
+      "state": "OR",
+      "airport_name": "Florence Municipal Airport",
+      "icao": "K6S2",
+      "iata": "6S2",
+      "region": "US",
+      "services": "100LL and Jet A self-service 24/7; pilot lounge with Wi-Fi",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"06306d7b52df63bc\""
+}

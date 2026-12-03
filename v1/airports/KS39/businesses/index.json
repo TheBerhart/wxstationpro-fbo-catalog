@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS39",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hood Aero Prineville",
+      "phone": "541.399.4172",
+      "website": "https://www.hoodaero.com/fbo",
+      "email": null,
+      "street_address": "4585 SW Airport Rd, Prineville, OR 97754",
+      "hours": "Mon-Fri 8 am-4 pm; Sat 9 am-2 pm; self-serve fuel 24 hours",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Prineville",
+      "state": "OR",
+      "airport_name": "Prineville Airport",
+      "icao": "KS39",
+      "iata": "S39",
+      "region": "US",
+      "services": "Full-service and self-service 100LL and Jet A (self-serve 24 hours); courtesy car; pilot lounge; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"f44d1cdbbd1614f4\""
+}

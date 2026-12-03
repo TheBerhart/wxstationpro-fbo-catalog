@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLKV",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lake County Airport",
+      "phone": "(541) 947-4222",
+      "website": "https://www.lakecountyor.org/government/airport/index.php",
+      "email": null,
+      "street_address": "17819 Airport Rd, Lakeview, OR 97630",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Lakeview",
+      "state": "OR",
+      "airport_name": "Lake County Airport",
+      "icao": "KLKV",
+      "iata": "LKV",
+      "region": "US",
+      "services": "100LL and Jet A self-service fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"fc3d2a734b4429a1\""
+}

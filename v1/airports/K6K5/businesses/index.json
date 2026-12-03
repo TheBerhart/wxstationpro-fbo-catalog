@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K6K5",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sisters Eagle Airport",
+      "phone": "(541) 719-0602",
+      "website": "https://sistersairport.com/airport-pilot-info/",
+      "email": "info@sistersairport.com",
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Sisters",
+      "state": "OR",
+      "airport_name": "Sisters Eagle Airport",
+      "icao": "K6K5",
+      "iata": "6K5",
+      "region": "US",
+      "services": "100LL self-service (Phillips 66); courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"07a646a845724e72\""
+}

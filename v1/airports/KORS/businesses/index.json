@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KORS",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Port of Orcas",
+      "phone": "360-376-5285",
+      "website": "https://www.portoforcas.com/",
+      "email": null,
+      "street_address": "147 Schoen Ln, Eastsound, WA 98245",
+      "hours": null,
+      "freq": "128.25",
+      "plus_code": "84WVP34R+364",
+      "city": "Eastsound",
+      "state": "WA",
+      "airport_name": "Orcas Island Airport",
+      "icao": "KORS",
+      "iata": "ORS",
+      "region": "US",
+      "services": "100LL (24-hour credit card); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"298636da373a96b1\""
+}

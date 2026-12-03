@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K2S6",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sportsman Airpark",
+      "phone": null,
+      "website": "https://www.sportsmanairpark.com/About%20Us.htm",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Newberg",
+      "state": "OR",
+      "airport_name": "Sportsman Airpark",
+      "icao": "K2S6",
+      "iata": "2S6",
+      "region": "US",
+      "services": "Aviation fuel (100LL and Jet A per NASR); aircraft rental; maintenance; flight instruction; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"bc8189c64528b461\""
+}

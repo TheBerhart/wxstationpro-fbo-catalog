@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS70",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Othello Municipal Airport",
+      "phone": "(509) 488-2544",
+      "website": "https://portofothello.com/othello-airport/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Othello",
+      "state": "WA",
+      "airport_name": "Othello Municipal Airport",
+      "icao": "KS70",
+      "iata": "S70",
+      "region": "US",
+      "services": "100LL (24-hour credit card pumps)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"c7807ef7d6194fae\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0S9",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jefferson County International Airport",
+      "phone": null,
+      "website": "https://portofpt.com/air-services/jefferson-county-international-airport/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Port Townsend",
+      "state": "WA",
+      "airport_name": "Jefferson County International Airport",
+      "icao": "K0S9",
+      "iata": "0S9",
+      "region": "US",
+      "services": "100LL self-serve (24-hour credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"d32dec5279c4197f\""
+}

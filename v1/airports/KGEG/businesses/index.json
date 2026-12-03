@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KGEG",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T21:55:56.523Z",
-  "count": 1,
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 2,
   "businesses": [
+    {
+      "name": "Aero Center Spokane",
+      "phone": "509-206-9256",
+      "website": "https://aerocenters.com/geg-spokane-wa/",
+      "email": null,
+      "street_address": "8135 W Pilot Dr, Spokane, WA 99224",
+      "hours": null,
+      "freq": "122.95",
+      "plus_code": null,
+      "city": "Spokane",
+      "state": "WA",
+      "airport_name": "Spokane International Airport",
+      "icao": "KGEG",
+      "iata": "GEG",
+      "region": "US",
+      "services": "100LL; Jet A; into-plane fueling; de-icing; Prist; hangar; customs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    },
     {
       "name": "Signature Spokane",
       "phone": "(509) 455-5204",
@@ -29,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"0bb4250d8cf77292\""
+  "etag": "\"3fc84f03f7d88ce4\""
 }

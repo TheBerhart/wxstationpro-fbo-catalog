@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBNO",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Burns Municipal Airport",
+      "phone": "541-573-6139",
+      "website": "https://www.cityofburnsor.gov/page/burns-municipal-airport/",
+      "email": null,
+      "street_address": null,
+      "hours": "24 hours",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Burns",
+      "state": "OR",
+      "airport_name": "Burns Municipal Airport",
+      "icao": "KBNO",
+      "iata": "BNO",
+      "region": "US",
+      "services": "Fuel (100LL and Jet A per NASR), 24 hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"c02a685dd28edf0c\""
+}

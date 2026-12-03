@@ -3,7 +3,7 @@
   "airport_ident": "KTIP",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-01T21:55:56.523Z",
+  "generated_at": "2026-12-03T18:21:24.386Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"5721c8e8119eff23\""
+  "etag": "\"2c03dd0ae26feb16\""
 }

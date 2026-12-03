@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS12",
+  "updated_at": "2026-11-20T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-03T18:21:24.386Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Infinite Air Center",
+      "phone": "541-730-3345",
+      "website": "https://albanyoregon.gov/transportation/airport",
+      "email": null,
+      "street_address": "525 Aviation Way SE, Albany, OR 97322",
+      "hours": "Fuel 24 hours, self-service",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Albany",
+      "state": "OR",
+      "airport_name": "Albany Municipal Airport",
+      "icao": "KS12",
+      "iata": "S12",
+      "region": "US",
+      "services": "100LL self-service 24 hours (EPIC Aviation); flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-11-20"
+    }
+  ],
+  "etag": "\"c90236d88f01cc9f\""
+}
