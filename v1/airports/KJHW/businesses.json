@@ -3,7 +3,7 @@
   "airport_ident": "KJHW",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T03:34:37.478Z",
+  "generated_at": "2026-12-04T22:00:43.426Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"d5f68e5918fb351d\""
+  "etag": "\"843b29b206d9f66f\""
 }

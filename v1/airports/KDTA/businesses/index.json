@@ -3,7 +3,7 @@
   "airport_ident": "KDTA",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T03:34:37.478Z",
+  "generated_at": "2026-12-04T22:00:43.426Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"31335471a76d6bbc\""
+  "etag": "\"11f9b6f0477f2a86\""
 }

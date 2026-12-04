@@ -3,7 +3,7 @@
   "airport_ident": "K7Y3",
   "updated_at": "2025-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T03:34:37.478Z",
+  "generated_at": "2026-12-04T22:00:43.426Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-12-01"
     }
   ],
-  "etag": "\"f3a69dc12e4d4873\""
+  "etag": "\"21aa2ea8c18b3ed0\""
 }

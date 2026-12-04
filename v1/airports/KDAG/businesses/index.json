@@ -3,7 +3,7 @@
   "airport_ident": "KDAG",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T03:34:37.478Z",
+  "generated_at": "2026-12-04T22:00:43.426Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"c998dd1168a31f3c\""
+  "etag": "\"d69e9e5251cd67fe\""
 }

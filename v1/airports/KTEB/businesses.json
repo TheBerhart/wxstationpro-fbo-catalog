@@ -3,7 +3,7 @@
   "airport_ident": "KTEB",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T03:34:37.478Z",
+  "generated_at": "2026-12-04T22:00:43.426Z",
   "count": 5,
   "businesses": [
     {
@@ -117,5 +117,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"5000bfbba5d2524d\""
+  "etag": "\"fe6137f8db38e7f3\""
 }

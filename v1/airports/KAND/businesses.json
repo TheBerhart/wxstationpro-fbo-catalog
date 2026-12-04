@@ -3,7 +3,7 @@
   "airport_ident": "KAND",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T03:34:37.478Z",
+  "generated_at": "2026-12-04T22:00:43.426Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"bd7d59790e4b8d5b\""
+  "etag": "\"9a989210a6906aa1\""
 }

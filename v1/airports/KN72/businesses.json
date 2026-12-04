@@ -3,7 +3,7 @@
   "airport_ident": "KN72",
   "updated_at": "2020-02-15T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T03:34:37.478Z",
+  "generated_at": "2026-12-04T22:00:43.426Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2020-02-15"
     }
   ],
-  "etag": "\"5b7c5d95cb4cc082\""
+  "etag": "\"892d71a4ca7abda3\""
 }

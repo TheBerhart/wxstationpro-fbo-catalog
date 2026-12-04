@@ -3,7 +3,7 @@
   "airport_ident": "KCMR",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T03:34:37.478Z",
+  "generated_at": "2026-12-04T22:00:43.426Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"ddc950e7ccb20ff2\""
+  "etag": "\"c367bc3d62c762ec\""
 }

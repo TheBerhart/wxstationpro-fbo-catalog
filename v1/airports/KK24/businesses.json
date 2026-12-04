@@ -3,7 +3,7 @@
   "airport_ident": "KK24",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T03:34:37.478Z",
+  "generated_at": "2026-12-04T22:00:43.426Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"ddedb72b36ae0345\""
+  "etag": "\"0a3d70b6fe1310f7\""
 }
