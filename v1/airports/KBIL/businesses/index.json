@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KBIL",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
-  "count": 1,
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 2,
   "businesses": [
+    {
+      "name": "Beacon Air Group",
+      "phone": "800-700-5107",
+      "website": "https://www.beaconairgroup.com/locations/bil-billings-mt",
+      "email": "bil@beaconairgroup.com",
+      "street_address": "2390 Overlook Dr, Billings, MT 59105",
+      "hours": "7 am-7 pm daily; 24/7 available",
+      "freq": "128.82",
+      "plus_code": null,
+      "city": "Billings",
+      "state": "MT",
+      "airport_name": "Billings Logan International Airport",
+      "icao": "KBIL",
+      "iata": "BIL",
+      "region": "US",
+      "services": "100LL and Jet A+ full service; contract fuel and US Govt AIR card accepted; 100,000 sq ft hangar; GPU; oxygen; lavatory and potable water; catering; de-icing fluid; onsite cafe",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    },
     {
       "name": "Edwards Jet Center",
       "phone": "406-252-0508",
@@ -29,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"1d4cd29d561eea0b\""
+  "etag": "\"eb53e20dab2f0785\""
 }

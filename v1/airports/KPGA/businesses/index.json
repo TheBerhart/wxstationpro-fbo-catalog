@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KPGA",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
-  "count": 2,
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 3,
   "businesses": [
     {
       "name": "Adventurous FBO",
@@ -29,6 +29,28 @@
       "source_updated_at": "2026-10-20"
     },
     {
+      "name": "Classic Aviation",
+      "phone": "928-645-5356",
+      "website": "https://cityofpage.org/departments/airport/",
+      "email": "fbo@classicaviation.net",
+      "street_address": "230 10th Avenue, Page, AZ 86040",
+      "hours": null,
+      "freq": "122.775",
+      "plus_code": null,
+      "city": "Page",
+      "state": "AZ",
+      "airport_name": "Page Municipal Airport",
+      "icao": "KPGA",
+      "iata": "PGA",
+      "region": "US",
+      "services": "100LL and Jet A (Air BP); U.S. government contract fuel; oxygen; GPU; lavatory; charters; maintenance; catering; courtesy shuttle and crew car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    },
+    {
       "name": "Million Air Lake Powell",
       "phone": "(928) 645-2987",
       "website": "https://millionair.com/locations/pga/",
@@ -51,5 +73,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"177975a47b05a7ff\""
+  "etag": "\"ba2434a392f4e295\""
 }

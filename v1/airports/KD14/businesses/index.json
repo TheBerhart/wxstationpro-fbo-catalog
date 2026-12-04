@@ -3,7 +3,7 @@
   "airport_ident": "KD14",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
+  "generated_at": "2026-12-04T03:34:37.478Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"a4cc7c39163bc93d\""
+  "etag": "\"a8f80cad52ce4490\""
 }

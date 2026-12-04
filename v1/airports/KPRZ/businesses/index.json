@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPRZ",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Portales Municipal Airport",
+      "phone": "575-359-4850",
+      "website": "https://www.portalesnm.gov/services/departments_g-z/municipal_airport/index.php",
+      "email": null,
+      "street_address": "181 Airport Rd, Portales, NM 88130",
+      "hours": "24-hour automated self-service",
+      "freq": null,
+      "plus_code": "856R4HXR+5MF",
+      "city": "Portales",
+      "state": "NM",
+      "airport_name": "Portales Municipal Airport",
+      "icao": "KPRZ",
+      "iata": "PRZ",
+      "region": "US",
+      "services": "100LL and Jet A self-service 24-hour automated; Jet A fuel truck; T-hangars; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"951dc875b33c13a5\""
+}

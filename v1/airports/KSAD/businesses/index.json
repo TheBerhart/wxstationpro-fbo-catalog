@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSAD",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Spalsbury Aviation",
+      "phone": "(928) 432-4235",
+      "website": "https://flysafford.com/about/fixed-base-operator/",
+      "email": null,
+      "street_address": "4570 Aviation Way, Safford, AZ 85546",
+      "hours": "Terminal staffed Mon-Fri 7 a.m.-6 p.m., Sat 7 a.m.-5 p.m.; self-serve 100LL 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Safford",
+      "state": "AZ",
+      "airport_name": "Safford Regional Airport",
+      "icao": "KSAD",
+      "iata": "SAD",
+      "region": "US",
+      "services": "Full-service and self-service fuel (100LL, Jet A); line service; ground handling; GPU; tie-downs; courtesy and rental cars; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"fc6d7e3d16b195c1\""
+}

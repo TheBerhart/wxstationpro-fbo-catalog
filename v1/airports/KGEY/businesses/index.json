@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGEY",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "South Big Horn County Airport",
+      "phone": "(307) 568-2551",
+      "website": "https://www.bighorncountywy.gov/community/big-horn-county-airports",
+      "email": null,
+      "street_address": "3336 Hercules Road, Greybull, WY 82426",
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Greybull",
+      "state": "WY",
+      "airport_name": "South Big Horn County Airport",
+      "icao": "KGEY",
+      "iata": "GEY",
+      "region": "US",
+      "services": "100LL self-serve (24-hour credit card); Jet A on request (307) 765-9911",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"dd9d94928461f095\""
+}

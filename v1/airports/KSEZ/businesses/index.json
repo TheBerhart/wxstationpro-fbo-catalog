@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSEZ",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Red Rock Aviation",
+      "phone": "(928) 282-1046",
+      "website": "https://sedonaairport.org/",
+      "email": "RedRockAV@SedonaAirport.org",
+      "street_address": "235 Air Terminal Drive, Sedona, AZ 86336",
+      "hours": "Spring (Mar-Apr) 7:00 am-7:30 pm; Summer (May-Aug) 7:00 am-8:30 pm; Autumn (Sep-Oct) 7:00 am-7:30 pm; Winter (Nov-Feb) 7:00 am-6:30 pm",
+      "freq": null,
+      "plus_code": "856CR6X5+VXM",
+      "city": "Sedona",
+      "state": "AZ",
+      "airport_name": "Sedona Airport",
+      "icao": "KSEZ",
+      "iata": "SEZ",
+      "region": "US",
+      "services": "Avfuel dealer: fueling and guest services (100LL and Jet A per FAA NASR); air concierge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"e646b7c083c76ae5\""
+}

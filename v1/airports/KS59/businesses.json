@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS59",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Libby Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Libby",
+      "state": "MT",
+      "airport_name": "Libby Airport",
+      "icao": "KS59",
+      "iata": "S59",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-01-01"
+    }
+  ],
+  "etag": "\"4d808fa085ad1c16\""
+}

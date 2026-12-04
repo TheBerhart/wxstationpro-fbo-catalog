@@ -3,7 +3,7 @@
   "airport_ident": "KFME",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
+  "generated_at": "2026-12-04T03:34:37.478Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"1fb72be4e2f4b006\""
+  "etag": "\"75676fd67737369c\""
 }

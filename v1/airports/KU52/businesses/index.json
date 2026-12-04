@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KU52",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Beaver City Municipal Airport",
+      "phone": "(435) 438-2451",
+      "website": "https://beavercityut.gov/airport",
+      "email": null,
+      "street_address": "2375 W 2400 S, Beaver, UT 84713",
+      "hours": "Self-serve fuel 24/7",
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Beaver",
+      "state": "UT",
+      "airport_name": "Beaver Municipal Airport",
+      "icao": "KU52",
+      "iata": "U52",
+      "region": "US",
+      "services": "100LL self-service 24/7 (credit card); Phillips 66; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"7423dfad26efd8db\""
+}

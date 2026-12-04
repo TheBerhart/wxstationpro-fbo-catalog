@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBTF",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Skypark FBO",
+      "phone": "(801) 295-3877",
+      "website": "https://www.skyparkutah.com/",
+      "email": "skyparkairportfbo@gmail.com",
+      "street_address": "1887 South 1800 West, Woods Cross, UT 84087",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Bountiful",
+      "state": "UT",
+      "airport_name": "Skypark Airport",
+      "icao": "KBTF",
+      "iata": "BTF",
+      "region": "US",
+      "services": "100LL, Jet A and 91 mogas (self and full service); quick-turn line service; tie-downs; heated hangar; crew vehicle; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"3002a2fdacb95e62\""
+}

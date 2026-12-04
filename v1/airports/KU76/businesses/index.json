@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KU76",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Altitude Aviation Services",
+      "phone": "208-599-0609",
+      "website": "https://www.mountain-home.us/179/Airport",
+      "email": null,
+      "street_address": "2614 Airbase Rd, Mountain Home, ID 83647",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Mountain Home",
+      "state": "ID",
+      "airport_name": "Mountain Home Municipal Airport",
+      "icao": "KU76",
+      "iata": "U76",
+      "region": "US",
+      "services": "FBO: self-service and full-service fueling; crew lounge; flight planning; Wi-Fi; conference room; airport camping",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"f65bdacc2992e58e\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPAN",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "MPG East, Inc.",
+      "phone": "928-970-0887",
+      "website": "https://www.paysonaz.gov/departments/airport/fueling-services",
+      "email": null,
+      "street_address": null,
+      "hours": "Fuel 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Payson",
+      "state": "AZ",
+      "airport_name": "Payson Airport",
+      "icao": "KPAN",
+      "iata": "PAN",
+      "region": "US",
+      "services": "Self-serve 100LL and over-wing/single-point Jet A, 24/7, west end of the taxiway",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"c0d567d647df86fd\""
+}

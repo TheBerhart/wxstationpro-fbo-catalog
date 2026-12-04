@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KE60",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Eloy Municipal Airport",
+      "phone": "520-466-9201",
+      "website": "https://www.eloyaz.gov/216/Airport-Services",
+      "email": null,
+      "street_address": "4900 E. Tumbleweed Road, Eloy, AZ 85131",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Eloy",
+      "state": "AZ",
+      "airport_name": "Eloy Municipal Airport",
+      "icao": "KE60",
+      "iata": "E60",
+      "region": "US",
+      "services": "100LL and Jet A fuel; hangars and tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"9afc48d96e5d0a4c\""
+}

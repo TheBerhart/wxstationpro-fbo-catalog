@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLWL",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wells Municipal Airport",
+      "phone": "(775) 752-3355",
+      "website": "https://cityofwellsnv.com/community-events/recreation-filler-page/airport/",
+      "email": null,
+      "street_address": "1580 Highway 93 N, Wells, NV 89835",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Wells",
+      "state": "NV",
+      "airport_name": "Wells Municipal Airport-Harriet Field",
+      "icao": "KLWL",
+      "iata": "LWL",
+      "region": "US",
+      "services": "100LL and Jet A self-serve (24 hours)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"d85f0e8fb2cd60ee\""
+}

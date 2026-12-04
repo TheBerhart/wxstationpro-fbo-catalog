@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS78",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Back Country Fuel Stop",
+      "phone": "208-371-3449",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Emmett",
+      "state": "ID",
+      "airport_name": "Emmett Municipal Airport",
+      "icao": "KS78",
+      "iata": "S78",
+      "region": "US",
+      "services": "100LL self-service (per NASR and ITD)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"e9c9b5b8b916dc5d\""
+}

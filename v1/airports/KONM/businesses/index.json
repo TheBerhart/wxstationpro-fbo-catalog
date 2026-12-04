@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KONM",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Socorro Municipal Airport",
+      "phone": "575-835-2490",
+      "website": "https://www.socorronm.gov/city-services/airport/",
+      "email": null,
+      "street_address": "300 Airport Road, Socorro, NM 87801",
+      "hours": "24 hours self-serve",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Socorro",
+      "state": "NM",
+      "airport_name": "Socorro Municipal Airport",
+      "icao": "KONM",
+      "iata": "ONM",
+      "region": "US",
+      "services": "100LL self-serve 24 hours (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"c5da8bfbc1cf7b98\""
+}

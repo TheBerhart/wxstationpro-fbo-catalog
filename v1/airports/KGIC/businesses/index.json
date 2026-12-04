@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGIC",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Idaho County Airport",
+      "phone": "208-983-1565",
+      "website": "https://www.idahocounty.org/tmp/airport/airport-services-2/",
+      "email": null,
+      "street_address": null,
+      "hours": "Jet A truck service Mon-Fri 8 am-6 pm",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Grangeville",
+      "state": "ID",
+      "airport_name": "Idaho County Airport",
+      "icao": "KGIC",
+      "iata": "GIC",
+      "region": "US",
+      "services": "100LL and Jet A self-service; Jet A truck service Mon-Fri 8 am-6 pm; courtesy cars; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"dda051a4cc43ea54\""
+}

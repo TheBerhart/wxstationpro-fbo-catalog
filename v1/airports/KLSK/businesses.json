@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLSK",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lusk Municipal Airport",
+      "phone": "(307) 334-3622",
+      "website": "https://townofluskwy.gov/municipal-airport",
+      "email": null,
+      "street_address": "4369 US Hwy 20, Lusk, WY 82225",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Lusk",
+      "state": "WY",
+      "airport_name": "Lusk Municipal Airport",
+      "icao": "KLSK",
+      "iata": "LSK",
+      "region": "US",
+      "services": "100LL self-serve (credit card reader); courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"f04a293b93ca2dfc\""
+}

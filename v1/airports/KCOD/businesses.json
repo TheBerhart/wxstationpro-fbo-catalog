@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KCOD",
-  "updated_at": "2026-10-02T00:00:00Z",
+  "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
-  "count": 1,
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Ascension FBO",
@@ -27,7 +27,29 @@
       "confidence": "high",
       "source": "operator_website",
       "source_updated_at": "2026-10-02"
+    },
+    {
+      "name": "Beacon Air Group",
+      "phone": "(800) 700-5107",
+      "website": "https://www.beaconairgroup.com/locations/cod-cody-wy",
+      "email": "info@beaconairgroup.com",
+      "street_address": "3147 Duggleby Dr, Cody, WY 82414",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Cody",
+      "state": "WY",
+      "airport_name": "Yellowstone Regional Airport",
+      "icao": "KCOD",
+      "iata": "COD",
+      "region": "US",
+      "services": "Full-service fuel; FBO line service; concierge; GPU; lav and water; hangars; charter",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"50caaf7a96f26c36\""
+  "etag": "\"ea9123b668927927\""
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAFO",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Star Valley Aviation",
+      "phone": "(307) 885-7030",
+      "website": "https://starvalleyaviation.com/",
+      "email": null,
+      "street_address": "322 Airport Road #1, Afton, WY 83110",
+      "hours": "Mon-Fri 8 am-5 pm; Sat 8 am-12 pm; after-hours call-out fee",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Afton",
+      "state": "WY",
+      "airport_name": "Afton Lincoln County Municipal Airport",
+      "icao": "KAFO",
+      "iata": "AFO",
+      "region": "US",
+      "services": "100LL and Jet A self-serve; Jet A full service (AvFuel); line service; heated hangar; lav; de-ice",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"40bc16b62fa75362\""
+}

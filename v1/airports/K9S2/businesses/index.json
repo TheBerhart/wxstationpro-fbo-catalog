@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K9S2",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Trower Aviation",
+      "phone": "406-487-2725",
+      "website": null,
+      "email": null,
+      "street_address": "60 Airport Rd, Scobey, MT 59263",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Scobey",
+      "state": "MT",
+      "airport_name": "Scobey Airport",
+      "icao": "K9S2",
+      "iata": "9S2",
+      "region": "US",
+      "services": "100LL and Jet A 24 hrs credit card; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-01-01"
+    }
+  ],
+  "etag": "\"9c74265c069a45e8\""
+}

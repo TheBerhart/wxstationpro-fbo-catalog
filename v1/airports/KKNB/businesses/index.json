@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KKNB",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Kanab Municipal Airport",
+      "phone": "(435) 644-2299",
+      "website": "http://kanab.utah.gov/2151/Airport",
+      "email": null,
+      "street_address": "2378 S Highway 89A, Kanab, UT 84741",
+      "hours": "Office 8 a.m.-4 p.m.; self-serve fuel 24 hours",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Kanab",
+      "state": "UT",
+      "airport_name": "Kanab Municipal Airport",
+      "icao": "KKNB",
+      "iata": "KNB",
+      "region": "US",
+      "services": "100LL and Jet A 24-hour self-service; Jet A full service in work hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"ed22b2bb55a36d68\""
+}

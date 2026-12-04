@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTVY",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tooele Valley Airport",
+      "phone": null,
+      "website": "https://slcairport.com/about-the-airport/general-aviation/tooele-valley-airport/",
+      "email": null,
+      "street_address": "4663 N Airport Rd, Erda, UT 84074",
+      "hours": "Self-serve fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Tooele",
+      "state": "UT",
+      "airport_name": "Bolinder Field-Tooele Valley Airport",
+      "icao": "KTVY",
+      "iata": "TVY",
+      "region": "US",
+      "services": "Self-serve 100LL 24 hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"14f0125d2e587dd5\""
+}

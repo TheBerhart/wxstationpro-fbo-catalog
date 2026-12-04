@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLND",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hunt Field Airport",
+      "phone": "(307) 330-3408",
+      "website": "https://www.landerwy.gov/1278/Fuel",
+      "email": null,
+      "street_address": "1520 Rodeo Drive, Lander, WY 82520",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Lander",
+      "state": "WY",
+      "airport_name": "Hunt Field",
+      "icao": "KLND",
+      "iata": "LND",
+      "region": "US",
+      "services": "100LL and Jet A self-serve (24-hour credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"a747bd3911d08236\""
+}

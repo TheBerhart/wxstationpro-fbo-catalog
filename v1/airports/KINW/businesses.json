@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KINW",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wiseman Aviation",
+      "phone": null,
+      "website": "https://flywise.com/",
+      "email": null,
+      "street_address": "701 Airport Rd, Winslow, AZ 86047",
+      "hours": null,
+      "freq": null,
+      "plus_code": "857F27CM+WHR",
+      "city": "Winslow",
+      "state": "AZ",
+      "airport_name": "Winslow-Lindbergh Regional Airport",
+      "icao": "KINW",
+      "iata": "INW",
+      "region": "US",
+      "services": "FBO: aircraft fueling, deicing, lavatory services, cargo handling (100LL and Jet A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"f13cafba141d7842\""
+}

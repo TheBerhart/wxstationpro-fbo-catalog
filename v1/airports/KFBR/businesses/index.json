@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFBR",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fort Bridger Airport",
+      "phone": "(307) 799-5513",
+      "website": "https://uintacountywy.gov/1019/Airports",
+      "email": null,
+      "street_address": "1313 County Road 230, Fort Bridger, WY 82933",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Fort Bridger",
+      "state": "WY",
+      "airport_name": "Fort Bridger Airport",
+      "icao": "KFBR",
+      "iata": "FBR",
+      "region": "US",
+      "services": "100LL self-serve (24-hour credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"504effb2aa994ac1\""
+}

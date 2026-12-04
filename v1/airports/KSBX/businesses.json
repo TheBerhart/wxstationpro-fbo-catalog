@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSBX",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Larson Flying Service",
+      "phone": "406-434-2462",
+      "website": null,
+      "email": null,
+      "street_address": "80 Airport Rd, Shelby, MT 59474",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Shelby",
+      "state": "MT",
+      "airport_name": "Shelby Airport",
+      "icao": "KSBX",
+      "iata": "SBX",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"029de8d67bbf20ee\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KO43",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Yerington Municipal Airport",
+      "phone": "775-463-3511",
+      "website": "https://www.yerington.net/",
+      "email": null,
+      "street_address": "40 Airport Way, Yerington, NV 89447",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Yerington",
+      "state": "NV",
+      "airport_name": "Yerington Municipal Airport",
+      "icao": "KO43",
+      "iata": "O43",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"98b9f1d4edcde6b1\""
+}

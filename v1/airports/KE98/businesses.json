@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KE98",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hooey, LLC",
+      "phone": null,
+      "website": "https://midvalleyairpark.com/about",
+      "email": null,
+      "street_address": "11 East West Drive, Los Lunas, NM 87031",
+      "hours": "24 hours self-service",
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Los Lunas",
+      "state": "NM",
+      "airport_name": "Mid Valley Airpark",
+      "icao": "KE98",
+      "iata": "E98",
+      "region": "US",
+      "services": "100LL self-service 24 hours (shareholder discounts)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"5bcc97ff8fe9073a\""
+}

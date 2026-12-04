@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KE95",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Southwestern Aviation",
+      "phone": null,
+      "website": "https://swernaviation.com/",
+      "email": null,
+      "street_address": "2200 W Aviation Dr, Benson, AZ 85602",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Benson",
+      "state": "AZ",
+      "airport_name": "Benson Municipal Airport",
+      "icao": "KE95",
+      "iata": "E95",
+      "region": "US",
+      "services": "FBO full service per World Fuel (100LL and Jet A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"ed9a3d1e80ed8f4f\""
+}

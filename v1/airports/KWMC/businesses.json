@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KWMC",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Winnemucca Air Service",
+      "phone": "775-623-5091",
+      "website": null,
+      "email": null,
+      "street_address": "7900 Airport Rd, Winnemucca, NV 89445",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Winnemucca",
+      "state": "NV",
+      "airport_name": "Winnemucca Municipal Airport",
+      "icao": "KWMC",
+      "iata": "WMC",
+      "region": "US",
+      "services": "100LL and Jet A (per NASR and World Fuel)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"3e8091def82feb32\""
+}

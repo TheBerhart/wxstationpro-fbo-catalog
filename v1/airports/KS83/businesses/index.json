@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS83",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Shoshone County Airport",
+      "phone": "(208) 786-5381",
+      "website": "https://shoshonecounty.id.gov/airport/",
+      "email": null,
+      "street_address": "926 Airport Rd, Smelterville, ID 83868",
+      "hours": "Fuel 24 hours",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Kellogg",
+      "state": "ID",
+      "airport_name": "Shoshone County Airport",
+      "icao": "KS83",
+      "iata": "S83",
+      "region": "US",
+      "services": "100LL self-service 24 hours; courtesy car; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"73a715ada8b3ef9b\""
+}

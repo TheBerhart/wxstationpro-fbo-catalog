@@ -3,7 +3,7 @@
   "airport_ident": "KRME",
   "updated_at": "2026-09-10T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
+  "generated_at": "2026-12-04T03:34:37.478Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-10"
     }
   ],
-  "etag": "\"cc04b6a184292715\""
+  "etag": "\"a2f0b7e96215ff5b\""
 }

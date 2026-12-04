@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDWX",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Dixon Airport",
+      "phone": "(307) 380-7278",
+      "website": "https://www.carboncountywy.gov/987/Dixon-Airport",
+      "email": null,
+      "street_address": "848 WY Hwy 70, Dixon, WY 82323",
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Dixon",
+      "state": "WY",
+      "airport_name": "Dixon Airport",
+      "icao": "KDWX",
+      "iata": "DWX",
+      "region": "US",
+      "services": "100LL self-serve (automated card system, Visa/Mastercard); AWOS; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"4c37319dfb73ddb8\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRXE",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Rexburg Air Service",
+      "phone": "208-356-9960",
+      "website": null,
+      "email": null,
+      "street_address": "296 North Airport Road, Rexburg, ID 83440",
+      "hours": null,
+      "freq": null,
+      "plus_code": "85MCR5JV+X7X",
+      "city": "Rexburg",
+      "state": "ID",
+      "airport_name": "Rexburg-Madison County Airport",
+      "icao": "KRXE",
+      "iata": "RXE",
+      "region": "US",
+      "services": "FBO: 100LL and Jet A (per ITD and NASR); major A&P; avionics; hangars; charter",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"92b5e56a8738573c\""
+}

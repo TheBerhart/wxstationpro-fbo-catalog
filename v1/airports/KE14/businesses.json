@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KE14",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ohkay Owingeh General Aviation",
+      "phone": "505-692-3345",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Espanola",
+      "state": "NM",
+      "airport_name": "Ohkay Owingeh Airport",
+      "icao": "KE14",
+      "iata": "E14",
+      "region": "US",
+      "services": "100LL and Jet A (prist premixed); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"0210a966b827ca01\""
+}

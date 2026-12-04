@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMLF",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Milford Municipal Airport",
+      "phone": "435-387-2637",
+      "website": "https://milfordcityutah.com/index.php/visitors/airport",
+      "email": null,
+      "street_address": "1341 N Hwy 257, Milford, UT 84751",
+      "hours": "Self-serve fuel 24/7",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Milford",
+      "state": "UT",
+      "airport_name": "Milford Municipal Airport/Ben and Judy Briscoe Field",
+      "icao": "KMLF",
+      "iata": "MLF",
+      "region": "US",
+      "services": "Jet A with Prist and 100LL self-serve 24/7; Phillips 66; hangar rentals; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"16e1681dea62a4fc\""
+}

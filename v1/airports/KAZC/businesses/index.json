@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAZC",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Escalade Air",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1680 South 1600 West, Colorado City, AZ 86021",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Colorado City",
+      "state": "AZ",
+      "airport_name": "Colorado City Municipal Airport",
+      "icao": "KAZC",
+      "iata": "AZC",
+      "region": "US",
+      "services": "FBO full service per World Fuel (100LL and Jet A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"032b8701c6c68c75\""
+}

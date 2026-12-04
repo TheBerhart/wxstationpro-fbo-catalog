@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KE25",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wickenburg Municipal Airport",
+      "phone": "(928) 684-5451 ext. 1564",
+      "website": "https://wickenburgaz.gov/1356/Airport",
+      "email": null,
+      "street_address": "3410 W Wickenburg Way, Wickenburg, AZ 85390",
+      "hours": "Tuesday-Saturday 7:00 a.m.-4:00 p.m.; after-hours fuel sales (928) 232-0397",
+      "freq": null,
+      "plus_code": null,
+      "city": "Wickenburg",
+      "state": "AZ",
+      "airport_name": "Wickenburg Municipal Airport",
+      "icao": "KE25",
+      "iata": "E25",
+      "region": "US",
+      "services": "Self-service fuel station; full-service Jet A; aircraft repair, maintenance and painting by airport tenants",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"a0ee38b7e54cddfa\""
+}

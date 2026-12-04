@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KW43",
+  "updated_at": "2026-10-29T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hulett Municipal Airport",
+      "phone": "307-467-5771",
+      "website": null,
+      "email": null,
+      "street_address": "75 Tower View Dr, Hulett, WY 82720",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Hulett",
+      "state": "WY",
+      "airport_name": "Hulett Municipal Airport",
+      "icao": "KW43",
+      "iata": "W43",
+      "region": "US",
+      "services": "100LL and Jet A self-serve (24-hour credit card); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-10-29"
+    }
+  ],
+  "etag": "\"f038f483825937b2\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1U7",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bear Lake County Airport",
+      "phone": "208-847-1374",
+      "website": "https://www.bearlakecounty.info/airport.html",
+      "email": null,
+      "street_address": "1013 Airport Rd, Montpelier, ID 83254",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Paris",
+      "state": "ID",
+      "airport_name": "Bear Lake County Airport",
+      "icao": "K1U7",
+      "iata": "1U7",
+      "region": "US",
+      "services": "100LL fuel (per NASR and ITD)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"ec361c5ff27418c6\""
+}

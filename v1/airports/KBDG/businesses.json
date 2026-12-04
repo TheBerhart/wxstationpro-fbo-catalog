@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBDG",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Freedom Fuels",
+      "phone": null,
+      "website": "https://www.blanding-ut.gov/blandingairport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Blanding",
+      "state": "UT",
+      "airport_name": "Blanding Municipal Airport",
+      "icao": "KBDG",
+      "iata": "BDG",
+      "region": "US",
+      "services": "Jet A and aviation gasoline seven days a week; courtesy vehicle",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"c3a123425abd0235\""
+}

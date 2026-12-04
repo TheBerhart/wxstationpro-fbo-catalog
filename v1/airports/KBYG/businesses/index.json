@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBYG",
+  "updated_at": "2026-07-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Johnson County Aviation Management",
+      "phone": "(307) 684-9672",
+      "website": "https://www.jcairportwy.com/",
+      "email": null,
+      "street_address": "158 Airport Road, Buffalo, WY 82834",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Buffalo",
+      "state": "WY",
+      "airport_name": "Johnson County Airport",
+      "icao": "KBYG",
+      "iata": "BYG",
+      "region": "US",
+      "services": "100LL self-serve (credit card); Jet A on call",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-07-01"
+    }
+  ],
+  "etag": "\"3e47094348407b6b\""
+}

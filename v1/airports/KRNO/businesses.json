@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KRNO",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
-  "count": 1,
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Atlantic Aviation Reno",
@@ -27,7 +27,29 @@
       "confidence": "high",
       "source": "operator_website",
       "source_updated_at": "2026-10-20"
+    },
+    {
+      "name": "Stellar Aviation of Reno Tahoe",
+      "phone": null,
+      "website": "https://stellaraviationgroup.com/",
+      "email": null,
+      "street_address": "485 S Rock Blvd, Reno, NV 89502",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Reno",
+      "state": "NV",
+      "airport_name": "Reno-Tahoe International Airport",
+      "icao": "KRNO",
+      "iata": "RNO",
+      "region": "US",
+      "services": "Jet A (per World Fuel)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"b4ff5fc5f7f02700\""
+  "etag": "\"ec2b51b4f4ba109e\""
 }

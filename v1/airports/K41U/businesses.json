@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K41U",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sanpete County Regional Airport",
+      "phone": "435-835-2401",
+      "website": "https://www.sanpetecountyutah.gov/293/Regional-Airport",
+      "email": null,
+      "street_address": "1130 East Airport Road, Ephraim, UT 84627",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Manti",
+      "state": "UT",
+      "airport_name": "Sanpete County Regional Airport",
+      "icao": "K41U",
+      "iata": "41U",
+      "region": "US",
+      "services": "Self-serve Jet A and 100LL; pilot lounge; crew car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"1c3b1cb2dee81cd1\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAOC",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Arco-Butte County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Arco",
+      "state": "ID",
+      "airport_name": "Arco-Butte County Airport",
+      "icao": "KAOC",
+      "iata": "AOC",
+      "region": "US",
+      "services": "100LL fuel when attended",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"939549a077f3621d\""
+}

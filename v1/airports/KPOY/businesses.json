@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPOY",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Powell Municipal Airport",
+      "phone": "307-754-5234",
+      "website": null,
+      "email": null,
+      "street_address": "22 Road 9, Powell, WY 82435",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Powell",
+      "state": "WY",
+      "airport_name": "Powell Municipal Airport",
+      "icao": "KPOY",
+      "iata": "POY",
+      "region": "US",
+      "services": "100LL and Jet A self-serve (24-hour credit card lock); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"ff5940611c58a169\""
+}

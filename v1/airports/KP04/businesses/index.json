@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KP04",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bisbee Municipal Airport",
+      "phone": "520-432-6000",
+      "website": "https://www.bisbeeaz.gov/2165/Airport",
+      "email": null,
+      "street_address": "2375 S Arizona St, Bisbee, AZ 85603",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Bisbee",
+      "state": "AZ",
+      "airport_name": "Bisbee Municipal Airport",
+      "icao": "KP04",
+      "iata": "P04",
+      "region": "US",
+      "services": "Airport-run aviation fuel sales (100LL per FAA NASR); hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"e5a6599e59601822\""
+}

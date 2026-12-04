@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRWL",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Classic Aviation",
+      "phone": "307-324-2361",
+      "website": null,
+      "email": null,
+      "street_address": "1300 Airport Rd, Rawlins, WY 82301",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Rawlins",
+      "state": "WY",
+      "airport_name": "Rawlins Municipal Airport/Harvey Field",
+      "icao": "KRWL",
+      "iata": "RWL",
+      "region": "US",
+      "services": "100LL and Jet A (Prist included), full service; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"fde2622c663567e9\""
+}

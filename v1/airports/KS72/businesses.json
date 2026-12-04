@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS72",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jack A. Buell Airport",
+      "phone": null,
+      "website": "https://s72.org/info/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "St Maries",
+      "state": "ID",
+      "airport_name": "Jack A. Buell Airport",
+      "icao": "KS72",
+      "iata": "S72",
+      "region": "US",
+      "services": "100LL; pilot lounge; courtesy cars; tie-down anchors; Wi-Fi",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"f3f716405c111ea5\""
+}

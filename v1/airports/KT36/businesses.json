@@ -3,7 +3,7 @@
   "airport_ident": "KT36",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
+  "generated_at": "2026-12-04T03:34:37.478Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"5c5f9d0cc57b1f9e\""
+  "etag": "\"9c1d4f1d83eaabad\""
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCII",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Scapegoat Aviation",
+      "phone": "303-881-8809",
+      "website": "https://scapegoataviation.com/jet-fuel",
+      "email": null,
+      "street_address": null,
+      "hours": "24-hour Jet A call-out",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Choteau",
+      "state": "MT",
+      "airport_name": "Choteau Airport",
+      "icao": "KCII",
+      "iata": "CII",
+      "region": "US",
+      "services": "Jet A call-out refueling by truck (24-hour, Avfuel); courtesy car; hangar and ramp rental",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"d55d50551d001119\""
+}

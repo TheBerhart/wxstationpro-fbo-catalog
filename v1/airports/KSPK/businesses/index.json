@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSPK",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Utah Aviation Services",
+      "phone": "801-798-9888",
+      "website": "https://utahaviation.com/",
+      "email": null,
+      "street_address": "2050 N 300 W, Spanish Fork, UT 84660",
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Spanish Fork",
+      "state": "UT",
+      "airport_name": "Spanish Fork Municipal/Woodhouse Field",
+      "icao": "KSPK",
+      "iata": "SPK",
+      "region": "US",
+      "services": "Self-service 100LL; full-service Jet A (Prist available); Phillips 66; transient tie-downs; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"0a988f64867c4fe1\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSOW",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Show Low Regional Airport",
+      "phone": "928-532-4190",
+      "website": "https://www.showlowaz.gov/page/airport",
+      "email": null,
+      "street_address": "3150 Airport Loop Rd, Show Low, AZ 85901",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": "856F7X7V+H27",
+      "city": "Show Low",
+      "state": "AZ",
+      "airport_name": "Show Low Regional Airport",
+      "icao": "KSOW",
+      "iata": "SOW",
+      "region": "US",
+      "services": "Airport-run aviation fuel (100LL and Jet A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"43b2c74a225668ae\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KF37",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Carrizozo Municipal Airport",
+      "phone": "(575) 648-1118",
+      "website": "https://www.carrizozonm.us/airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Carrizozo",
+      "state": "NM",
+      "airport_name": "Carrizozo Municipal Airport",
+      "icao": "KF37",
+      "iata": "F37",
+      "region": "US",
+      "services": "Fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"cab972aa1690e98c\""
+}

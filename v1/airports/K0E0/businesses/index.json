@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0E0",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "K0E0 Fuel LLC",
+      "phone": "505-677-1122",
+      "website": "https://www.moriartynm.gov/city-venues/moriarty-airport",
+      "email": null,
+      "street_address": "50 George Applebay Way, Moriarty, NM 87035",
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Moriarty",
+      "state": "NM",
+      "airport_name": "Moriarty Municipal Airport",
+      "icao": "K0E0",
+      "iata": "0E0",
+      "region": "US",
+      "services": "100LL and Jet A; Phillips 66 (prist premixed)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"8920d76621614f6a\""
+}

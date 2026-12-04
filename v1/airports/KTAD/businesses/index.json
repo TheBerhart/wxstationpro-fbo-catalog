@@ -3,7 +3,7 @@
   "airport_ident": "KTAD",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
+  "generated_at": "2026-12-04T03:34:37.478Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"8b5f013e58b7fa1a\""
+  "etag": "\"3b31968e2ee88948\""
 }

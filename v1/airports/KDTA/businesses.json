@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDTA",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Delta Municipal Airport",
+      "phone": "(435) 864-2759",
+      "website": "https://www.delta.utah.gov/facilities/page/delta-municipal-airport",
+      "email": null,
+      "street_address": "2500 US-6, Delta, UT 84624",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Delta",
+      "state": "UT",
+      "airport_name": "Delta Municipal Airport",
+      "icao": "KDTA",
+      "iata": "DTA",
+      "region": "US",
+      "services": "100LL and Jet A fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"31335471a76d6bbc\""
+}

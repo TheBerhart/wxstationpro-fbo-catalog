@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRED",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Red Aviation Fuel",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Red Lodge",
+      "state": "MT",
+      "airport_name": "Red Lodge Airport",
+      "icao": "KRED",
+      "iata": "RED",
+      "region": "US",
+      "services": "100LL 24 hrs credit card self-serve",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"85508772db1183bd\""
+}

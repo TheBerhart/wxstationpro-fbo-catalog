@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K32S",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Stevensville Municipal Airport",
+      "phone": null,
+      "website": "https://www.townofstevensville.com/airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24 hours",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Stevensville",
+      "state": "MT",
+      "airport_name": "Stevensville Municipal Airport",
+      "icao": "K32S",
+      "iata": "32S",
+      "region": "US",
+      "services": "100LL self-serve 24 hrs, major credit cards",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"1981176ed4ca848e\""
+}

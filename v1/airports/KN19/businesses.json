@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KN19",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Aztec Municipal Airport",
+      "phone": "(505) 334-7606",
+      "website": "https://www.aztecnm.gov/airport/",
+      "email": null,
+      "street_address": null,
+      "hours": "24 hours",
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Aztec",
+      "state": "NM",
+      "airport_name": "Aztec Municipal Airport",
+      "icao": "KN19",
+      "iata": "N19",
+      "region": "US",
+      "services": "100LL self-serve, credit card activated; tie-downs; pilot lounge; courtesy cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"438a9fb391ad271c\""
+}

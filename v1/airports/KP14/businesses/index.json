@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KP14",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Holbrook Municipal Airport",
+      "phone": "928-241-2438",
+      "website": "https://holbrookaz.gov/departments/airport/",
+      "email": null,
+      "street_address": "300 Airport Road, Holbrook, AZ 86025",
+      "hours": "Fuel 24 hours (self-service)",
+      "freq": null,
+      "plus_code": "856FWVM5+X4H",
+      "city": "Holbrook",
+      "state": "AZ",
+      "airport_name": "Holbrook Municipal Airport",
+      "icao": "KP14",
+      "iata": "P14",
+      "region": "US",
+      "services": "24-hour self-service 100LL avgas; pilots lounge; free internet; AWOS",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"9116589b5ec9de39\""
+}

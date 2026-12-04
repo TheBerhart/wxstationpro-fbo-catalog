@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K74V",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Roosevelt Municipal Airport",
+      "phone": "435-722-4741",
+      "website": "http://www.rooseveltcity.gov/164/Airport",
+      "email": null,
+      "street_address": "1707 South 3000 West, Roosevelt, UT 84066",
+      "hours": "Self-serve fuel 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Roosevelt",
+      "state": "UT",
+      "airport_name": "Roosevelt Municipal Airport",
+      "icao": "K74V",
+      "iata": "74V",
+      "region": "US",
+      "services": "100LL and Jet A with Prist (over-wing and single point) self-serve 24/7 by credit card",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"389fd121ec972c7e\""
+}

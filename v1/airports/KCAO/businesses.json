@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCAO",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Clayton Municipal Airpark",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Clayton",
+      "state": "NM",
+      "airport_name": "Clayton Municipal Airpark",
+      "icao": "KCAO",
+      "iata": "CAO",
+      "region": "US",
+      "services": "100LL and Jet A (per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"d4749ab20878cb88\""
+}

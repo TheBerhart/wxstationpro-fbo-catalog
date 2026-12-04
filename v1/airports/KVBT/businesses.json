@@ -3,7 +3,7 @@
   "airport_ident": "KVBT",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
+  "generated_at": "2026-12-04T03:34:37.478Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"83620e3316b4dbf3\""
+  "etag": "\"3a77a17120d0937e\""
 }

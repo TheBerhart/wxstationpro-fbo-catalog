@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS75",
+  "updated_at": "2026-05-05T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Payette Municipal Airport",
+      "phone": null,
+      "website": "https://cityofpayette.com/airport",
+      "email": null,
+      "street_address": "2221 Airport Rd, Payette, ID 83661",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Payette",
+      "state": "ID",
+      "airport_name": "Payette Municipal Airport",
+      "icao": "KS75",
+      "iata": "S75",
+      "region": "US",
+      "services": "100LL and 91-octane ethanol-free MOGAS self-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-05-05"
+    }
+  ],
+  "etag": "\"a73fe78ee0f12c28\""
+}

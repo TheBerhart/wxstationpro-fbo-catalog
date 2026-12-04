@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS73",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Kamiah Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Kamiah",
+      "state": "ID",
+      "airport_name": "Kamiah Municipal Airport",
+      "icao": "KS73",
+      "iata": "S73",
+      "region": "US",
+      "services": "100LL fuel (fuel truck per ITD)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"f1119a78a610407f\""
+}

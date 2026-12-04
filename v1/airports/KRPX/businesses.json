@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRPX",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Roundup Airport",
+      "phone": "406-323-1662",
+      "website": null,
+      "email": null,
+      "street_address": "15596 US Hwy 12 W, Roundup, MT 59072",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Roundup",
+      "state": "MT",
+      "airport_name": "Roundup Airport",
+      "icao": "KRPX",
+      "iata": "RPX",
+      "region": "US",
+      "services": "100LL and Jet A self-service credit card; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"3d9b3e92193096f4\""
+}

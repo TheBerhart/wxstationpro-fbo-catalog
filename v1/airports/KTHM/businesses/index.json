@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTHM",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Thompson Falls Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Thompson Falls",
+      "state": "MT",
+      "airport_name": "Thompson Falls Airport",
+      "icao": "KTHM",
+      "iata": "THM",
+      "region": "US",
+      "services": "100LL 24 hrs, credit card",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-01-01"
+    }
+  ],
+  "etag": "\"fab976e569d0ae7d\""
+}

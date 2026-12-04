@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGNT",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Grants-Milan Municipal Airport",
+      "phone": "505-287-4700",
+      "website": "https://www.grantsnm.gov/Departments/Airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-service 24/7; full service 8-5 weekdays, 9-1 weekends",
+      "freq": null,
+      "plus_code": null,
+      "city": "Grants",
+      "state": "NM",
+      "airport_name": "Grants-Milan Municipal Airport",
+      "icao": "KGNT",
+      "iata": "GNT",
+      "region": "US",
+      "services": "100LL and Jet A self-service 24/7; full-service Jet A (single point and over-wing); courtesy car; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"e95570f81a60d280\""
+}

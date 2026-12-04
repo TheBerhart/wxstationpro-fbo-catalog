@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEKS",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ascension",
+      "phone": "(406) 682-7502",
+      "website": "https://ascensionfbo.com/location/ennis/",
+      "email": "eks@ascensionfbo.com",
+      "street_address": "35 Runway Rd, Ennis, MT 59729",
+      "hours": "8:00 AM-5:00 PM",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Ennis",
+      "state": "MT",
+      "airport_name": "Ennis-Big Sky Airport",
+      "icao": "KEKS",
+      "iata": "EKS",
+      "region": "US",
+      "services": "Aircraft fuel; aircraft handling; hangar (up to Gulfstream IV); rental cars; crew car; catering; maintenance; Type I de-ice; GPU",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"60da6778d6161c46\""
+}

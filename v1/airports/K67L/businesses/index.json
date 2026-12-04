@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K67L",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mesquite Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1200 N Kitty Hawk Dr, Mesquite, NV 89024",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Mesquite",
+      "state": "NV",
+      "airport_name": "Mesquite Airport",
+      "icao": "K67L",
+      "iata": "67L",
+      "region": "US",
+      "services": "100LL self-serve (credit card, per NASR); Jet A (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"fdf5c764fb093702\""
+}

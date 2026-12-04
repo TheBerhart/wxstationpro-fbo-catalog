@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KP08",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Coolidge Aviation",
+      "phone": null,
+      "website": "https://www.coolidgeaz.com/airport",
+      "email": null,
+      "street_address": "6300 N. Coolidge Airport Road, Coolidge, AZ 85128",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Coolidge",
+      "state": "AZ",
+      "airport_name": "Coolidge Municipal Airport",
+      "icao": "KP08",
+      "iata": "P08",
+      "region": "US",
+      "services": "FBO full service per World Fuel (100LL and Jet A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"03f736728bdafd7a\""
+}

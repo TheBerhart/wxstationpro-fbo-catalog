@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHTH",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hawthorne Industrial Airport",
+      "phone": null,
+      "website": "https://www.mineralcountynv.us/departments/public_works/hawthorne_airport.php",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Hawthorne",
+      "state": "NV",
+      "airport_name": "Hawthorne Industrial Airport",
+      "icao": "KHTH",
+      "iata": "HTH",
+      "region": "US",
+      "services": "100LL; Jet A with prist (unmanned airport)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"3b5f7ab524728b87\""
+}

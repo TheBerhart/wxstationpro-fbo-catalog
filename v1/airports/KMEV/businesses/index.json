@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMEV",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hutt Aviation",
+      "phone": "(775) 782-8277",
+      "website": "https://huttaviation.net/",
+      "email": "info@huttaviation.net",
+      "street_address": "1151 Airport Rd, Minden, NV 89423",
+      "hours": "24 hours on request",
+      "freq": null,
+      "plus_code": "85C2X6XV+V55",
+      "city": "Minden",
+      "state": "NV",
+      "airport_name": "Minden-Tahoe Airport",
+      "icao": "KMEV",
+      "iata": "MEV",
+      "region": "US",
+      "services": "Jet A and 100LL (Shell, contract fuel); 24-hour availability on request; quick turn; concierge; heated hangars; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"09dff572bf2785cd\""
+}

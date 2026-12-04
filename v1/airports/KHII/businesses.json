@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KHII",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
-  "count": 1,
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 2,
   "businesses": [
+    {
+      "name": "Desert Skies Executive Air",
+      "phone": null,
+      "website": "https://desertskiesexecutiveair.com/",
+      "email": null,
+      "street_address": "5600 N Hwy 95, Lake Havasu City, AZ 86404",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Lake Havasu City",
+      "state": "AZ",
+      "airport_name": "Lake Havasu City Airport",
+      "icao": "KHII",
+      "iata": "HII",
+      "region": "US",
+      "services": "FBO full service per World Fuel (100LL and Jet A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    },
     {
       "name": "Velocity FBO Network",
       "phone": "(928) 764-1999",
@@ -29,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"4f9de7b68f1de878\""
+  "etag": "\"f862b62bec948547\""
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHRF",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ascension",
+      "phone": "(406) 361-2180",
+      "website": "https://ascensionfbo.com/location/hamilton/",
+      "email": "hrf@ascensionfbo.com",
+      "street_address": "528 Airport Rd, Hamilton, MT 59840",
+      "hours": "7:00 AM-6:00 PM",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Hamilton",
+      "state": "MT",
+      "airport_name": "Ravalli County Airport",
+      "icao": "KHRF",
+      "iata": "HRF",
+      "region": "US",
+      "services": "Fueling; lounge; crew car; rental cars; conference room; maintenance; flight training; hangar; Type I and IV de-icing",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"316f7380cb64af52\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLLJ",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Middle Fork Aviation",
+      "phone": "208-879-4404",
+      "website": "https://middleforkair.com/",
+      "email": null,
+      "street_address": "110 Airport Road, Challis, ID 83226",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Challis",
+      "state": "ID",
+      "airport_name": "Challis Airport",
+      "icao": "KLLJ",
+      "iata": "LLJ",
+      "region": "US",
+      "services": "FBO: 100LL and Jet A (24/7 credit card per ITD); major A&P repairs; hangars; charter; instruction; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"392b594d11b0f1e8\""
+}

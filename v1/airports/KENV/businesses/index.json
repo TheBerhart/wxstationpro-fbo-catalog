@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KENV",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wendover Airport",
+      "phone": "(435) 843-3360",
+      "website": "https://www.tooeleco.gov/departments/administration/wendover_airport.php",
+      "email": null,
+      "street_address": "345 Airport Apron, Wendover, UT 84083",
+      "hours": "8:00 AM - 6:30 PM daily; after-hours call-out (435) 240-0000",
+      "freq": null,
+      "plus_code": null,
+      "city": "Wendover",
+      "state": "UT",
+      "airport_name": "Wendover Airport",
+      "icao": "KENV",
+      "iata": "ENV",
+      "region": "US",
+      "services": "FBO per World Fuel listing; NASR lists 100 and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"83759a126d891821\""
+}

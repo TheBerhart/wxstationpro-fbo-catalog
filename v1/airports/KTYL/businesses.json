@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTYL",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ray's Aircraft Services",
+      "phone": "928-606-9779",
+      "website": "https://www.tayloraz.org/airport/",
+      "email": null,
+      "street_address": "1020 Airport Rd, Taylor, AZ 85939",
+      "hours": "Airport 8 am-5 pm, 7 days",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Taylor",
+      "state": "AZ",
+      "airport_name": "Taylor Municipal Airport",
+      "icao": "KTYL",
+      "iata": "TYL",
+      "region": "US",
+      "services": "100LL avgas (Town of Taylor airport page); courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"86855320e4921ec3\""
+}

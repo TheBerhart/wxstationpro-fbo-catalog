@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM75",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hitch Aviation",
+      "phone": "406-654-1143",
+      "website": null,
+      "email": null,
+      "street_address": "345 Airport Rd, Malta, MT 59538",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Malta",
+      "state": "MT",
+      "airport_name": "Malta Airport",
+      "icao": "KM75",
+      "iata": "M75",
+      "region": "US",
+      "services": "100LL and Jet A (premix only), 24 hrs; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"4aae992a08124e22\""
+}

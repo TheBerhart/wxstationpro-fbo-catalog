@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGNG",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "High Range Aviation",
+      "phone": "208-934-5934",
+      "website": "https://highrangeav.com/",
+      "email": null,
+      "street_address": "1945 Airport Rd, Gooding, ID 83330",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Gooding",
+      "state": "ID",
+      "airport_name": "Gooding Municipal Airport",
+      "icao": "KGNG",
+      "iata": "GNG",
+      "region": "US",
+      "services": "FBO: Phillips 66 100LL and Jet A; aircraft maintenance; hangar services",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"37aac1ef7e5ac85c\""
+}

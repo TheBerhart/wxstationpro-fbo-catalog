@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KU02",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "McCarley Field Airport",
+      "phone": "208-709-9719",
+      "website": "https://www.cityofblackfoot.org/150/McCarley-Field-Airport",
+      "email": null,
+      "street_address": "1311 Airport Rd, Blackfoot, ID 83221",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Blackfoot",
+      "state": "ID",
+      "airport_name": "McCarley Field Airport",
+      "icao": "KU02",
+      "iata": "U02",
+      "region": "US",
+      "services": "Aviation fuel (100LL per NASR; ITD lists 100LL and Jet A); tie-downs; flight training; passenger terminal and lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"275ac4fde129a3b5\""
+}

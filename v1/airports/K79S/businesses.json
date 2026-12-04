@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K79S",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fort Benton Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Fort Benton",
+      "state": "MT",
+      "airport_name": "Fort Benton Airport",
+      "icao": "K79S",
+      "iata": "79S",
+      "region": "US",
+      "services": "100LL self serve 24 hrs, credit card (fuel not always available; check with manager)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-01-01"
+    }
+  ],
+  "etag": "\"4d7c1bbfde37fdf2\""
+}

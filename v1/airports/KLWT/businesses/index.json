@@ -3,8 +3,8 @@
   "airport_ident": "KLWT",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
-  "count": 1,
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Lewistown Municipal Airport - LWT",
@@ -27,7 +27,29 @@
       "confidence": "high",
       "source": "airport_website",
       "source_updated_at": "2026-10-02"
+    },
+    {
+      "name": "Skyline Aviation",
+      "phone": "406-538-8150",
+      "website": "https://skylineav.com/",
+      "email": null,
+      "street_address": "410 Skyline Dr, Lewistown, MT 59457",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Lewistown",
+      "state": "MT",
+      "airport_name": "Lewistown Municipal Airport",
+      "icao": "KLWT",
+      "iata": "LWT",
+      "region": "US",
+      "services": "100LL (24 hrs credit card) and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-01-01"
     }
   ],
-  "etag": "\"1cb6573292362e36\""
+  "etag": "\"88fc25cd8a80720f\""
 }

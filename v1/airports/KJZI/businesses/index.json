@@ -3,7 +3,7 @@
   "airport_ident": "KJZI",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
+  "generated_at": "2026-12-04T03:34:37.478Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"153e8c9397e2f8a5\""
+  "etag": "\"4897a0bd8b47a341\""
 }

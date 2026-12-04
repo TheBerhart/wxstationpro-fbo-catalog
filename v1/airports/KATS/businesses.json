@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KATS",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Artesia Municipal Airport",
+      "phone": "575-748-3206",
+      "website": "https://www.artesianm.gov/110/Airport",
+      "email": null,
+      "street_address": "702 Airport Road, Artesia, NM 88210",
+      "hours": "Daily 7:00 AM - 5:00 PM Mountain (closed major holidays)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Artesia",
+      "state": "NM",
+      "airport_name": "Artesia Municipal Airport",
+      "icao": "KATS",
+      "iata": "ATS",
+      "region": "US",
+      "services": "100LL and Jet A (single-point); Phillips 66; after-hours by prior arrangement",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"0761ec53c26c5613\""
+}

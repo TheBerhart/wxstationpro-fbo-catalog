@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDUB",
+  "updated_at": "2026-07-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Dubois Municipal Airport",
+      "phone": "(307) 455-2100",
+      "website": null,
+      "email": null,
+      "street_address": "100 Airport Road, Dubois, WY 82513",
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Dubois",
+      "state": "WY",
+      "airport_name": "Dubois Municipal Airport",
+      "icao": "KDUB",
+      "iata": "DUB",
+      "region": "US",
+      "services": "100LL and Jet A self-serve (24-hour credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-07-01"
+    }
+  ],
+  "etag": "\"e1b54b5adce3ff4e\""
+}

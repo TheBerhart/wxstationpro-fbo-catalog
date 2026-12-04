@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KU69",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Duchesne Municipal Airport",
+      "phone": "(435) 738-2464",
+      "website": "https://duchesnecityut.gov/airport-2/",
+      "email": null,
+      "street_address": "20900 W 7400 S, Duchesne, UT 84021",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Duchesne",
+      "state": "UT",
+      "airport_name": "Duchesne Municipal Airport",
+      "icao": "KU69",
+      "iata": "U69",
+      "region": "US",
+      "services": "Fuel available (call City Office); free overnight tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"f389e2578b6bbbca\""
+}

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KSGU",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
-  "count": 1,
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Million Air St George",
@@ -27,7 +27,29 @@
       "confidence": "high",
       "source": "operator_website",
       "source_updated_at": "2026-10-20"
+    },
+    {
+      "name": "Sandstone Aviation",
+      "phone": "(435) 674-1000",
+      "website": "https://sandstoneaviation.com/",
+      "email": null,
+      "street_address": "4848 South Globemaster Way, St. George, UT 84790",
+      "hours": "Daily 7:00 AM - 8:00 PM",
+      "freq": null,
+      "plus_code": null,
+      "city": "St. George",
+      "state": "UT",
+      "airport_name": "St. George Regional Airport",
+      "icao": "KSGU",
+      "iata": "SGU",
+      "region": "US",
+      "services": "AVGAS, Jet A and Jet A with Prist; maintenance coordination; passenger lounge; rental cars; catering",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"66b0d7fe1f1d1018\""
+  "etag": "\"58592f6f8121254e\""
 }

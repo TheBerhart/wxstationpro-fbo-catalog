@@ -3,7 +3,7 @@
   "airport_ident": "KIJD",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
+  "generated_at": "2026-12-04T03:34:37.478Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"e78e8a4a2ec6c7f2\""
+  "etag": "\"3f638ef9d88d5d47\""
 }

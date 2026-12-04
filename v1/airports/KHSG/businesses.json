@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHSG",
+  "updated_at": "2026-07-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hot Springs County Airport",
+      "phone": "(307) 867-2027",
+      "website": null,
+      "email": null,
+      "street_address": "1080 Manning Road, Thermopolis, WY 82443",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Thermopolis",
+      "state": "WY",
+      "airport_name": "Hot Springs County Airport",
+      "icao": "KHSG",
+      "iata": "HSG",
+      "region": "US",
+      "services": "100LL and Jet A; self-serve credit card; full service on request",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-07-01"
+    }
+  ],
+  "etag": "\"cfd56bc5009288bb\""
+}

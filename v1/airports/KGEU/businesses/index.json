@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGEU",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Glendale Aero Services",
+      "phone": "623-877-3333",
+      "website": "https://gas-az.com/",
+      "email": "info@gas-az.com",
+      "street_address": "6841 N. Glen Harbor Blvd, Glendale, AZ 85307",
+      "hours": null,
+      "freq": "122.95",
+      "plus_code": null,
+      "city": "Glendale",
+      "state": "AZ",
+      "airport_name": "Glendale Regional Airport",
+      "icao": "KGEU",
+      "iata": "GEU",
+      "region": "US",
+      "services": "Jet A and 100LL full-service; 100LL self-serve; FBO and ground services",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"7576388380415529\""
+}

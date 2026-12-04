@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDLN",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Dillon Flying Service",
+      "phone": "406-683-5242",
+      "website": "https://dillonflyingservice.com/",
+      "email": null,
+      "street_address": "2400 Airport Rd, Dillon, MT 59725",
+      "hours": "8 am-5 pm",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Dillon",
+      "state": "MT",
+      "airport_name": "Dillon Airport",
+      "icao": "KDLN",
+      "iata": "DLN",
+      "region": "US",
+      "services": "Jet A and 100LL full service; Phillips 66; hangar space; courtesy crew car; GPU; de-icing; rental cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"37467612a5e53298\""
+}

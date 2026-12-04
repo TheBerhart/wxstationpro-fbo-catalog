@@ -3,7 +3,7 @@
   "airport_ident": "KCGS",
   "updated_at": "2024-12-27T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
+  "generated_at": "2026-12-04T03:34:37.478Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2024-12-27"
     }
   ],
-  "etag": "\"c28560950b05d87d\""
+  "etag": "\"f47b7a16cedbfe4d\""
 }

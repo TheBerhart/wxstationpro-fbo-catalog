@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KU78",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Allen H. Tigert Airport",
+      "phone": "208-547-2600",
+      "website": "https://www.sodaspringsid.com/visitors/airports.php",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Soda Springs",
+      "state": "ID",
+      "airport_name": "Allen H. Tigert Airport",
+      "icao": "KU78",
+      "iata": "U78",
+      "region": "US",
+      "services": "100LL (per NASR and ITD); courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"b918b40263adec66\""
+}

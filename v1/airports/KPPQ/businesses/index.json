@@ -3,7 +3,7 @@
   "airport_ident": "KPPQ",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
+  "generated_at": "2026-12-04T03:34:37.478Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"0c0ddd019dddf967\""
+  "etag": "\"5680111e72e5b6a2\""
 }

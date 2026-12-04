@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDIJ",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Teton Aviation Center",
+      "phone": "208-354-3100",
+      "website": "https://tetonaviation.com/fbo-services",
+      "email": null,
+      "street_address": "253 Warbird Lane, Driggs, ID 83422",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Driggs",
+      "state": "ID",
+      "airport_name": "Driggs-Reed Memorial Airport",
+      "icao": "KDIJ",
+      "iata": "DIJ",
+      "region": "US",
+      "services": "FBO: Avfuel 100LL and Jet A (including AvFuel contract fuel); line service; tie-downs; hangar rental; maintenance; after-hours callout",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"576de4f3696a4516\""
+}

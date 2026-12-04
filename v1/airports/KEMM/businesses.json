@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEMM",
+  "updated_at": "2026-07-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Kemmerer Municipal Airport",
+      "phone": "(307) 727-7856",
+      "website": null,
+      "email": null,
+      "street_address": "220 WY Hwy 233, Kemmerer, WY 83101",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Kemmerer",
+      "state": "WY",
+      "airport_name": "Kemmerer Municipal Airport",
+      "icao": "KEMM",
+      "iata": "EMM",
+      "region": "US",
+      "services": "100LL and Jet A self-serve (24-hour credit card reader in pilot lounge)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-07-01"
+    }
+  ],
+  "etag": "\"4fa941189edec204\""
+}

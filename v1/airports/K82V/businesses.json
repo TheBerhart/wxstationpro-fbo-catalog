@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K82V",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pine Bluffs Municipal Airport",
+      "phone": "(307) 245-3746",
+      "website": "https://pinebluffswy.gov/pine-bluffs-airport",
+      "email": null,
+      "street_address": "6060 County Road 211, Pine Bluffs, WY 82082",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Pine Bluffs",
+      "state": "WY",
+      "airport_name": "Pine Bluffs Municipal Airport",
+      "icao": "K82V",
+      "iata": "82V",
+      "region": "US",
+      "services": "100LL self-serve (24-hour credit card); courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"f3f67d3357db6d50\""
+}

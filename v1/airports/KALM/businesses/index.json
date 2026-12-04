@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KALM",
-  "updated_at": "2026-10-02T00:00:00Z",
+  "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
-  "count": 1,
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Alamogordo-White Sands Regional Airport",
@@ -27,7 +27,29 @@
       "confidence": "high",
       "source": "airport_website",
       "source_updated_at": "2026-10-02"
+    },
+    {
+      "name": "Exile Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "3500 Airport Road, Alamogordo, NM 88310",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Alamogordo",
+      "state": "NM",
+      "airport_name": "Alamogordo-White Sands Regional Airport",
+      "icao": "KALM",
+      "iata": "ALM",
+      "region": "US",
+      "services": "FBO; Jet A with FSII; 100LL (per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"80f0fe8391305621\""
+  "etag": "\"38d9b783b24863ff\""
 }

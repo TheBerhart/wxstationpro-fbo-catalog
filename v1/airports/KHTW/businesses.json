@@ -3,7 +3,7 @@
   "airport_ident": "KHTW",
   "updated_at": "2026-06-09T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
+  "generated_at": "2026-12-04T03:34:37.478Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-06-09"
     }
   ],
-  "etag": "\"7d4260399bf94179\""
+  "etag": "\"0ea33c5b9291da94\""
 }

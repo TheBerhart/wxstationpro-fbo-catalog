@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFOM",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fillmore Municipal Airport",
+      "phone": "(435) 743-5233",
+      "website": "https://fillmoreutah.gov/pages/airport",
+      "email": null,
+      "street_address": "1120 West 200 South, Fillmore, UT 84631",
+      "hours": "Self-serve fuel 24/7",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Fillmore",
+      "state": "UT",
+      "airport_name": "Fillmore Municipal Airport",
+      "icao": "KFOM",
+      "iata": "FOM",
+      "region": "US",
+      "services": "24/7 self-service fuel; pilot lounge; courtesy car; tie-downs; hangar",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"d5dacd7a8b7d4537\""
+}

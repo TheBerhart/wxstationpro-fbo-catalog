@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K38S",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "TC Aviation",
+      "phone": "406-490-3071",
+      "website": null,
+      "email": null,
+      "street_address": "791 Eastside Rd, Deer Lodge, MT 59722",
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Deer Lodge",
+      "state": "MT",
+      "airport_name": "Deer Lodge-City-County Airport",
+      "icao": "K38S",
+      "iata": "38S",
+      "region": "US",
+      "services": "100LL (24-hour credit card); Jet A full service (call ahead); Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"c9fff78c56638b13\""
+}

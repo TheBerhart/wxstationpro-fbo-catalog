@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K00F",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Broadus Airport",
+      "phone": "406-436-2333",
+      "website": "https://prco.mt.gov/Airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24 hours by credit card",
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Broadus",
+      "state": "MT",
+      "airport_name": "Broadus Airport",
+      "icao": "K00F",
+      "iata": "00F",
+      "region": "US",
+      "services": "100LL and Jet A self-serve (Visa/Mastercard); courtesy car; unmanned",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"4599366a28420be7\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBXK",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Buckeye Municipal Airport",
+      "phone": "623-349-6880",
+      "website": "https://www.buckeyeaz.gov/residents/buckeye-municipal-airport",
+      "email": null,
+      "street_address": "3000 S. Palo Verde Rd, Buckeye, AZ 85326",
+      "hours": null,
+      "freq": "122.975",
+      "plus_code": "8559C898+XPX",
+      "city": "Buckeye",
+      "state": "AZ",
+      "airport_name": "Buckeye Municipal Airport",
+      "icao": "KBXK",
+      "iata": "BXK",
+      "region": "US",
+      "services": "100LL self-serve; Jet A full service; 24-hour pilot lounge; aircraft maintenance on field",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"3b31713fc050b794\""
+}

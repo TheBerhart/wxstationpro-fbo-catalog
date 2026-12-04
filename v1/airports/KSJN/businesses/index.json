@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSJN",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "St. Johns Industrial Air Park",
+      "phone": "928-337-4254",
+      "website": "https://azdot.gov/airports/st-johns-industrial-airpark",
+      "email": null,
+      "street_address": "950 Airport St, St Johns, AZ 85936",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "St. Johns",
+      "state": "AZ",
+      "airport_name": "St. Johns Industrial Air Park",
+      "icao": "KSJN",
+      "iata": "SJN",
+      "region": "US",
+      "services": "Airport-run aviation fuel (100LL and Jet A+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"b29832a5539436ae\""
+}

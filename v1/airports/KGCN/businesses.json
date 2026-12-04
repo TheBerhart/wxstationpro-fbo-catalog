@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGCN",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Grand Canyon Airlines",
+      "phone": "928-638-7117",
+      "website": "https://azdot.gov/about/grand-canyon-airport/additional-information-grand-canyon-airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.95",
+      "plus_code": null,
+      "city": "Grand Canyon",
+      "state": "AZ",
+      "airport_name": "Grand Canyon National Park Airport",
+      "icao": "KGCN",
+      "iata": "GCN",
+      "region": "US",
+      "services": "Aviation fuel service by phone (Jet A per World Fuel; 100LL and Jet A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"ae2c9dac69102c1a\""
+}

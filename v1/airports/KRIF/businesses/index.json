@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRIF",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Richfield Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1615 S Airport Rd, Richfield, UT 84701",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Richfield",
+      "state": "UT",
+      "airport_name": "Richfield Municipal Airport",
+      "icao": "KRIF",
+      "iata": "RIF",
+      "region": "US",
+      "services": "FBO per World Fuel listing; NASR lists 100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"d91f7ace0d1a7a0c\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCGZ",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Casa Grande Municipal Airport",
+      "phone": "520-426-3616",
+      "website": "https://casagrandeaz.gov/321/Airport",
+      "email": null,
+      "street_address": "3225 N Lear Ave, Casa Grande, AZ 85122",
+      "hours": "Monday-Sunday 6 am-4 pm",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Casa Grande",
+      "state": "AZ",
+      "airport_name": "Casa Grande Municipal Airport",
+      "icao": "KCGZ",
+      "iata": "CGZ",
+      "region": "US",
+      "services": "Airport-run aviation fuel (100LL and Jet A+ per FAA NASR); no landing fees; ramp parking",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"ab7dcd5757e93d8c\""
+}

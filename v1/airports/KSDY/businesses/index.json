@@ -3,8 +3,8 @@
   "airport_ident": "KSDY",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
-  "count": 1,
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Richland Aviation",
@@ -27,7 +27,29 @@
       "confidence": "high",
       "source": "operator_website",
       "source_updated_at": "2026-10-20"
+    },
+    {
+      "name": "Sidney Air Service",
+      "phone": "406-488-4031",
+      "website": null,
+      "email": null,
+      "street_address": "355 Airport Rd, Sidney, MT 59270",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Sidney",
+      "state": "MT",
+      "airport_name": "Sidney-Richland Municipal Airport",
+      "icao": "KSDY",
+      "iata": "SDY",
+      "region": "US",
+      "services": null,
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-01-01"
     }
   ],
-  "etag": "\"99dd9329b49a0f7b\""
+  "etag": "\"9db50ec6bb104ef3\""
 }

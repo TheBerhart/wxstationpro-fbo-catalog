@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSZT",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Granite Aviation",
+      "phone": "208-263-9102",
+      "website": "https://graniteaviation.squarespace.com/",
+      "email": null,
+      "street_address": "1101 Airport Way, Sandpoint, ID 83864",
+      "hours": "Pilot lounge open 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Sandpoint",
+      "state": "ID",
+      "airport_name": "Sandpoint Airport",
+      "icao": "KSZT",
+      "iata": "SZT",
+      "region": "US",
+      "services": "FBO: full-service Jet A; full-service and self-service avgas; deicing; Hertz rental cars; courtesy car and bikes; pilot lounge open 24 hours; flight simulator",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"3ea761474441cbef\""
+}

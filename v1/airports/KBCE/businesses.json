@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBCE",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bryce Canyon Airport",
+      "phone": "(435) 834-5239",
+      "website": "https://www.garfield.utah.gov/departments/bryce-canyon-airport/",
+      "email": null,
+      "street_address": "450 N Airport Rd, Bryce Canyon City, UT 84764",
+      "hours": "Office 7:30 AM - 5:30 PM daily",
+      "freq": null,
+      "plus_code": null,
+      "city": "Bryce Canyon",
+      "state": "UT",
+      "airport_name": "Bryce Canyon Airport",
+      "icao": "KBCE",
+      "iata": "BCE",
+      "region": "US",
+      "services": "Fuel per World Fuel listing (Jet A); NASR lists 100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"ab704b5c01eaca09\""
+}

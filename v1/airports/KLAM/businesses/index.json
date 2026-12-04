@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLAM",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Los Alamos Airport",
+      "phone": "(505) 709-8687",
+      "website": "https://www.losalamosnm.gov/Services/Los-Alamos-Airport",
+      "email": null,
+      "street_address": "1040 Airport Road, Los Alamos, NM 87544",
+      "hours": "Self-serve; 24-hour text or call; office 8 AM - 5 PM Mon-Fri",
+      "freq": null,
+      "plus_code": "857MVPJF+PV6",
+      "city": "Los Alamos",
+      "state": "NM",
+      "airport_name": "Los Alamos Airport",
+      "icao": "KLAM",
+      "iata": "LAM",
+      "region": "US",
+      "services": "100LL and Jet A self-serve; transient tie-downs; courtesy car; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"f0661127e28c2f88\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBYI",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Flight Line Inc",
+      "phone": "208-678-0372",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Burley",
+      "state": "ID",
+      "airport_name": "Burley Municipal Airport",
+      "icao": "KBYI",
+      "iata": "BYI",
+      "region": "US",
+      "services": "FBO: 100LL and Jet A (per ITD and NASR); major A&P repairs; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"938b71cbc20de1b5\""
+}

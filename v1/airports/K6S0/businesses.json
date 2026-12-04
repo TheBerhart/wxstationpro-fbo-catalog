@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K6S0",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Yellowstone Air Service",
+      "phone": "406-932-4389",
+      "website": "https://www.yellowstoneairservice.com/fbo",
+      "email": "office@yellowstoneair.net",
+      "street_address": "168 Airport Rd, Big Timber, MT 59011",
+      "hours": "Full service Mon-Fri 0800-1700 plus call-out; 100LL self-serve 24 hours",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Big Timber",
+      "state": "MT",
+      "airport_name": "Howard Field",
+      "icao": "K6S0",
+      "iata": "6S0",
+      "region": "US",
+      "services": "100LL (24-hour self-serve); 100LL and Jet A full service (Prist available); Phillips 66; call-out; oils",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"f1d635273bd5b3f7\""
+}

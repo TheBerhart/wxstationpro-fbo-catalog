@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAXX",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Angel Fire Airport",
+      "phone": "575-447-0896",
+      "website": "https://www.co.colfax.nm.us/government/colfax_county_airport.php",
+      "email": null,
+      "street_address": "3570 Highway 434, Angel Fire, NM 87710",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Angel Fire",
+      "state": "NM",
+      "airport_name": "Angel Fire Airport",
+      "icao": "KAXX",
+      "iata": "AXX",
+      "region": "US",
+      "services": "100LL and Jet A self-service and full service; Phillips 66; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"aea2328a11f1022c\""
+}

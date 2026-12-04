@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KU03",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "8 Triple 9 Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1276 A E 4100 N, Buhl, ID 83316",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Buhl",
+      "state": "ID",
+      "airport_name": "Buhl Municipal Airport",
+      "icao": "KU03",
+      "iata": "U03",
+      "region": "US",
+      "services": "100LL and MOGAS (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"75d57d75afdfa420\""
+}

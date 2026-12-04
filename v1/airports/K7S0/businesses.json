@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K7S0",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ronan Aviation",
+      "phone": "406-883-2482",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Ronan",
+      "state": "MT",
+      "airport_name": "Ronan Airport",
+      "icao": "K7S0",
+      "iata": "7S0",
+      "region": "US",
+      "services": "100LL and Jet A 24 hrs credit card; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"18a1f36baa2b29bb\""
+}

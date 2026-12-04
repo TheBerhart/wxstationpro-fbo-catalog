@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K38U",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wayne Wonderland Airport",
+      "phone": "(435) 836-2765",
+      "website": "https://waynecountyutah.gov/pages/wayne-wonderland-airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Loa",
+      "state": "UT",
+      "airport_name": "Wayne Wonderland Airport",
+      "icao": "K38U",
+      "iata": "38U",
+      "region": "US",
+      "services": "Fuel (credit-card pump; NASR lists 100LL)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"25b852a223c01e33\""
+}

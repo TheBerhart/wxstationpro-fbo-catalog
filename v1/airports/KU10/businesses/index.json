@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KU10",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Preston Flying Service",
+      "phone": "208-852-2151",
+      "website": "https://www.franklincountyidaho.org/departments/airport.php",
+      "email": null,
+      "street_address": "1319 West 800 North, Preston, ID 83263",
+      "hours": "Fuel 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Preston",
+      "state": "ID",
+      "airport_name": "Preston Airport",
+      "icao": "KU10",
+      "iata": "U10",
+      "region": "US",
+      "services": "100LL fuel 24/7; courtesy car; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"337108f41eddb8b0\""
+}

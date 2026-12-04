@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTOR",
+  "updated_at": "2026-11-05T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Torrington Municipal Airport",
+      "phone": "307-532-8551",
+      "website": "https://www.torringtonwy.gov/153/Airport",
+      "email": null,
+      "street_address": "2000 E 20th Avenue, Torrington, WY 82240",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Torrington",
+      "state": "WY",
+      "airport_name": "Torrington Municipal Airport",
+      "icao": "KTOR",
+      "iata": "TOR",
+      "region": "US",
+      "services": "100LL and Jet A (Prist premixed); limited hours, after-hours call-out; Phillips 66",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-05"
+    }
+  ],
+  "etag": "\"5c7ec31fb2bb414e\""
+}

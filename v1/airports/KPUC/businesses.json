@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPUC",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "USU-Eastern Aviation Department",
+      "phone": "(435) 637-9556",
+      "website": "https://www.carbon.utah.gov/service/aircraft-pilot-services/",
+      "email": null,
+      "street_address": "3095 E Airport Rd, Price, UT 84501",
+      "hours": "Fuel desk Mon-Fri 8am-4pm, Sat-Sun 8am-1pm; self-serve pump 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Price",
+      "state": "UT",
+      "airport_name": "Carbon County Regional Airport/Buck Davis Field",
+      "icao": "KPUC",
+      "iata": "PUC",
+      "region": "US",
+      "services": "Jet A and 100LL (24-hour credit-card self-service pump); aircraft maintenance; tie-downs; GPU; lav service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"b7aa51a16308e841\""
+}

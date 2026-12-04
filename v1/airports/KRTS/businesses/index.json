@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRTS",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Aviation Classics",
+      "phone": "(775) 972-5540",
+      "website": "https://www.aviationclassics.com/",
+      "email": null,
+      "street_address": "4825 Texas Ave, Reno, NV 89506",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Reno",
+      "state": "NV",
+      "airport_name": "Reno/Stead Airport",
+      "icao": "KRTS",
+      "iata": "RTS",
+      "region": "US",
+      "services": "100LL and Jet A (Phillips 66); repair station; avionics; aircraft storage",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"5d943e63b5722f6b\""
+}

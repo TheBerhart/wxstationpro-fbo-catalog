@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSPZ",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Silver Springs Airport",
+      "phone": null,
+      "website": "https://silverspringsairport.com/",
+      "email": null,
+      "street_address": "1991 US-50, Silver Springs, NV 89429",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Silver Springs",
+      "state": "NV",
+      "airport_name": "Silver Springs Airport",
+      "icao": "KSPZ",
+      "iata": "SPZ",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"0ee8e69455c67d49\""
+}

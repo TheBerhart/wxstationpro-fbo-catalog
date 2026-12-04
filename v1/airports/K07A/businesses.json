@@ -3,7 +3,7 @@
   "airport_ident": "K07A",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
+  "generated_at": "2026-12-04T03:34:37.478Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"3df6e9e5ecc2dcc9\""
+  "etag": "\"077ef5caafda6c0a\""
 }

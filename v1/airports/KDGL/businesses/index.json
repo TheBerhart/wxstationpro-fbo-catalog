@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDGL",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Douglas Municipal Airport",
+      "phone": null,
+      "website": "https://www.douglasaz.org/",
+      "email": null,
+      "street_address": "3200 E 10th Street, Douglas, AZ 85607",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Douglas",
+      "state": "AZ",
+      "airport_name": "Douglas Municipal Airport",
+      "icao": "KDGL",
+      "iata": "DGL",
+      "region": "US",
+      "services": "Airport-run aviation fuel (100LL and Jet A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"7468c1088a2e4227\""
+}

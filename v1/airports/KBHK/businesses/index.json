@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBHK",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Baker Air Service",
+      "phone": "406-778-3508",
+      "website": "http://www.bakerairservice.com/bhk.html",
+      "email": null,
+      "street_address": "22 Airport Rd, Baker, MT 59313",
+      "hours": "Self-service fuel 24/7",
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Baker",
+      "state": "MT",
+      "airport_name": "Baker Municipal Airport",
+      "icao": "KBHK",
+      "iata": "BHK",
+      "region": "US",
+      "services": "100LL and Jet A (self-service 24/7); Phillips 66; pilots lounge open 24 hours; showers; tie-downs; transient hangar",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"95e35f640cbb2d44\""
+}

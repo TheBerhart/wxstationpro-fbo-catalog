@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KU14",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Nephi Jet Center",
+      "phone": "435-610-1057",
+      "website": "https://nephi.utah.gov/directory.aspx?eid=97",
+      "email": null,
+      "street_address": "1915 N Airport Rd, Nephi, UT 84648",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Nephi",
+      "state": "UT",
+      "airport_name": "J. Randy McKnight Nephi Municipal Airport",
+      "icao": "KU14",
+      "iata": "U14",
+      "region": "US",
+      "services": "Jet A and 100LL fuel; vehicle rental; airport operations management",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"ee4067327ab5e3db\""
+}

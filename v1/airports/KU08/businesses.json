@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KU08",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Perkins Field",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1110 Airport Rd, Overton, NV 89040",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Overton",
+      "state": "NV",
+      "airport_name": "Perkins Field",
+      "icao": "KU08",
+      "iata": "U08",
+      "region": "US",
+      "services": "100LL (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"b58abc9b7563b6dd\""
+}

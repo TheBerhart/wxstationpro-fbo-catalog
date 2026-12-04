@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHND",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Henderson Executive Airport",
+      "phone": "702-261-4800",
+      "website": "https://hnd.aero/fbo-services",
+      "email": null,
+      "street_address": "3500 Executive Terminal Dr Suite 100, Henderson, NV 89052",
+      "hours": "FBO 5:30 AM-10:00 PM year-round; 100LL self-service 24 hours",
+      "freq": null,
+      "plus_code": "8576XVG6+V9W",
+      "city": "Henderson",
+      "state": "NV",
+      "airport_name": "Henderson Executive Airport",
+      "icao": "KHND",
+      "iata": "HND",
+      "region": "US",
+      "services": "100LL (full service and 24-hour self-service); Jet A (full service); line service; GPU; lavatory service; oxygen",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"3e46b6d9ec2f5726\""
+}

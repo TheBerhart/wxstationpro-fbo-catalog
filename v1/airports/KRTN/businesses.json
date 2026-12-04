@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRTN",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "KT Aero",
+      "phone": "575-445-3076",
+      "website": "https://ktaero.com/",
+      "email": null,
+      "street_address": "33788 US Highway 64 W, Raton, NM 87740",
+      "hours": "Daily 7:00 AM - 5:00 PM",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Raton",
+      "state": "NM",
+      "airport_name": "Raton Municipal Airport-Crews Field",
+      "icao": "KRTN",
+      "iata": "RTN",
+      "region": "US",
+      "services": "FBO; aviation fuel (Phillips 66); hangars; oxygen; aircraft maintenance; rental car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"12ddafd3fc774d3a\""
+}

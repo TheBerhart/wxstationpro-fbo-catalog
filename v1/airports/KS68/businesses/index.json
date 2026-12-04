@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS68",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Orofino Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Orofino",
+      "state": "ID",
+      "airport_name": "Orofino Municipal Airport",
+      "icao": "KS68",
+      "iata": "S68",
+      "region": "US",
+      "services": "100LL fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"5a8ac428414b3a02\""
+}

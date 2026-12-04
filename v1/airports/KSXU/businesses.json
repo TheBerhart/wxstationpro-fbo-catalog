@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSXU",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Santa Rosa Route 66 Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "2778 S Highway 84, Santa Rosa, NM 88435",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Santa Rosa",
+      "state": "NM",
+      "airport_name": "Santa Rosa Route 66 Airport",
+      "icao": "KSXU",
+      "iata": "SXU",
+      "region": "US",
+      "services": "100LL and Jet A (per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"330bf692c8a4ef58\""
+}

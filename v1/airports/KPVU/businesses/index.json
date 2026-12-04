@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KPVU",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
-  "count": 1,
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 2,
   "businesses": [
+    {
+      "name": "Duncan Aviation Provo",
+      "phone": "(801) 342-5605",
+      "website": "https://www.duncanaviation.aero/services/fbo/pvu",
+      "email": null,
+      "street_address": "3432 W Mike Jense Pkwy, Provo, UT 84601",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Provo",
+      "state": "UT",
+      "airport_name": "Provo Municipal Airport",
+      "icao": "KPVU",
+      "iata": "PVU",
+      "region": "US",
+      "services": "Jet A; FBO fuel and line support; pilots lounge; sleeping rooms; weather/planning area",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    },
     {
       "name": "Signature Provo",
       "phone": "(801) 356-3535",
@@ -29,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"125b4ba116a08763\""
+  "etag": "\"07200c844b97accc\""
 }

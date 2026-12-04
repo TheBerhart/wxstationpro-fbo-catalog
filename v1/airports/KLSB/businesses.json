@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLSB",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lordsburg Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1000 Airport Rd, Lordsburg, NM 88045",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Lordsburg",
+      "state": "NM",
+      "airport_name": "Lordsburg Municipal Airport",
+      "icao": "KLSB",
+      "iata": "LSB",
+      "region": "US",
+      "services": "100LL and Jet A (per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"0d76bfea601c76a6\""
+}

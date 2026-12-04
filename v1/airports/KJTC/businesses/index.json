@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJTC",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Springerville Municipal Airport",
+      "phone": "928-333-5746",
+      "website": "https://www.springervilleaz.gov/springervillemunicipalairport",
+      "email": null,
+      "street_address": "905 W Airport Rd, Springerville, AZ 85938",
+      "hours": "FBO 0800-1600 local daily; self-service fuel 24 hours",
+      "freq": "122.8",
+      "plus_code": "856G4MJV+F7R",
+      "city": "Springerville",
+      "state": "AZ",
+      "airport_name": "Springerville Municipal Airport",
+      "icao": "KJTC",
+      "iata": "JTC",
+      "region": "US",
+      "services": "24-hour self-service 100LL and Jet A (card lock); full-service Jet A on request; courtesy car; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"1bc9ed7b88d589ce\""
+}

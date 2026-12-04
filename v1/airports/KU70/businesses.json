@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KU70",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Arnold Aviation",
+      "phone": "208-382-4844",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Cascade",
+      "state": "ID",
+      "airport_name": "Cascade Airport",
+      "icao": "KU70",
+      "iata": "U70",
+      "region": "US",
+      "services": "FBO: 100LL and Jet A (per ITD and NASR); minor A&P; oxygen; charter; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"1dc4fa79034159ef\""
+}

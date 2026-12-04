@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KU64",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Monticello Municipal Airport",
+      "phone": "435-587-2271",
+      "website": "https://www.monticelloutah.org/departments/municipalairport",
+      "email": null,
+      "street_address": "7624 US Hwy 191, Monticello, UT 84535",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Monticello",
+      "state": "UT",
+      "airport_name": "Monticello Airport",
+      "icao": "KU64",
+      "iata": "U64",
+      "region": "US",
+      "services": "100LL self-serve (Jet A listed but unavailable at last update); courtesy car; pilot lounge; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"809315edf02c1ea8\""
+}

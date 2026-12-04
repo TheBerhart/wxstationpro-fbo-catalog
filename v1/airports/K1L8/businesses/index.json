@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1L8",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Airport Quick Stop",
+      "phone": "435-467-3058",
+      "website": "https://www.hurricaneairport.com/airportquickstop",
+      "email": null,
+      "street_address": "800 W 2300 S, Hurricane, UT 84737",
+      "hours": "Fuel station open 24 hours",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Hurricane",
+      "state": "UT",
+      "airport_name": "General Dick Stout Field",
+      "icao": "K1L8",
+      "iata": "1L8",
+      "region": "US",
+      "services": "100LL, Jet A (additive available) and 91 mogas self-serve 24/7; Phillips 66; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"4e3c2c1961ee8256\""
+}

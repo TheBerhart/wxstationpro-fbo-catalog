@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCMR",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Northern Arizona Aviation Services",
+      "phone": "928-635-8982",
+      "website": "https://www.nazaviation.com/about",
+      "email": null,
+      "street_address": "3501 Airport Road, Williams, AZ 86046",
+      "hours": "Monday-Sunday 9:00 am-3:00 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Williams",
+      "state": "AZ",
+      "airport_name": "H.A. Clark Memorial Field Airport",
+      "icao": "KCMR",
+      "iata": "CMR",
+      "region": "US",
+      "services": "Jet A full service; 100LL self-service; aircraft maintenance; parking and storage; airport management; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"ddc950e7ccb20ff2\""
+}

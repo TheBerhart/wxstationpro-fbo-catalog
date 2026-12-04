@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K46U",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Alpine Airpark",
+      "phone": "(307) 699-0085",
+      "website": "https://alpineairpark.com/airport/",
+      "email": null,
+      "street_address": "646 County Road 100, Alpine, WY 83128",
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": "85MC5XG8+5RC",
+      "city": "Alpine",
+      "state": "WY",
+      "airport_name": "Alpine Airpark",
+      "icao": "K46U",
+      "iata": "46U",
+      "region": "US",
+      "services": "100LL self-serve (credit card) and full service; Jet A/Prist self-serve and full service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"d1bb5441d8ae634d\""
+}

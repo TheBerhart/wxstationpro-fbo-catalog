@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFLX",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fallon Airmotive",
+      "phone": "(775) 423-5107",
+      "website": "https://www.fallonnevada.gov/fallon-municipal-airport-flx/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Fallon",
+      "state": "NV",
+      "airport_name": "Fallon Municipal Airport",
+      "icao": "KFLX",
+      "iata": "FLX",
+      "region": "US",
+      "services": "100LL and Jet A self-serve (24-hour credit card); aircraft maintenance and flight instruction on field",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"acbdd4c8ff67b1ba\""
+}

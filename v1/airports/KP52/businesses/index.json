@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KP52",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cottonwood Municipal Airport",
+      "phone": "928-340-2722",
+      "website": "https://cottonwoodaz.gov/371/Airport-Services",
+      "email": null,
+      "street_address": "1001 W Mingus Avenue, Cottonwood, AZ 86326",
+      "hours": "Fuel and terminal 24 hours",
+      "freq": null,
+      "plus_code": "8569PXM6+W5V",
+      "city": "Cottonwood",
+      "state": "AZ",
+      "airport_name": "Cottonwood Municipal Airport",
+      "icao": "KP52",
+      "iata": "P52",
+      "region": "US",
+      "services": "Self-service 100LL fuel 24 hours (100LL only); terminal open 24 hours; transient tie-downs; crew car Monday-Friday",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"7e08147a7ec977fe\""
+}

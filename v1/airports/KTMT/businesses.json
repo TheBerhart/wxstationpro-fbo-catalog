@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTMT",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Austin Airport",
+      "phone": "(775) 455-7423",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Austin",
+      "state": "NV",
+      "airport_name": "Austin Airport",
+      "icao": "KTMT",
+      "iata": "TMT",
+      "region": "US",
+      "services": "100LL and Jet A self-serve only (per NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"04c235d2300588aa\""
+}

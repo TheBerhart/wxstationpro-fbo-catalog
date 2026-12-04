@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDNA",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Francis Aviation",
+      "phone": "1-844-589-4586",
+      "website": "https://www.francisaviation.com/fbo-service",
+      "email": null,
+      "street_address": "8100 Airport Road, Santa Teresa, NM 88008",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Santa Teresa",
+      "state": "NM",
+      "airport_name": "Dona Ana County International Jetport",
+      "icao": "KDNA",
+      "iata": "DNA",
+      "region": "US",
+      "services": "FBO; Avfuel; Jet A full service and 100LL full and self service; hangar; ground transportation; lavatory; ground power",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"f11a8891c3c162ad\""
+}

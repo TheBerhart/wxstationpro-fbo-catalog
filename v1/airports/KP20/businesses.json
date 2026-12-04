@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KP20",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "CRIT Air",
+      "phone": "(928) 669-2168",
+      "website": "https://www.crit-nsn.gov/critair/",
+      "email": null,
+      "street_address": "28940 Airport Rd, Parker, AZ 85344",
+      "hours": "Airport open 24/7; pilot's lounge 0830-1700 MST daily",
+      "freq": "122.725",
+      "plus_code": null,
+      "city": "Parker",
+      "state": "AZ",
+      "airport_name": "Avi Suquilla Airport",
+      "icao": "KP20",
+      "iata": "P20",
+      "region": "US",
+      "services": "Aviation fuel (100LL and Jet A+ per FAA NASR; prices and hours by phone); pilot lounge; hangar, tie-down and parking permits",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"e3d6e55f9658ac55\""
+}

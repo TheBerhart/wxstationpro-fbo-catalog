@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAVQ",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tucson Aeroservice Center",
+      "phone": "(520) 682-2999",
+      "website": "https://tucsonaero.com/",
+      "email": null,
+      "street_address": "11700 W. Avra Valley Road, Marana, AZ 85653",
+      "hours": "0700-1730 local",
+      "freq": null,
+      "plus_code": null,
+      "city": "Marana",
+      "state": "AZ",
+      "airport_name": "Marana Regional Airport",
+      "icao": "KAVQ",
+      "iata": "AVQ",
+      "region": "US",
+      "services": "Full-service FBO: line service, ground transportation help, passenger lounge, hangars, FAA repair station; Jet A per World Fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"7f81a3e0587c509a\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K69V",
+  "updated_at": "2026-12-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-04T03:34:37.478Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Huntington Municipal Airport",
+      "phone": "(435) 381-3589",
+      "website": "https://emery.utah.gov/home/department-directory/airport/",
+      "email": null,
+      "street_address": "1930 UT-10, Huntington, UT 84528",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Huntington",
+      "state": "UT",
+      "airport_name": "Huntington Municipal Airport",
+      "icao": "K69V",
+      "iata": "69V",
+      "region": "US",
+      "services": "100LL self-serve; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-03"
+    }
+  ],
+  "etag": "\"9a15ead0361dd7cf\""
+}

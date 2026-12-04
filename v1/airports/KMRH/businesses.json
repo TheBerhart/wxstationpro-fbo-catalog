@@ -3,7 +3,7 @@
   "airport_ident": "KMRH",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-03T18:21:24.386Z",
+  "generated_at": "2026-12-04T03:34:37.478Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"a77c13fe0b4a4f3c\""
+  "etag": "\"1dc0849557f8592b\""
 }
