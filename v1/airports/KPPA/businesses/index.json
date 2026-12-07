@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPPA",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pampa Aircraft",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "9041 FM 282, Pampa, TX 79065",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Pampa",
+      "state": "TX",
+      "airport_name": "Perry Lefors Field",
+      "icao": "KPPA",
+      "iata": "PPA",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A1+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"1f5b9040af966c4f\""
+}

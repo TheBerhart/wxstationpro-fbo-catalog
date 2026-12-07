@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K07F",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Don Maxwell Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Gladewater",
+      "state": "TX",
+      "airport_name": "Gladewater Municipal Airport",
+      "icao": "K07F",
+      "iata": "07F",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"24bd2a2cf11433f3\""
+}

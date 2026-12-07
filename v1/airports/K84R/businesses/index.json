@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K84R",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Smithville Crawford Municipal Airport",
+      "phone": "512-237-3282",
+      "website": "https://www.ci.smithville.tx.us/212/Smithville-Crawford-Municipal-Airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Smithville",
+      "state": "TX",
+      "airport_name": "Smithville Crawford Municipal Airport",
+      "icao": "K84R",
+      "iata": "84R",
+      "region": "US",
+      "services": "100LL self service; major airframe and powerplant repair on field",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"2efb435b67e21183\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPYX",
+  "updated_at": "2026-10-28T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Knox Aviation",
+      "phone": "806-435-4226",
+      "website": null,
+      "email": "knoxaviation@outlook.com",
+      "street_address": "14535 County Rd 19, Perryton, TX 79070",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Perryton",
+      "state": "TX",
+      "airport_name": "Perryton Ochiltree County Airport",
+      "icao": "KPYX",
+      "iata": "PYX",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A1+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-10-28"
+    }
+  ],
+  "etag": "\"cbe9e45b325703bd\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBYY",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bay City Regional Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "3598 FM 2540 N, Bay City, TX 77414",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Bay City",
+      "state": "TX",
+      "airport_name": "Bay City Regional Airport",
+      "icao": "KBYY",
+      "iata": "BYY",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"4a0bdc4784971da0\""
+}

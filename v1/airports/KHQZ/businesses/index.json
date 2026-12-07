@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHQZ",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mesquite Metro Airport",
+      "phone": "972-216-4132",
+      "website": "https://www.cityofmesquite.com/457/Airport-Mesquite-Metro-Airport",
+      "email": null,
+      "street_address": "1340 Airport Blvd., Mesquite, TX 75181",
+      "hours": "7 days a week 8 a.m. to 8 p.m.",
+      "freq": null,
+      "plus_code": "8645QF28+2R8",
+      "city": "Mesquite",
+      "state": "TX",
+      "airport_name": "Mesquite Metro Airport",
+      "icao": "KHQZ",
+      "iata": "HQZ",
+      "region": "US",
+      "services": "FBO services; 100LL and Jet A (per TxDOT)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"39b489aab8c587b8\""
+}

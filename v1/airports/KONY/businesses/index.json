@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KONY",
+  "updated_at": "2026-11-05T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Olney Municipal Airport",
+      "phone": "940-276-2011",
+      "website": null,
+      "email": null,
+      "street_address": "1599 Airport Rd, Olney, TX 76374",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Olney",
+      "state": "TX",
+      "airport_name": "Olney Municipal Airport",
+      "icao": "KONY",
+      "iata": "ONY",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-05"
+    }
+  ],
+  "etag": "\"9b7ea9434fd4881d\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRAS",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mustang Beach Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "130 Piper Rd, Port Aransas, TX 78373",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Port Aransas",
+      "state": "TX",
+      "airport_name": "Mustang Beach Airport",
+      "icao": "KRAS",
+      "iata": "RAS",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"6ea270a583f80378\""
+}

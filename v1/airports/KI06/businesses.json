@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KI06",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "City of Tulia/Swisher County Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Tulia",
+      "state": "TX",
+      "airport_name": "City of Tulia-Swisher County Municipal Airport",
+      "icao": "KI06",
+      "iata": "I06",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"841e404813bfca0a\""
+}

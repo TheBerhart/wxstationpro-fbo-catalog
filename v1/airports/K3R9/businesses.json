@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3R9",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lakeway Airpark",
+      "phone": null,
+      "website": "https://www.3r9.org/services",
+      "email": null,
+      "street_address": "115 Flying Scott, Lakeway, TX 78734",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Lakeway",
+      "state": "TX",
+      "airport_name": "Lakeway Airpark",
+      "icao": "K3R9",
+      "iata": "3R9",
+      "region": "US",
+      "services": "100LL; day use only",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"26fb6912ff07ba9e\""
+}

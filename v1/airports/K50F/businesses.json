@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K50F",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bourland Field",
+      "phone": "(817) 396-4554",
+      "website": "https://www.bourlandfield.com/",
+      "email": null,
+      "street_address": "17611 Hwy 377 South, Cresson, TX 76035",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Fort Worth",
+      "state": "TX",
+      "airport_name": "Bourland Field",
+      "icao": "K50F",
+      "iata": "50F",
+      "region": "US",
+      "services": "Jet A+ and AvGas; hangars; flight instruction",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"f6686f1de1dd0503\""
+}

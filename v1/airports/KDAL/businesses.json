@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KDAL",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T22:00:43.426Z",
-  "count": 6,
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 7,
   "businesses": [
     {
       "name": "Atlantic Aviation Dallas",
@@ -27,6 +27,28 @@
       "confidence": "high",
       "source": "operator_website",
       "source_updated_at": "2026-10-20"
+    },
+    {
+      "name": "Business Jet Center",
+      "phone": "214-654-1600",
+      "website": "https://www.businessjet.com/",
+      "email": "csrdal@businessjetcenter.com",
+      "street_address": "8611 Lemmon Ave, Dallas, TX 75209",
+      "hours": "24/7/365",
+      "freq": "129.8",
+      "plus_code": null,
+      "city": "Dallas",
+      "state": "TX",
+      "airport_name": "Dallas Love Field",
+      "icao": "KDAL",
+      "iata": "DAL",
+      "region": "US",
+      "services": "FBO; Jet A and 100LL (Phillips 66); charter and management",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-06"
     },
     {
       "name": "Jet Aviation Dallas",
@@ -139,5 +161,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"517641d345b86768\""
+  "etag": "\"4b4204f326b71e05\""
 }

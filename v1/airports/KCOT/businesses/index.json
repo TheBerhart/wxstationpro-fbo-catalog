@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCOT",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cotulla Jet Center",
+      "phone": "(830) 879-3858",
+      "website": "https://www.cotullajet.com/",
+      "email": null,
+      "street_address": "550 Airport Road, Cotulla, TX 78014",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Cotulla",
+      "state": "TX",
+      "airport_name": "Cotulla-La Salle County Airport",
+      "icao": "KCOT",
+      "iata": "COT",
+      "region": "US",
+      "services": "Avgas and Jet A (three Jet A refuelers); line service; rental cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"e7e8fb063d8ca0cf\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K88R",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Spicewood Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "111 Piper Lane, Spicewood, TX 78669",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Spicewood",
+      "state": "TX",
+      "airport_name": "Spicewood Airport",
+      "icao": "K88R",
+      "iata": "88R",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"788f867ccbe1e6dc\""
+}

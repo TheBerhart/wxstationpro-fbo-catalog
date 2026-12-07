@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLUV",
+  "updated_at": "2026-12-04T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lamesa Municipal Airport",
+      "phone": "806-759-7747",
+      "website": null,
+      "email": "Airport2F5@yahoo.com",
+      "street_address": "1704 County Rd N, Lamesa, TX 79331",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Lamesa",
+      "state": "TX",
+      "airport_name": "Lamesa Municipal Airport",
+      "icao": "KLUV",
+      "iata": "LUV",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A1+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-04"
+    }
+  ],
+  "etag": "\"84976bf3b9119757\""
+}

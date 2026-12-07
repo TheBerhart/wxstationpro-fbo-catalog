@@ -3,7 +3,7 @@
   "airport_ident": "KCQF",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T22:00:43.426Z",
+  "generated_at": "2026-12-07T18:10:21.208Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"1c75e26b9238e639\""
+  "etag": "\"359cf9c0f7392100\""
 }

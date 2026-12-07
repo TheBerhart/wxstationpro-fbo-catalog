@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJXI",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fox Stephens Field",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "36 Aviation Dr, Gilmer, TX 75645",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Gilmer",
+      "state": "TX",
+      "airport_name": "Fox Stephens Field-Gilmer Municipal Airport",
+      "icao": "KJXI",
+      "iata": "JXI",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"be637634874e9420\""
+}

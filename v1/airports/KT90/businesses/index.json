@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KT90",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Chambers County/Winnie Stowell Airport",
+      "phone": "409-267-2719",
+      "website": "https://www.chamberscountytx.gov/Facilities/Facility/Details/Winnie-Stowell-Airport-T90-29",
+      "email": null,
+      "street_address": "446 Airport Road, Winnie, TX 77665",
+      "hours": "Unattended; self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Winnie",
+      "state": "TX",
+      "airport_name": "Chambers County-Winnie Stowell Airport",
+      "icao": "KT90",
+      "iata": "T90",
+      "region": "US",
+      "services": "100LL and Jet A self-serve 24 hours (unattended)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"83ec8fe55d8346f7\""
+}

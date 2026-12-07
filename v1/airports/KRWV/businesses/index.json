@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRWV",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Caldwell Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1105 Commerce St, Caldwell, TX 77836",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Caldwell",
+      "state": "TX",
+      "airport_name": "Caldwell Municipal Airport",
+      "icao": "KRWV",
+      "iata": "RWV",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"907e95ec0ac99e11\""
+}

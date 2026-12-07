@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHRX",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hereford Municipal Airport",
+      "phone": "806-258-7289",
+      "website": "https://www.herefordtexas.gov/182/Hereford-Municipal-Airport",
+      "email": null,
+      "street_address": "4175 US-60, Hereford, TX 79045",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Hereford",
+      "state": "TX",
+      "airport_name": "Hereford Municipal Airport",
+      "icao": "KHRX",
+      "iata": "HRX",
+      "region": "US",
+      "services": "100LL and Jet A (24 hours per Phillips 66)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"ee6469c28f4e3775\""
+}

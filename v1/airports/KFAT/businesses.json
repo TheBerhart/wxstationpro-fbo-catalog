@@ -3,7 +3,7 @@
   "airport_ident": "KFAT",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T22:00:43.426Z",
+  "generated_at": "2026-12-07T18:10:21.208Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"7484817d4c0171a0\""
+  "etag": "\"8b66065ac7e01785\""
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSWI",
+  "updated_at": "2026-11-09T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sherman Municipal Airport",
+      "phone": "903-891-4035",
+      "website": null,
+      "email": null,
+      "street_address": "1200 S Dewey St, Sherman, TX 75090",
+      "hours": "Self-serve 24/7",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Sherman",
+      "state": "TX",
+      "airport_name": "Sherman Municipal Airport",
+      "icao": "KSWI",
+      "iata": "SWI",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-09"
+    }
+  ],
+  "etag": "\"4adaf2aa85ed7aa8\""
+}

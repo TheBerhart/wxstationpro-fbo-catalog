@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRPH",
+  "updated_at": "2026-11-11T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Graham Municipal Airport",
+      "phone": "940-549-6150",
+      "website": null,
+      "email": null,
+      "street_address": "1810 4th St, Graham, TX 76450",
+      "hours": "Mon-Fri 8A-5P; self serve 24/7",
+      "freq": "122.97",
+      "plus_code": null,
+      "city": "Graham",
+      "state": "TX",
+      "airport_name": "Graham Municipal Airport",
+      "icao": "KRPH",
+      "iata": "RPH",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-11"
+    }
+  ],
+  "etag": "\"5b0cb51e86827494\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJSO",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cherokee County Airport",
+      "phone": "903-586-8219",
+      "website": "https://www.cherokeecountyairport.com/",
+      "email": null,
+      "street_address": "420 CR 1618, Rusk, TX 75785",
+      "hours": "FBO 8am-5pm Monday-Friday; closed weekends and holidays",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Jacksonville",
+      "state": "TX",
+      "airport_name": "Cherokee County Airport",
+      "icao": "KJSO",
+      "iata": "JSO",
+      "region": "US",
+      "services": "Avfuel 100LL and Jet A with FSII",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"24958ce651262249\""
+}

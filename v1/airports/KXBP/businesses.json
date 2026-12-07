@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KXBP",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bridgeport Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "299 Lv Selz Road, Bridgeport, TX 76426",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Bridgeport",
+      "state": "TX",
+      "airport_name": "Bridgeport Municipal Airport",
+      "icao": "KXBP",
+      "iata": "XBP",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"ee94d787a2e202a3\""
+}

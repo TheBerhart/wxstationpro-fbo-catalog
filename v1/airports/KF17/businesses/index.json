@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KF17",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Center Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "397 FM 1656, Center, TX 75935",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Center",
+      "state": "TX",
+      "airport_name": "Center Municipal Airport",
+      "icao": "KF17",
+      "iata": "F17",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"2225494e78a6dab1\""
+}

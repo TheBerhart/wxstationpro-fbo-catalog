@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KETN",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Eastland Aero",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "524 Joe Beaty Road, Eastland, TX 76448",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Eastland",
+      "state": "TX",
+      "airport_name": "Eastland Municipal Airport",
+      "icao": "KETN",
+      "iata": "ETN",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"d97772fcb8cc8fe1\""
+}

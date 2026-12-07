@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBMQ",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Crosby Flying Services",
+      "phone": "(512) 756-6655",
+      "website": "https://www.crosbyflying.com/",
+      "email": "bmq@flycrosby.com",
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Burnet",
+      "state": "TX",
+      "airport_name": "Burnet Municipal-Kate Craddock Field",
+      "icao": "KBMQ",
+      "iata": "BMQ",
+      "region": "US",
+      "services": "FBO and fuel (100LL and Jet A per TxDOT)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"de104d80570e16f0\""
+}

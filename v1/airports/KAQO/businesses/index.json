@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAQO",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Llano Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "3010 Texas Highway 16 North, Llano, TX 78643",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Llano",
+      "state": "TX",
+      "airport_name": "Llano Municipal Airport",
+      "icao": "KAQO",
+      "iata": "AQO",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"43a9b79405101d53\""
+}

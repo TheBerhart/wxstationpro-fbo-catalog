@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPWG",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "JAG Aviation",
+      "phone": "(254) 848-2345",
+      "website": "https://jagaviationinc.com/",
+      "email": "FBO@JagAviationInc.com",
+      "street_address": "357 McGregor Airport Road, McGregor, TX 76657",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "McGregor",
+      "state": "TX",
+      "airport_name": "McGregor Executive Airport",
+      "icao": "KPWG",
+      "iata": "PWG",
+      "region": "US",
+      "services": "100LL and Jet A (Titan); maintenance; avionics",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"a83e067016a2fb25\""
+}

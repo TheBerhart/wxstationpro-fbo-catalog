@@ -3,7 +3,7 @@
   "airport_ident": "KMLF",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T22:00:43.426Z",
+  "generated_at": "2026-12-07T18:10:21.208Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"d117799066dcce1b\""
+  "etag": "\"337dcab3bb7e0b70\""
 }

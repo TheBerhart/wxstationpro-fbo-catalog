@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KF98",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Soar Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Plains",
+      "state": "TX",
+      "airport_name": "Yoakum County Airport",
+      "icao": "KF98",
+      "iata": "F98",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"3bbf9ebe40d66cfd\""
+}

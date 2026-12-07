@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KVCT",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Victoria Jet Center",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "437 Hanger Drive S, Victoria, TX 77904",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Victoria",
+      "state": "TX",
+      "airport_name": "Victoria Regional Airport",
+      "icao": "KVCT",
+      "iata": "VCT",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"34d8e13c55e2573b\""
+}

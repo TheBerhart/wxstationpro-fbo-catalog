@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHPY",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Baytown Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "5600 Barkaloo, Baytown, TX 77521",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Baytown",
+      "state": "TX",
+      "airport_name": "Baytown Airport",
+      "icao": "KHPY",
+      "iata": "HPY",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"813a6f9bed415ee8\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDWH",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gill Aviation",
+      "phone": "281-376-5436",
+      "website": "https://www.gillaviationfbo.com/",
+      "email": "csr@hooksairport.com",
+      "street_address": "20803 Stuebner Airline Road, Houston, TX 77379",
+      "hours": "24/7 (per Phillips 66)",
+      "freq": "122.95",
+      "plus_code": "86263CCX+596",
+      "city": "Houston",
+      "state": "TX",
+      "airport_name": "David Wayne Hooks Memorial Airport",
+      "icao": "KDWH",
+      "iata": "DWH",
+      "region": "US",
+      "services": "FBO; Jet A (with Prist) and 100LL",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"c53721041492379f\""
+}

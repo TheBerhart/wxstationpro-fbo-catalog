@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K7F3",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Caddo Mills Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "4246 FM 1565, Caddo Mills, TX 75135",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Caddo Mills",
+      "state": "TX",
+      "airport_name": "Caddo Mills Municipal Airport",
+      "icao": "K7F3",
+      "iata": "7F3",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"e92a42996b95a6fc\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHDO",
+  "updated_at": "2026-11-18T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "South Texas Regional Airport at Hondo",
+      "phone": "830-426-3810",
+      "website": null,
+      "email": null,
+      "street_address": "700 Vandenberg Rd, Hondo, TX 78861",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Hondo",
+      "state": "TX",
+      "airport_name": "Hondo Regional Airport",
+      "icao": "KHDO",
+      "iata": "HDO",
+      "region": "US",
+      "services": "100LL and Jet A, full-serve and self-serve (per TxDOT)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-18"
+    }
+  ],
+  "etag": "\"f6497cbdbb509f14\""
+}

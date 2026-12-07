@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCRS",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Corsicana Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "9000 Old Navarro Rd, Corsicana, TX 75109",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Corsicana",
+      "state": "TX",
+      "airport_name": "C David Campbell Field-Corsicana Municipal Airport",
+      "icao": "KCRS",
+      "iata": "CRS",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A, MOGAS per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"429fbbc813c293d6\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOSA",
+  "updated_at": "2026-11-05T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mount Pleasant Regional Airport",
+      "phone": "903-575-4020",
+      "website": null,
+      "email": "airport@mpcity.org",
+      "street_address": "501 Mike Hall Parkway, Mount Pleasant, TX 75455",
+      "hours": "7:00am-6:00pm 7 days; 100LL 24 hr at pump",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Mount Pleasant",
+      "state": "TX",
+      "airport_name": "Mount Pleasant Regional Airport",
+      "icao": "KOSA",
+      "iata": "OSA",
+      "region": "US",
+      "services": "100LL 24 hr self-serve with credit card and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-05"
+    }
+  ],
+  "etag": "\"6ab521b9f8bb714c\""
+}

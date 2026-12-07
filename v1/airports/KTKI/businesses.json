@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTKI",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "McKinney Air Center",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1500 E Industrial #100, McKinney, TX 75069",
+      "hours": null,
+      "freq": null,
+      "plus_code": "86555CG5+M2J",
+      "city": "McKinney",
+      "state": "TX",
+      "airport_name": "McKinney National Airport",
+      "icao": "KTKI",
+      "iata": "TKI",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A1+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"4d1eeda3e64a312c\""
+}

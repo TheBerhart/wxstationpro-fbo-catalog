@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPSN",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Palestine Jet Center",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1278 County Road 421, Palestine, TX 75803",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Palestine",
+      "state": "TX",
+      "airport_name": "Palestine Municipal Airport",
+      "icao": "KPSN",
+      "iata": "PSN",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"f919e196b474be5a\""
+}

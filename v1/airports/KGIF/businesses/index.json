@@ -3,7 +3,7 @@
   "airport_ident": "KGIF",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T22:00:43.426Z",
+  "generated_at": "2026-12-07T18:10:21.208Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"be5bb9cdb70dee67\""
+  "etag": "\"1a5ae46b30683b11\""
 }

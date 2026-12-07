@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K54T",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "RWJ Airpark",
+      "phone": null,
+      "website": "https://www.rwjairpark.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Baytown",
+      "state": "TX",
+      "airport_name": "RWJ Airpark",
+      "icao": "K54T",
+      "iata": "54T",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"6bc35963601af7a4\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "K08A",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T22:00:43.426Z",
+  "generated_at": "2026-12-07T18:10:21.208Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"99a2855d66196fa3\""
+  "etag": "\"ec59011256b47323\""
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPIL",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Southwinds Airlines",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "27617 Buena Vista Blvd., Los Fresnos, TX 78566",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Port Isabel",
+      "state": "TX",
+      "airport_name": "Cameron County Airport",
+      "icao": "KPIL",
+      "iata": "PIL",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"6786f6a17ca24ef5\""
+}

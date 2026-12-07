@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KATA",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hall-Miller Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "202 Bessie Coleman Dr., Atlanta, TX 75551",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Atlanta",
+      "state": "TX",
+      "airport_name": "Hall-Miller Municipal Airport",
+      "icao": "KATA",
+      "iata": "ATA",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"9ce6958c9c382f71\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K5C1",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Boerne Stage Airfield",
+      "phone": null,
+      "website": "https://boernestageairfield.com/",
+      "email": null,
+      "street_address": "100 Boerne Stage Airfield, Boerne, TX 78006",
+      "hours": "FBO 8:00 am-5:00 pm CT; self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "San Antonio",
+      "state": "TX",
+      "airport_name": "Boerne Stage Airfield",
+      "icao": "K5C1",
+      "iata": "5C1",
+      "region": "US",
+      "services": "100LL and Jet A; full service 8 am-5 pm, self-service 24 hours; lounge, conference room; maintenance and detailing",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"43a5fecd9e0660c2\""
+}

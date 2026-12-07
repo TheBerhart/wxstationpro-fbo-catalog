@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTXW",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mid Valley International Airport",
+      "phone": "(956) 969-0291",
+      "website": "https://www.weslacotx.gov/departments/mid-valley_airport/fuel_information.php",
+      "email": null,
+      "street_address": "1909 Joe Stephens Avenue, Weslaco, TX 78596",
+      "hours": "Monday-Friday 7:00 am-6:00 pm; Saturday 7:00 am-5:00 pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Weslaco",
+      "state": "TX",
+      "airport_name": "Mid Valley International Airport",
+      "icao": "KTXW",
+      "iata": "TXW",
+      "region": "US",
+      "services": "Avfuel 100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"d6ca7d3f107df86a\""
+}

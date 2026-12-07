@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAPY",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Zapata County Airport",
+      "phone": "(956) 765-9920",
+      "website": "https://www.co.zapata.tx.us/page/zapata.Airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Zapata",
+      "state": "TX",
+      "airport_name": "Zapata County Airport",
+      "icao": "KAPY",
+      "iata": "APY",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"df4f31cbe127429f\""
+}

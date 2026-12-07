@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KERV",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Kerrville Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1875 Airport Loop Rd, Kerrville, TX 78028",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Kerrville",
+      "state": "TX",
+      "airport_name": "Kerrville Municipal-Louis Schreiner Field",
+      "icao": "KERV",
+      "iata": "ERV",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"ed6e2ddd5d4024ed\""
+}

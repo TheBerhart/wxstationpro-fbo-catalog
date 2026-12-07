@@ -3,7 +3,7 @@
   "airport_ident": "KUNO",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T03:34:37.478Z",
+  "generated_at": "2026-12-07T18:10:21.208Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"6e8f66c02c861d1e\""
+  "etag": "\"1af58d0598ac80be\""
 }

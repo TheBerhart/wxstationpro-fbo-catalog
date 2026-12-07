@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K26R",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jackson County Airport",
+      "phone": "(361) 652-4163",
+      "website": "https://www.co.jackson.tx.us/page/Airport",
+      "email": null,
+      "street_address": "423 FM 4142, Ganado, TX 77962",
+      "hours": "Self-serve fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Edna",
+      "state": "TX",
+      "airport_name": "Jackson County Airport",
+      "icao": "K26R",
+      "iata": "26R",
+      "region": "US",
+      "services": "100LL self-serve 24 hours; A&P/IA maintenance on field",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"4d8fe073157d524f\""
+}

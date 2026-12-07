@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K41F",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Probasco Flying Service",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "2250 SH 207, Floydada, TX 79235",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Floydada",
+      "state": "TX",
+      "airport_name": "Floydada Municipal Airport",
+      "icao": "K41F",
+      "iata": "41F",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"b092a7013ec428dc\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KARM",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wharton Regional Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "714 Robert Vonderau Rd, Wharton, TX 77488",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Wharton",
+      "state": "TX",
+      "airport_name": "Wharton Regional Airport",
+      "icao": "KARM",
+      "iata": "ARM",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"009cab81db254ed5\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOZA",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "McCleary Aircraft",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "319 CR 308, Ozona, TX 76943",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Ozona",
+      "state": "TX",
+      "airport_name": "Ozona Municipal Airport",
+      "icao": "KOZA",
+      "iata": "OZA",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"cc46bdcee32b0682\""
+}

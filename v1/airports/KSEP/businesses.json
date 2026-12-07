@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSEP",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Stephenville Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1050 Airport Road, Stephenville, TX 76401",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Stephenville",
+      "state": "TX",
+      "airport_name": "Stephenville Clark Regional Airport",
+      "icao": "KSEP",
+      "iata": "SEP",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"12593e500b7a67e2\""
+}

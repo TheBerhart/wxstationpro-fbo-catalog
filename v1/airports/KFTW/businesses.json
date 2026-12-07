@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KFTW",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T22:00:43.426Z",
-  "count": 1,
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Modern Aviation Fort Worth",
@@ -27,7 +27,29 @@
       "confidence": "high",
       "source": "operator_website",
       "source_updated_at": "2026-10-20"
+    },
+    {
+      "name": "Texas Jet",
+      "phone": "817-624-8438",
+      "website": "https://texasjet.com/",
+      "email": "customerservice@texasjet.com",
+      "street_address": "200 Texas Way, Fort Worth, TX 76106",
+      "hours": null,
+      "freq": "129.85",
+      "plus_code": null,
+      "city": "Fort Worth",
+      "state": "TX",
+      "airport_name": "Fort Worth Meacham International Airport",
+      "icao": "KFTW",
+      "iata": "FTW",
+      "region": "US",
+      "services": "FBO; Jet A and 100LL (Phillips 66)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-06"
     }
   ],
-  "etag": "\"f0b6ed78fca4950a\""
+  "etag": "\"fb3f0017d18aebfb\""
 }

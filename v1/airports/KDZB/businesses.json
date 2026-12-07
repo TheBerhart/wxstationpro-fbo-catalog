@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDZB",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Horseshoe Bay Resort Jet Center",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1449 Airpark, Horseshoe Bay, TX 78657",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Horseshoe Bay",
+      "state": "TX",
+      "airport_name": "Horseshoe Bay Resort Airport",
+      "icao": "KDZB",
+      "iata": "DZB",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"523bc9ac2ed006d3\""
+}

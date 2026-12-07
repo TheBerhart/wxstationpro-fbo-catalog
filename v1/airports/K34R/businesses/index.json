@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K34R",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hallettsville Municipal Airport",
+      "phone": "361-798-3681",
+      "website": "https://cityofhallettsville.org/airport/",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Hallettsville",
+      "state": "TX",
+      "airport_name": "Hallettsville Municipal Airport",
+      "icao": "K34R",
+      "iata": "34R",
+      "region": "US",
+      "services": "100LL self-service 24 hours (credit card); pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"6adb9df1d97148f3\""
+}

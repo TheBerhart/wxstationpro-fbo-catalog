@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KE42",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Major Samuel B Cornelius Field",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "13250 FM 750, Spearman, TX 79081",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Spearman",
+      "state": "TX",
+      "airport_name": "Major Samuel B Cornelius Field",
+      "icao": "KE42",
+      "iata": "E42",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"b6be2c90c55be01c\""
+}

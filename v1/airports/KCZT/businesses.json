@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCZT",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Carrizo Springs Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1615 Airport Rd, Carrizo Springs, TX 78834",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Carrizo Springs",
+      "state": "TX",
+      "airport_name": "Dimmit County Airport",
+      "icao": "KCZT",
+      "iata": "CZT",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"cd8ba5944cd92762\""
+}

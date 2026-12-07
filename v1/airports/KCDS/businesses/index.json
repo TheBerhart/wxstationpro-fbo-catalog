@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCDS",
+  "updated_at": "2026-12-04T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Boedeker Flying Services",
+      "phone": "940-937-8309",
+      "website": null,
+      "email": "fbo@bfstx.com",
+      "street_address": "15716 FM Road 164, Childress, TX 79201",
+      "hours": "FBO Mon-Fri 8:00am-4:00pm; self-serve fuel 24 hrs",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Childress",
+      "state": "TX",
+      "airport_name": "Childress Municipal Airport",
+      "icao": "KCDS",
+      "iata": "CDS",
+      "region": "US",
+      "services": "Self-serve fuel 24 hours; full-service Jet A during business hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-04"
+    }
+  ],
+  "etag": "\"6fe18cf2af0f76a1\""
+}

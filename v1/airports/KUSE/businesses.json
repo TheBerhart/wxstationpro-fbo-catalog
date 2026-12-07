@@ -3,7 +3,7 @@
   "airport_ident": "KUSE",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T03:34:37.478Z",
+  "generated_at": "2026-12-07T18:10:21.208Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"ce77c49df0028327\""
+  "etag": "\"c6772f7e4b91e14a\""
 }

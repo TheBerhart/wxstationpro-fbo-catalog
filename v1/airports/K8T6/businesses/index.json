@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K8T6",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Live Oak County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "100 Co Rd 379, George West, TX 78022",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "George West",
+      "state": "TX",
+      "airport_name": "Live Oak County Airport",
+      "icao": "K8T6",
+      "iata": "8T6",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"4f93bc78d20355a6\""
+}

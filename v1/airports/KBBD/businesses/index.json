@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBBD",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Curtis Field",
+      "phone": null,
+      "website": "https://bradytx.us/962/Curtis-Field---Airport",
+      "email": null,
+      "street_address": "3825 North Bridge, Brady, TX 76825",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Brady",
+      "state": "TX",
+      "airport_name": "Curtis Field",
+      "icao": "KBBD",
+      "iata": "BBD",
+      "region": "US",
+      "services": "100LL and Jet A (per TxDOT/NASR); after-hours call-out",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"8305ad9e99f86ec3\""
+}

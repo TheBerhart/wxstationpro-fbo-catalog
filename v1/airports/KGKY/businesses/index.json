@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGKY",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Arlington Air Center",
+      "phone": "(817) 557-0350",
+      "website": "https://www.arlingtontx.gov/City-Services/Transportation-Streets-Traffic/Airport/Arlington-Air-Center",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": "8644MW75+H8V",
+      "city": "Arlington",
+      "state": "TX",
+      "airport_name": "Arlington Municipal Airport",
+      "icao": "KGKY",
+      "iata": "GKY",
+      "region": "US",
+      "services": "100LL and Jet A; Titan contract fuel; crew car; heated hangars; meeting room; catering",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"446de38fe69cb7b8\""
+}

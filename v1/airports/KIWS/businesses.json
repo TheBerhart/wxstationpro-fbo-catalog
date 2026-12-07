@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIWS",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "West Houston Airport",
+      "phone": "281-492-2130",
+      "website": "https://westhoustonairport.com/",
+      "email": null,
+      "street_address": "18000 Groschke Road, Houston, TX 77084",
+      "hours": "24/7/365",
+      "freq": "123.05",
+      "plus_code": null,
+      "city": "Houston",
+      "state": "TX",
+      "airport_name": "West Houston Airport",
+      "icao": "KIWS",
+      "iata": "IWS",
+      "region": "US",
+      "services": "Jet A and 100LL, quick turns; open 24/7/365",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"1aedc41caf1286bc\""
+}

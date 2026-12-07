@@ -3,7 +3,7 @@
   "airport_ident": "KCCR",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T22:00:43.426Z",
+  "generated_at": "2026-12-07T18:10:21.208Z",
   "count": 3,
   "businesses": [
     {
@@ -73,5 +73,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"3694217d0e1c0c88\""
+  "etag": "\"d8e0a982eddde300\""
 }

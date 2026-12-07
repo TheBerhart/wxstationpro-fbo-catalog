@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBGD",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hutchinson County Airport",
+      "phone": "806-273-0137",
+      "website": "https://newtools.cira.state.tx.us/page/hutchinson.Airport",
+      "email": "borgerairport@cableone.net",
+      "street_address": "1608 Airport Road, Borger, TX 79007",
+      "hours": "8:00-6:00 (per Phillips 66)",
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Borger",
+      "state": "TX",
+      "airport_name": "Hutchinson County Airport",
+      "icao": "KBGD",
+      "iata": "BGD",
+      "region": "US",
+      "services": "100LL and Jet A (Jet A includes Prist, per Phillips 66)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"be73a253e1e3e362\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGLE",
+  "updated_at": "2026-11-24T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gainesville Municipal Airport",
+      "phone": "940-668-4565",
+      "website": null,
+      "email": "airops@cogtx.org",
+      "street_address": "2300 Airport Drive, Gainesville, TX 76240",
+      "hours": null,
+      "freq": "123",
+      "plus_code": null,
+      "city": "Gainesville",
+      "state": "TX",
+      "airport_name": "Gainesville Municipal Airport",
+      "icao": "KGLE",
+      "iata": "GLE",
+      "region": "US",
+      "services": "100LL self-service credit card 24/7 and Jet A (per Phillips 66 and TxDOT)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-24"
+    }
+  ],
+  "etag": "\"72d8a0ef3c2ed8fa\""
+}

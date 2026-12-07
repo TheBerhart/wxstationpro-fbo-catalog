@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KF14",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wichita Valley Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "509 Rifle Range Rd, Iowa Park, TX 76367",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Wichita Falls",
+      "state": "TX",
+      "airport_name": "Wichita Valley Airport",
+      "icao": "KF14",
+      "iata": "F14",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"a9c79d7e5243b33e\""
+}

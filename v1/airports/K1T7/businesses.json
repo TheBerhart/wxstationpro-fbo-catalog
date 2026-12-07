@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1T7",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Kestrel Airpark",
+      "phone": "(830) 522-1885",
+      "website": "https://www.kestrelairport.com/",
+      "email": null,
+      "street_address": "210 Kestrel Dr, Spring Branch, TX 78070",
+      "hours": null,
+      "freq": "122.97",
+      "plus_code": null,
+      "city": "San Antonio",
+      "state": "TX",
+      "airport_name": "Kestrel Airpark",
+      "icao": "K1T7",
+      "iata": "1T7",
+      "region": "US",
+      "services": "100LL self-serve 24 hours (Phillips 66); FBO lounge; maintenance on field",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"69e599970c68755b\""
+}

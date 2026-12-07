@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KT45",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Panhandle-Carson County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1601 East 6th Street, Panhandle, TX 79068",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Panhandle",
+      "state": "TX",
+      "airport_name": "Panhandle-Carson County Airport",
+      "icao": "KT45",
+      "iata": "T45",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"f0077371f17acc8c\""
+}

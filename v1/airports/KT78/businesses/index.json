@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KT78",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Liberty Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "2265 FM 160 North, Liberty, TX 77575",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Liberty",
+      "state": "TX",
+      "airport_name": "Liberty Municipal Airport",
+      "icao": "KT78",
+      "iata": "T78",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"eb9a47610f11ce5f\""
+}

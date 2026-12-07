@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KT69",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sky Park Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "14033 Hwy 188, Sinton, TX 78387",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Sinton",
+      "state": "TX",
+      "airport_name": "Sinton Airport",
+      "icao": "KT69",
+      "iata": "T69",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"c88cf66066e147f4\""
+}

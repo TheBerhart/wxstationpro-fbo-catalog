@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAXH",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Houston Southwest Airport",
+      "phone": "281-431-2581",
+      "website": "https://houstonairport.com/",
+      "email": null,
+      "street_address": "503 McKeever Road-1505, Arcola, TX 77583",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Houston",
+      "state": "TX",
+      "airport_name": "Houston-Southwest Airport",
+      "icao": "KAXH",
+      "iata": "AXH",
+      "region": "US",
+      "services": "FBO: 100LL and Jet A (Avfuel); helicopter fueling; maintenance on field",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"c8bcd7f6304f748e\""
+}

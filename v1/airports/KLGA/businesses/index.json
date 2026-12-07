@@ -3,7 +3,7 @@
   "airport_ident": "KLGA",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T22:00:43.426Z",
+  "generated_at": "2026-12-07T18:10:21.208Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"3c1ccba0fa62421d\""
+  "etag": "\"90f9c4e74d70e0b1\""
 }

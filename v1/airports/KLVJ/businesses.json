@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLVJ",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pearland Regional Airport",
+      "phone": "(281) 482-7551",
+      "website": "https://flypearland.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-service fuel 24 hours",
+      "freq": "122.725",
+      "plus_code": null,
+      "city": "Houston",
+      "state": "TX",
+      "airport_name": "Pearland Regional Airport",
+      "icao": "KLVJ",
+      "iata": "LVJ",
+      "region": "US",
+      "services": "24-hour self-service Avgas and Jet A; pilot shop",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"ac0e24c66a2856e4\""
+}

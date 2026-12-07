@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K81R",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cen Tex Fuel",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "567 CR 105, San Saba, TX 76877",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "San Saba",
+      "state": "TX",
+      "airport_name": "San Saba County Municipal Airport",
+      "icao": "K81R",
+      "iata": "81R",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"473b24f764f15f63\""
+}

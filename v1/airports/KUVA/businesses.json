@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KUVA",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Uvalde Flight Center",
+      "phone": "(830) 279-0877",
+      "website": "https://uvaldeflightcenter.com/",
+      "email": null,
+      "street_address": "301 Airport Rd, Uvalde, TX 78801",
+      "hours": "Mon-Fri 7:00 am-8:00 pm; weekends from 8:00 am",
+      "freq": null,
+      "plus_code": null,
+      "city": "Uvalde",
+      "state": "TX",
+      "airport_name": "Garner Field",
+      "icao": "KUVA",
+      "iata": "UVA",
+      "region": "US",
+      "services": "Jet A (with or without Prist) and 100LL full-serve and self-serve; line services; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"6b2c299d461ebb4e\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KF82",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lubbock Executive Airpark",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "12201 City Rd 2500, Lubbock, TX 79404",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Lubbock",
+      "state": "TX",
+      "airport_name": "Lubbock Executive Airpark",
+      "icao": "KF82",
+      "iata": "F82",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A1+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"3dceb59369b47969\""
+}

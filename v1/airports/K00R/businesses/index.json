@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K00R",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Livingston Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "415 Airport Rd, Livingston, TX 77351",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Livingston",
+      "state": "TX",
+      "airport_name": "Livingston Municipal Airport",
+      "icao": "K00R",
+      "iata": "00R",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"414449f70b2ff659\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLUD",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Decatur Jet Center",
+      "phone": "940-627-1050",
+      "website": "https://decaturjetcenter.com/",
+      "email": "fly@decaturjetcenter.com",
+      "street_address": "351 Airport Rd Suite 2, Decatur, TX 76234",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Decatur",
+      "state": "TX",
+      "airport_name": "Decatur Municipal Airport",
+      "icao": "KLUD",
+      "iata": "LUD",
+      "region": "US",
+      "services": "Jet A and 100LL, self-serve and full-serve",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"28bcc72396933a37\""
+}

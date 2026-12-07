@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KT30",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "McKinley Aerial Service",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "5105 TX-581 Spur, Pearsall, TX 78061",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Pearsall",
+      "state": "TX",
+      "airport_name": "McKinley Field",
+      "icao": "KT30",
+      "iata": "T30",
+      "region": "US",
+      "services": "Aviation fuel (A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"8401fb85e47cf641\""
+}

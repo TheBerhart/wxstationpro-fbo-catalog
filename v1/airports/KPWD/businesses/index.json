@@ -3,7 +3,7 @@
   "airport_ident": "KPWD",
   "updated_at": "2026-01-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T22:00:43.426Z",
+  "generated_at": "2026-12-07T18:10:21.208Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-01-01"
     }
   ],
-  "etag": "\"e35c73c7d4ce0a0b\""
+  "etag": "\"4e209276a37cccee\""
 }

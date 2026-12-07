@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOCH",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "A L Mangham Jr Regional Airport",
+      "phone": "(936) 560-9567",
+      "website": "https://nactx.us/634/Airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Full service M-F 8 a.m.-5 p.m., Sat-Sun 8 a.m.-4 p.m.; self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Nacogdoches",
+      "state": "TX",
+      "airport_name": "Nacogdoches A L Mangham Jr Regional Airport",
+      "icao": "KOCH",
+      "iata": "OCH",
+      "region": "US",
+      "services": "100LL and Jet A, full-service and 24-hour self-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"f7fdccdd495a8082\""
+}

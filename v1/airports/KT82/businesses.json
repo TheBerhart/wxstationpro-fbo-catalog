@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KT82",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fredericksburg FBO",
+      "phone": "(830) 997-3313",
+      "website": "https://www.fredericksburgfbo.com/",
+      "email": "fbgfbo@fredericksburgfbo.com",
+      "street_address": "217 Airport Road, Fredericksburg, TX 78624",
+      "hours": "08:00-18:00 Sunday-Saturday; self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Fredericksburg",
+      "state": "TX",
+      "airport_name": "Gillespie County Airport",
+      "icao": "KT82",
+      "iata": "T82",
+      "region": "US",
+      "services": "100LL and Jet A, full-serve and 24-hour self-serve; line service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"e2b54863d0e63317\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCVB",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Castroville Municipal Airport",
+      "phone": "830-538-4260",
+      "website": "https://www.castrovilletx.gov/2338/Castroville-Municipal-Airport",
+      "email": null,
+      "street_address": "10500 Airport Rd, Castroville, TX 78009",
+      "hours": "Jet A full service Mon-Fri 8am-4pm; after hours and weekends by appointment",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Castroville",
+      "state": "TX",
+      "airport_name": "Castroville Municipal Airport",
+      "icao": "KCVB",
+      "iata": "CVB",
+      "region": "US",
+      "services": "100LL self-service; Jet A full-service Mon-Fri 8am-4pm, after hours by appointment; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"c108c882f2992f04\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KT89",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lajitas International Airport",
+      "phone": "(432) 424-5344",
+      "website": "https://www.lajitasgolfresort.com/airport/",
+      "email": null,
+      "street_address": null,
+      "hours": "Day operations only",
+      "freq": null,
+      "plus_code": null,
+      "city": "Lajitas",
+      "state": "TX",
+      "airport_name": "Lajitas International Airport",
+      "icao": "KT89",
+      "iata": "T89",
+      "region": "US",
+      "services": "Full-service 100LL and Jet A+; tie-downs; transportation to the resort",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"9a338a2528c5e1b8\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KT74",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Taylor Municipal Airport",
+      "phone": "512-352-5747",
+      "website": "https://www.taylortx.gov/514/Airport",
+      "email": null,
+      "street_address": "303 Airport Rd, Taylor, TX 76574",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Taylor",
+      "state": "TX",
+      "airport_name": "Taylor Municipal Airport",
+      "icao": "KT74",
+      "iata": "T74",
+      "region": "US",
+      "services": "100LL and Jet A (per TxDOT); pilot lounge 24/7",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"5115052d52a4f454\""
+}

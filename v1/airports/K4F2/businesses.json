@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4F2",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Panola County-Sharpe Field",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1305 US-79, Carthage, TX 75633",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Carthage",
+      "state": "TX",
+      "airport_name": "Panola County-Sharpe Field",
+      "icao": "K4F2",
+      "iata": "4F2",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"6ebd5eda5bc829cc\""
+}

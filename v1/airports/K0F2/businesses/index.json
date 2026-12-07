@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0F2",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bowie Municipal Airport",
+      "phone": "940-841-4448",
+      "website": "https://www.cityofbowietx.com/66/Airport",
+      "email": null,
+      "street_address": "522 Private Road, Bowie, TX 76230",
+      "hours": "Office Monday-Friday 7:30am-4:30pm; fuel 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "Bowie",
+      "state": "TX",
+      "airport_name": "Bowie Municipal Airport",
+      "icao": "K0F2",
+      "iata": "0F2",
+      "region": "US",
+      "services": "100LL and Jet A, self-service and full-service; courtesy cars; emergency hangar space",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"e64cae81eac677f3\""
+}

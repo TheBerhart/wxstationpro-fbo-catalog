@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3T5",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fayette Aero",
+      "phone": "979-242-3316",
+      "website": "https://fayetteaero.com/",
+      "email": null,
+      "street_address": "840 Airport Rd, LaGrange, TX 78945",
+      "hours": "Self-serve 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "La Grange",
+      "state": "TX",
+      "airport_name": "Fayette Regional Air Center",
+      "icao": "K3T5",
+      "iata": "3T5",
+      "region": "US",
+      "services": "100LL (Avfuel) self-service 24 hours; Jet A full service with prior notice",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"483c1937980d6eea\""
+}

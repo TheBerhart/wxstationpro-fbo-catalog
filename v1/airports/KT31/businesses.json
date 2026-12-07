@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KT31",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "AC Fuels",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "134 Aero Country Road, McKinney, TX 75071",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "McKinney",
+      "state": "TX",
+      "airport_name": "Aero Country Airport",
+      "icao": "KT31",
+      "iata": "T31",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"d2edb6546f45ac13\""
+}

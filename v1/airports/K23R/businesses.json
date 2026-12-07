@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K23R",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Devine Municipal Airport",
+      "phone": "(830) 663-2804",
+      "website": "https://cityofdevine.org/municipal-services/municipal-airport-2/",
+      "email": null,
+      "street_address": "329 CR 767, Devine, TX 78016",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Devine",
+      "state": "TX",
+      "airport_name": "Devine Municipal Airport",
+      "icao": "K23R",
+      "iata": "23R",
+      "region": "US",
+      "services": "100LL self-service fuel farm",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"9765d031153358cf\""
+}

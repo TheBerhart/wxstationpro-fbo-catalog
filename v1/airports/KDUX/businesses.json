@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDUX",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Moore County Airport",
+      "phone": null,
+      "website": "https://www.co.moore.tx.us/page/moore.airport",
+      "email": null,
+      "street_address": "5932 US Highway 87, Dumas, TX 79029",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Dumas",
+      "state": "TX",
+      "airport_name": "Moore County Airport",
+      "icao": "KDUX",
+      "iata": "DUX",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"fdf59c38a215443c\""
+}

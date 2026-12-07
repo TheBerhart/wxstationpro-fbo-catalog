@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KBRO",
-  "updated_at": "2026-10-02T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T22:00:43.426Z",
-  "count": 1,
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Hunt PanAm Aviation",
@@ -27,7 +27,29 @@
       "confidence": "high",
       "source": "operator_website",
       "source_updated_at": "2026-10-02"
+    },
+    {
+      "name": "Southmost Aviation",
+      "phone": "(956) 542-5852",
+      "website": "https://southmostaviation.net/",
+      "email": null,
+      "street_address": "700 Amelia Earhart Dr, Brownsville, TX 78521",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Brownsville",
+      "state": "TX",
+      "airport_name": "Brownsville-South Padre Island International Airport",
+      "icao": "KBRO",
+      "iata": "BRO",
+      "region": "US",
+      "services": "FBO (fuel per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
     }
   ],
-  "etag": "\"85fe93d2a623cef8\""
+  "etag": "\"cd1e0b05c53a3cf9\""
 }

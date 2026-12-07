@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KT00",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Chambers County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "336 Airport Rd, Anahuac, TX 77514",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Anahuac",
+      "state": "TX",
+      "airport_name": "Chambers County Airport",
+      "icao": "KT00",
+      "iata": "T00",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A, A1+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"30281afa141d4be6\""
+}

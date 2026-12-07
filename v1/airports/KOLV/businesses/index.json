@@ -3,7 +3,7 @@
   "airport_ident": "KOLV",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T22:00:43.426Z",
+  "generated_at": "2026-12-07T18:10:21.208Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"1b9243b5bc3d142b\""
+  "etag": "\"f8ae52d38d0ec2c4\""
 }

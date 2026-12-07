@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K10X",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ox Ranch Airport",
+      "phone": "(830) 275-4962",
+      "website": "https://oxranchairport.com/",
+      "email": "info@oxranchairport.com",
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Uvalde",
+      "state": "TX",
+      "airport_name": "Ox Ranch Airport",
+      "icao": "K10X",
+      "iata": "10X",
+      "region": "US",
+      "services": "Jet A-1 for purchase on site (inquire with airport manager)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"e533b9c991cc4a5d\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPEQ",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Crosby Flying Services",
+      "phone": "(432) 447-2488",
+      "website": "https://www.crosbyflying.com/",
+      "email": "peq@flycrosby.com",
+      "street_address": "3110 Manahan Street, Pecos, TX 79772",
+      "hours": "8am-6pm; after-hours call-out available",
+      "freq": null,
+      "plus_code": null,
+      "city": "Pecos",
+      "state": "TX",
+      "airport_name": "Pecos Municipal Airport",
+      "icao": "KPEQ",
+      "iata": "PEQ",
+      "region": "US",
+      "services": "FBO; 100LL and Jet A (per TxDOT); maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"07c03383de71d117\""
+}

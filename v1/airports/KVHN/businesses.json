@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KVHN",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "West Texas Aviation",
+      "phone": "(432) 283-2237",
+      "website": "https://westtexasaviation.net/",
+      "email": null,
+      "street_address": "100 Airport Rd, Van Horn, TX 79855",
+      "hours": null,
+      "freq": "119.92",
+      "plus_code": null,
+      "city": "Van Horn",
+      "state": "TX",
+      "airport_name": "Culberson County Airport",
+      "icao": "KVHN",
+      "iata": "VHN",
+      "region": "US",
+      "services": "100LL and Jet A (per TxDOT); rental cars; hangar; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"eaaaef9dba747d37\""
+}

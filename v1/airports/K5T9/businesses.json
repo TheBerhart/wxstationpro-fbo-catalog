@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K5T9",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bravo Aero Services",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Eagle Pass",
+      "state": "TX",
+      "airport_name": "Maverick County Memorial International Airport",
+      "icao": "K5T9",
+      "iata": "5T9",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"fd7e3fefff784333\""
+}

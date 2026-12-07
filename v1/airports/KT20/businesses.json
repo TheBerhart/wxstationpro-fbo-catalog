@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KT20",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Roger M Dreyer Memorial Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Gonzales",
+      "state": "TX",
+      "airport_name": "Roger M Dreyer Memorial Airport",
+      "icao": "KT20",
+      "iata": "T20",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"c04a2dda528db840\""
+}

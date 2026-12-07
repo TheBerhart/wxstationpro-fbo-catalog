@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLXY",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Trim-Aire Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "4819 N Hwy 14, Mexia, TX 76667",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Mexia",
+      "state": "TX",
+      "airport_name": "Mexia-Limestone County Airport",
+      "icao": "KLXY",
+      "iata": "LXY",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A1+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"8bfd4bf7e0e70989\""
+}

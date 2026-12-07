@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KRBD",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-06T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-04T22:00:43.426Z",
-  "count": 1,
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Ambassador Aviation",
@@ -27,7 +27,29 @@
       "confidence": "medium",
       "source": "google_places|operator_website",
       "source_updated_at": "2026-10-20"
+    },
+    {
+      "name": "Jet Access",
+      "phone": "(817) 532-5080",
+      "website": "https://www.flyjetaccess.com/fbo-locations/dallas-executive-airport-rbd/",
+      "email": null,
+      "street_address": "5535 Boulder Drive, Dallas, TX 75237",
+      "hours": "Daily 6:00 AM-10:00 PM; after-hours service available",
+      "freq": null,
+      "plus_code": null,
+      "city": "Dallas",
+      "state": "TX",
+      "airport_name": "Dallas Executive Airport",
+      "icao": "KRBD",
+      "iata": "RBD",
+      "region": "US",
+      "services": "Jet A and 100LL; pilot lounge; sleep rooms; conference rooms; rental cars; catering",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-06"
     }
   ],
-  "etag": "\"10d12adfffda9f86\""
+  "etag": "\"f645d7c1e3ce8458\""
 }

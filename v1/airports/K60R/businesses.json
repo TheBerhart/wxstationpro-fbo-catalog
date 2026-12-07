@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K60R",
+  "updated_at": "2026-12-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Spinner Aviation",
+      "phone": "(979) 429-3835",
+      "website": "https://spinneraviation.com/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Navasota",
+      "state": "TX",
+      "airport_name": "Navasota Municipal Airport",
+      "icao": "K60R",
+      "iata": "60R",
+      "region": "US",
+      "services": "FBO: 100LL and Jet A (per TxDOT); flight planning lounge; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-06"
+    }
+  ],
+  "etag": "\"ff6947fc7e311318\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGVT",
+  "updated_at": "2026-11-02T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Greenville Aviation",
+      "phone": "903-457-2960",
+      "website": null,
+      "email": null,
+      "street_address": "101 Majors Rd, Greenville, TX 75403",
+      "hours": null,
+      "freq": "122.95",
+      "plus_code": null,
+      "city": "Greenville",
+      "state": "TX",
+      "airport_name": "Majors Airport",
+      "icao": "KGVT",
+      "iata": "GVT",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-02"
+    }
+  ],
+  "etag": "\"0e2d0ac47e34f8dc\""
+}

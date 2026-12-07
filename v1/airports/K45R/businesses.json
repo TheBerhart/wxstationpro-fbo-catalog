@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K45R",
+  "updated_at": "2026-10-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hardin County Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "2084 Joe Register Road, Kountze, TX 77625",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Kountze",
+      "state": "TX",
+      "airport_name": "Hawthorne Field",
+      "icao": "K45R",
+      "iata": "45R",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-10-01"
+    }
+  ],
+  "etag": "\"e97d258607953360\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3F9",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-07T18:10:21.208Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mineola Wisener Field",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1412 Country Club Dr, Mineola, TX 75773",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Mineola",
+      "state": "TX",
+      "airport_name": "Mineola Wisener Field",
+      "icao": "K3F9",
+      "iata": "3F9",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"5f690c586f921a2f\""
+}
