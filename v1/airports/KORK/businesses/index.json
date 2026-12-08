@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KORK",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "North Little Rock Jet Center",
+      "phone": "501-833-5600",
+      "website": "https://www.nlrjetcenter.com/",
+      "email": "info@nlrjetcenter.com",
+      "street_address": "8240 Remount Rd, North Little Rock, AR 72118",
+      "hours": "7:30 AM-5:00 PM",
+      "freq": null,
+      "plus_code": null,
+      "city": "North Little Rock",
+      "state": "AR",
+      "airport_name": "North Little Rock Municipal Airport",
+      "icao": "KORK",
+      "iata": "ORK",
+      "region": "US",
+      "services": "Full-service Jet A; self-service Avgas; courtesy and rental cars; catering; crew lounge with showers; GPU; oxygen; lav service; maintenance; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"16789ca864f7821f\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLXN",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Jim Kelly Field",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1501 North Airport Rd., Lexington, NE 68850",
+      "hours": "0800 - 1700 Mon - Fri / 0800 - 1200 Sat",
+      "freq": null,
+      "plus_code": null,
+      "city": "Lexington",
+      "state": "NE",
+      "airport_name": "Jim Kelly Field",
+      "icao": "KLXN",
+      "iata": "LXN",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"4366b443c5d8d980\""
+}

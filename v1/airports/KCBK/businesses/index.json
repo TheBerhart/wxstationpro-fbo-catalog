@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCBK",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "MC Aviation Services",
+      "phone": "785-460-4438",
+      "website": null,
+      "email": null,
+      "street_address": "5 Airport Plaza, Colby, KS 67701",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Colby",
+      "state": "KS",
+      "airport_name": "Shalz Field",
+      "icao": "KCBK",
+      "iata": "CBK",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A1+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"8ea1d7f96b3307f9\""
+}

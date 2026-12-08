@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCNU",
+  "updated_at": "2026-11-12T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Chanute Martin Johnson Airport",
+      "phone": "620-431-5296",
+      "website": "https://www.chanute.org/65/Airport",
+      "email": null,
+      "street_address": "800 Country Club Rd, Chanute, KS 66720",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Chanute",
+      "state": "KS",
+      "airport_name": "Chanute Martin Johnson Airport",
+      "icao": "KCNU",
+      "iata": "CNU",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-12"
+    }
+  ],
+  "etag": "\"ee59486852dd6f04\""
+}

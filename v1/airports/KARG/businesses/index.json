@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KARG",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Walnut Ridge Regional Airport",
+      "phone": "870-886-5432",
+      "website": "https://cityofwalnutridge.gov/departments/department#airport",
+      "email": null,
+      "street_address": "11 Skywatch, Walnut Ridge, AR 72476",
+      "hours": "Fuel counter 8:00 am-5:00 pm daily; phone answered 24 hours; call-out fee after hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Walnut Ridge",
+      "state": "AR",
+      "airport_name": "Walnut Ridge Regional Airport",
+      "icao": "KARG",
+      "iata": "ARG",
+      "region": "US",
+      "services": "100LL and Jet A, full service by truck; Titan contract fuel accepted for Jet A; fuel counter 8 am-5 pm",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"f21bb4cfa42867fa\""
+}

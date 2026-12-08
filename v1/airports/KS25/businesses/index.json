@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KS25",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Watford AeroService",
+      "phone": "701-300-3045",
+      "website": "https://www.watfordaero.com/fbo",
+      "email": "Manager@watfordaeroservice.com",
+      "street_address": "300 12th Street NE, Hangar #5, Watford City, ND 58854",
+      "hours": "Monday-Friday 0800-1700; weekends and nights on call; self-serve 100LL and Jet A 24/7 with credit card",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Watford City",
+      "state": "ND",
+      "airport_name": "Watford City Municipal Airport",
+      "icao": "KS25",
+      "iata": "S25",
+      "region": "US",
+      "services": "100LL and Jet A (full service weekdays; self-serve 24/7 with credit card); hangar and tie-downs; courtesy cars; pilot lounge; Wi-Fi; aircraft rental",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"6651c568e6540fa0\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K7K7",
+  "updated_at": "2026-03-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Graham Field",
+      "phone": "605-232-4830",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "North Sioux City",
+      "state": "SD",
+      "airport_name": "Graham Field",
+      "icao": "K7K7",
+      "iata": "7K7",
+      "region": "US",
+      "services": "100LL and Jet A; 24-hour charge-card fuel; courtesy car; attended weekdays",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-03-03"
+    }
+  ],
+  "etag": "\"3e6f5ed5a6336370\""
+}

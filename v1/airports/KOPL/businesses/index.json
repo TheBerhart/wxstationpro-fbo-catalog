@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOPL",
+  "updated_at": "2025-03-12T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "St Landry Parish Airport",
+      "phone": "(337) 407-1551",
+      "website": null,
+      "email": null,
+      "street_address": "299 Hangar Road, Opelousas, LA 70570",
+      "hours": "Mon-Fri 8:00 AM-4:30 PM; Sat 8:00 AM-12:00 PM",
+      "freq": null,
+      "plus_code": null,
+      "city": "Opelousas",
+      "state": "LA",
+      "airport_name": "St Landry Parish Airport",
+      "icao": "KOPL",
+      "iata": "OPL",
+      "region": "US",
+      "services": "100LL and Jet A; aircraft parking; passenger terminal and lounge; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-03-12"
+    }
+  ],
+  "etag": "\"26706541ed279cf2\""
+}

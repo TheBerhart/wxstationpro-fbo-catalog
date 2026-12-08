@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOUN",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cruise Aviation",
+      "phone": "405-360-3900",
+      "website": "https://www.cruiseaviation.com/",
+      "email": "LineService@CruiseAviation.com",
+      "street_address": "1700 Lexington Ave Ste 109, Norman, OK 73069",
+      "hours": "0700-2200 Central, 7 days/week",
+      "freq": "122.95",
+      "plus_code": "86746GRJ+9QG",
+      "city": "Norman",
+      "state": "OK",
+      "airport_name": "University of Oklahoma Westheimer Airport",
+      "icao": "KOUN",
+      "iata": "OUN",
+      "region": "US",
+      "services": "100LL and Jet A; FBO line service; fuel cards accepted (Phillips 66, MultiService, AVCard, government AIRCard)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"ff9cfdb48daf6f5a\""
+}

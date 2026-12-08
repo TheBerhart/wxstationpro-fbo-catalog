@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOWP",
+  "updated_at": "2026-11-06T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "William R. Pogue Municipal Airport",
+      "phone": "918-246-2605",
+      "website": null,
+      "email": null,
+      "street_address": "3200 N Airport Rd, Sand Springs, OK 74063",
+      "hours": "24 hours/7 days with credit card",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Sand Springs",
+      "state": "OK",
+      "airport_name": "William R. Pogue Municipal Airport",
+      "icao": "KOWP",
+      "iata": "OWP",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR), 24/7 with credit card (Phillips 66 locator)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-06"
+    }
+  ],
+  "etag": "\"fc826d3726564659\""
+}

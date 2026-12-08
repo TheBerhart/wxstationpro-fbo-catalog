@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGGF",
+  "updated_at": "2025-10-26T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Grant Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "0800 - 1630 Mon - Fri / 0800 - 1500 Sat",
+      "freq": null,
+      "plus_code": null,
+      "city": "Grant",
+      "state": "NE",
+      "airport_name": "Grant Municipal Airport",
+      "icao": "KGGF",
+      "iata": "GGF",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-10-26"
+    }
+  ],
+  "etag": "\"b01ac653d125a47d\""
+}

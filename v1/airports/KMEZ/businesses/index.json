@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMEZ",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mena Air Center",
+      "phone": "479-394-5800",
+      "website": "https://menaaircenter.com/",
+      "email": "fbo@menaaircenter.com",
+      "street_address": "122 Flight Ln, Mena, AR 71953",
+      "hours": "Mon-Fri 7:30-5:30; Sat 9-4; Sun on call",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Mena",
+      "state": "AR",
+      "airport_name": "Mena Intermountain Municipal Airport",
+      "icao": "KMEZ",
+      "iata": "MEZ",
+      "region": "US",
+      "services": "100LL and Jet A (Shell brand); courtesy car; lounge; catering; tie-downs; after-hours fueling",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"cb41d3828ed70457\""
+}

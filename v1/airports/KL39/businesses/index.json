@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KL39",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Leesville Municipal Airport",
+      "phone": "337-238-5968",
+      "website": "https://www.leesvillela.gov/Facilities/Facility/Details/Leesville-Municipal-Airport-12",
+      "email": null,
+      "street_address": "424 Airport Rd, Leesville, LA 71446",
+      "hours": "Self-service fuel 24 hours; manager part-time on call",
+      "freq": null,
+      "plus_code": null,
+      "city": "Leesville",
+      "state": "LA",
+      "airport_name": "Leesville Municipal Airport",
+      "icao": "KL39",
+      "iata": "L39",
+      "region": "US",
+      "services": "Jet A and 100LL; self-service fuel 24 hrs with credit card; assisted fueling and ground handling with advance notice; terminal lobby; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"7e2861cc4140540a\""
+}

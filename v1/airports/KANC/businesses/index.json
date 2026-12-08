@@ -3,7 +3,7 @@
   "airport_ident": "KANC",
   "updated_at": "2026-09-10T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
+  "generated_at": "2026-12-08T15:29:58.548Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-10"
     }
   ],
-  "etag": "\"a881aa012e7e7455\""
+  "etag": "\"0307d9df96e1f7c3\""
 }

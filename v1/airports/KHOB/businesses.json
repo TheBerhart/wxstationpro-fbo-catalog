@@ -3,7 +3,7 @@
   "airport_ident": "KHOB",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
+  "generated_at": "2026-12-08T15:29:58.548Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"4afc03d6136b7074\""
+  "etag": "\"3ac4118f4b448e2a\""
 }

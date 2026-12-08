@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCZD",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mid State Aviation",
+      "phone": "(308) 784-3868",
+      "website": "https://www.mid-stateaviation.com/",
+      "email": "info@mid-stateaviation.com",
+      "street_address": "1304 W Hwy 30, Cozad, NE",
+      "hours": "Office 8:00 AM-5:00 PM; self-serve fuel",
+      "freq": null,
+      "plus_code": null,
+      "city": "Cozad",
+      "state": "NE",
+      "airport_name": "Cozad Municipal Airport",
+      "icao": "KCZD",
+      "iata": "CZD",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"894087fdbe100911\""
+}

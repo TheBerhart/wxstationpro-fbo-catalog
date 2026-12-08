@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KANW",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ainsworth Regional Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "87998 423rd Street, Ainsworth, NE 69210",
+      "hours": "0800 - 1700",
+      "freq": null,
+      "plus_code": null,
+      "city": "Ainsworth",
+      "state": "NE",
+      "airport_name": "Ainsworth Regional Airport",
+      "icao": "KANW",
+      "iata": "ANW",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"6d5a6f5c5e147ae9\""
+}

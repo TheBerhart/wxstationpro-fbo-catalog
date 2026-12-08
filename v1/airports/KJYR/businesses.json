@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJYR",
+  "updated_at": "2026-11-23T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "York Aviation",
+      "phone": "402-363-2660",
+      "website": null,
+      "email": null,
+      "street_address": "1112 Highway 34, York, NE 68467",
+      "hours": "0700 - 1700 Daily",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "York",
+      "state": "NE",
+      "airport_name": "York Municipal Airport",
+      "icao": "KJYR",
+      "iata": "JYR",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-23"
+    }
+  ],
+  "etag": "\"b3bda3b55412f833\""
+}

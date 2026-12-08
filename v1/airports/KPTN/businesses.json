@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPTN",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Perry Flying Center",
+      "phone": "(985) 395-4501",
+      "website": "https://perryflyingcenter.com/",
+      "email": null,
+      "street_address": "3884 Airport Road, Patterson, LA 70392",
+      "hours": "05:00-17:00 7 days; full-service fuel 24 hours with after-hours call-out fee",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Patterson",
+      "state": "LA",
+      "airport_name": "Harry P. Williams Memorial Airport",
+      "icao": "KPTN",
+      "iata": "PTN",
+      "region": "US",
+      "services": "Jet A and 100LL; full service 24 hrs (after-hours call-out fee); ground power units; aircraft maintenance; pilot lounge; courtesy vehicles; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"8a50e7242e9fee39\""
+}

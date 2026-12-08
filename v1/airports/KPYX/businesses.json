@@ -3,7 +3,7 @@
   "airport_ident": "KPYX",
   "updated_at": "2026-10-28T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
+  "generated_at": "2026-12-08T15:29:58.548Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-28"
     }
   ],
-  "etag": "\"cbe9e45b325703bd\""
+  "etag": "\"6129ea810c26cb9b\""
 }

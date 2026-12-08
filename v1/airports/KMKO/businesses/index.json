@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMKO",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Davis Field Aviation",
+      "phone": "918-682-4101",
+      "website": "https://davisfieldaviation.com/",
+      "email": "hello@davisfieldaviation.com",
+      "street_address": "1200 Sabre St, Muskogee, OK 74403",
+      "hours": "Fuel 24/7; after-hours call-out",
+      "freq": null,
+      "plus_code": "8676MJ6R+87X",
+      "city": "Muskogee",
+      "state": "OK",
+      "airport_name": "Muskogee-Davis Regional Airport",
+      "icao": "KMKO",
+      "iata": "MKO",
+      "region": "US",
+      "services": "100LL self-serve and full service 24/7; hangars; ground support; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"51d8b88d3496da1c\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCNK",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Blosser Municipal Airport",
+      "phone": null,
+      "website": "https://www.concordiaks.org/departments/public_works/airport_operations.php",
+      "email": null,
+      "street_address": null,
+      "hours": "Fuel 24 hours by credit card; attended Mon-Fri 0800-1600",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Concordia",
+      "state": "KS",
+      "airport_name": "Blosser Municipal Airport",
+      "icao": "KCNK",
+      "iata": "CNK",
+      "region": "US",
+      "services": "100LL, Jet A (self-serve, 24 hours by credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"2736687daa501914\""
+}

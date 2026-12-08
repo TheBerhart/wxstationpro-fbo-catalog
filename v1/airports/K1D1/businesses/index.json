@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1D1",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Milbank Municipal Airport",
+      "phone": "605-432-9575",
+      "website": "https://www.milbanksd.gov/169/Milbank-Municipal-Airport",
+      "email": null,
+      "street_address": "14871 482nd Ave, Milbank, SD 57252",
+      "hours": "Self-serve fuel 24 hours; attended 8am-5pm Mon-Fri",
+      "freq": null,
+      "plus_code": null,
+      "city": "Milbank",
+      "state": "SD",
+      "airport_name": "Milbank Municipal Airport",
+      "icao": "K1D1",
+      "iata": "1D1",
+      "region": "US",
+      "services": "100LL; 24-hour self-service fuel with credit card; hangar and tie-down",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"c15bdd199810c37b\""
+}

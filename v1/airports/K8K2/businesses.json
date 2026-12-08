@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K8K2",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Harper Municipal Airport",
+      "phone": "620-896-2606",
+      "website": "https://www.cityofharper.com/20841/Airport",
+      "email": null,
+      "street_address": "881 N Hwy 14, Harper, KS 67058",
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Harper",
+      "state": "KS",
+      "airport_name": "Harper Municipal Airport",
+      "icao": "K8K2",
+      "iata": "8K2",
+      "region": "US",
+      "services": "100LL (unattended)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"5dfdf4bf7a3963eb\""
+}

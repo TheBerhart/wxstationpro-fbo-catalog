@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KY14",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Legacy Aviation",
+      "phone": "605-368-2841",
+      "website": "https://www.legacyaviationsd.com/",
+      "email": "office@legacyaviationsd.com",
+      "street_address": "47010 Great Plains Pl, Tea, SD 57064",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Tea",
+      "state": "SD",
+      "airport_name": "Marv Skie-Lincoln County Airport",
+      "icao": "KY14",
+      "iata": "Y14",
+      "region": "US",
+      "services": "Full and self-serve fuel; flight school; maintenance; charter; no landing, ramp or tie-down fees",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"9751e29aa5747187\""
+}

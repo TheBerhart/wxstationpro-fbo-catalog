@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K97Y",
+  "updated_at": "2025-10-26T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Genoa Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Unattended",
+      "freq": null,
+      "plus_code": null,
+      "city": "Genoa",
+      "state": "NE",
+      "airport_name": "Genoa Municipal Airport",
+      "icao": "K97Y",
+      "iata": "97Y",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-10-26"
+    }
+  ],
+  "etag": "\"d5392c708bfb49b5\""
+}

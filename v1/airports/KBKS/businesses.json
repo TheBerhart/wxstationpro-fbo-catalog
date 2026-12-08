@@ -3,7 +3,7 @@
   "airport_ident": "KBKS",
   "updated_at": "2026-10-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
+  "generated_at": "2026-12-08T15:29:58.548Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-01"
     }
   ],
-  "etag": "\"096b04fb395de40a\""
+  "etag": "\"7fa944bb47b859f1\""
 }

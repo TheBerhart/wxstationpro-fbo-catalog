@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K9M8",
+  "updated_at": "2026-11-28T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sheridan-Grant County Regional Airport",
+      "phone": "870-941-9595",
+      "website": null,
+      "email": null,
+      "street_address": "233 Airport Rd, Sheridan, AR 72150",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Sheridan",
+      "state": "AR",
+      "airport_name": "Sheridan-Grant County Regional Airport",
+      "icao": "K9M8",
+      "iata": "9M8",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-28"
+    }
+  ],
+  "etag": "\"6db3368d0802c2fc\""
+}

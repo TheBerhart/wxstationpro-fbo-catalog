@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPMV",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Plattsmouth Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "411 Church Rd, Plattsmouth, NE 68048",
+      "hours": "0800 - 1700",
+      "freq": null,
+      "plus_code": "86G6X33M+M7Q",
+      "city": "Plattsmouth",
+      "state": "NE",
+      "airport_name": "Plattsmouth Municipal Airport",
+      "icao": "KPMV",
+      "iata": "PMV",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"d7d59faff9646475\""
+}

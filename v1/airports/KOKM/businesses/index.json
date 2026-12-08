@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOKM",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Okmulgee Regional Airport",
+      "phone": "918-756-0412",
+      "website": null,
+      "email": "airport@okmcity.net",
+      "street_address": "100 E Airport Rd, Okmulgee, OK 74447",
+      "hours": "Self-serve 24/7 with credit card; assisted 8am-5pm Mon-Sat",
+      "freq": "123",
+      "plus_code": null,
+      "city": "Okmulgee",
+      "state": "OK",
+      "airport_name": "Okmulgee Regional Airport",
+      "icao": "KOKM",
+      "iata": "OKM",
+      "region": "US",
+      "services": "Jet A with Prist premixed, 24/7 self-serve with credit card (Phillips 66 locator); 100LL per FAA NASR",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"6a3b2ac7d0a87aba\""
+}

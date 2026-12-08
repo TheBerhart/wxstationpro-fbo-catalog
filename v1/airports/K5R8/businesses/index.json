@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K5R8",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "DeQuincy Industrial Airpark",
+      "phone": "337-660-3488",
+      "website": "https://dequincyairport.com/",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 100LL 24/7",
+      "freq": null,
+      "plus_code": null,
+      "city": "De Quincy",
+      "state": "LA",
+      "airport_name": "DeQuincy Industrial Airpark",
+      "icao": "K5R8",
+      "iata": "5R8",
+      "region": "US",
+      "services": "100LL self-serve 24/7 with credit card; courtesy car; pilots lounge; tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"b7ab3c4941eaf899\""
+}

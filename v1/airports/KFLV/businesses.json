@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFLV",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Fort Leavenworth Aviation",
+      "phone": "913-651-0111",
+      "website": null,
+      "email": null,
+      "street_address": "950 Chief Joseph Loop, Fort Leavenworth, KS 66027",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Fort Leavenworth",
+      "state": "KS",
+      "airport_name": "Sherman Army Airfield",
+      "icao": "KFLV",
+      "iata": "FLV",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A, A1+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"bc22434bb2924e9a\""
+}

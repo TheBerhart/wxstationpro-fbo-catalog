@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSNL",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Shawnee Regional Airport",
+      "phone": "405-878-1633",
+      "website": "https://www.shawneeok.org/airport.php",
+      "email": "COS.Airport@Shawneeok.org",
+      "street_address": "2202 Airport Dr, Shawnee, OK 74804",
+      "hours": "FBO 0800-1700 weekdays; self-serve 24/7",
+      "freq": "122.7",
+      "plus_code": "86759345+FVP",
+      "city": "Shawnee",
+      "state": "OK",
+      "airport_name": "Shawnee Regional Airport",
+      "icao": "KSNL",
+      "iata": "SNL",
+      "region": "US",
+      "services": "Full-service Jet A and 100LL during FBO hours; self-serve fuel 24/7 with credit card; call-back service by reservation",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"034e70aa279c53c0\""
+}

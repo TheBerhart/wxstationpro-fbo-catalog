@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KK81",
+  "updated_at": "2026-05-11T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Miami County Airport",
+      "phone": "913-755-2345",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": "86C7G3PH+JH2",
+      "city": "Paola",
+      "state": "KS",
+      "airport_name": "Miami County Airport",
+      "icao": "KK81",
+      "iata": "K81",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-05-11"
+    }
+  ],
+  "etag": "\"f667e2c560068ef5\""
+}

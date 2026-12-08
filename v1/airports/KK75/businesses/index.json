@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KK75",
+  "updated_at": "2026-05-11T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Osborne Municipal Airport",
+      "phone": "785-346-2926",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Osborne",
+      "state": "KS",
+      "airport_name": "Osborne Municipal Airport",
+      "icao": "KK75",
+      "iata": "K75",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-05-11"
+    }
+  ],
+  "etag": "\"d0d4f0896a73894e\""
+}

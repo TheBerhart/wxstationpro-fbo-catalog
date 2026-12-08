@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHRU",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Herington Regional Airport",
+      "phone": "785-258-2271",
+      "website": "https://www.cityofherington.com/1212/Airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Herington",
+      "state": "KS",
+      "airport_name": "Herington Regional Airport",
+      "icao": "KHRU",
+      "iata": "HRU",
+      "region": "US",
+      "services": "100LL (self-service 24 hours by credit card per KDOT)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"d9619c68ba60d821\""
+}

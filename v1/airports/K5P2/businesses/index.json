@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K5P2",
+  "updated_at": "2026-11-26T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "McLaughlin Municipal Airport",
+      "phone": "605-230-1844",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "McLaughlin",
+      "state": "SD",
+      "airport_name": "McLaughlin Municipal Airport",
+      "icao": "K5P2",
+      "iata": "5P2",
+      "region": "US",
+      "services": "100LL by phone",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-11-26"
+    }
+  ],
+  "etag": "\"42cf7eeb0d2179d1\""
+}

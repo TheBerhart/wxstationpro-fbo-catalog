@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KASD",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Slidell Municipal Airport",
+      "phone": "985-641-7590",
+      "website": "https://myslidell.com/departments/public-operations/airport/",
+      "email": null,
+      "street_address": "62512 Airport Road, Slidell, LA 70460",
+      "hours": "100LL self-serve 24 hours; Jet A full service",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Slidell",
+      "state": "LA",
+      "airport_name": "Slidell Municipal Airport",
+      "icao": "KASD",
+      "iata": "ASD",
+      "region": "US",
+      "services": "100LL self-serve 24 hrs; Jet A full service; tie-downs; hangars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"c5a2e460e657feb9\""
+}

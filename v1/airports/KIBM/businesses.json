@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIBM",
+  "updated_at": "2025-10-26T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Kimball Municipal Airport - Robert E. Arraj Field",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Kimball",
+      "state": "NE",
+      "airport_name": "Kimball Municipal Airport - Robert E. Arraj Field",
+      "icao": "KIBM",
+      "iata": "IBM",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-10-26"
+    }
+  ],
+  "etag": "\"70d117c6def53622\""
+}

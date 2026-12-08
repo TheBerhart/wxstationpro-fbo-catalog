@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCCA",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Dawson Aviation",
+      "phone": "501-745-5300",
+      "website": "https://www.clintonark.com/airport/",
+      "email": null,
+      "street_address": "544 Airport Rd, Clinton, AR 72031",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Clinton",
+      "state": "AR",
+      "airport_name": "Clinton Municipal Airport",
+      "icao": "KCCA",
+      "iata": "CCA",
+      "region": "US",
+      "services": "100LL avgas (no jet fuel), 24/7 credit-card access; hangars and tie-downs",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"6a11ee2dc91b52aa\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHZR",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "False River Regional Airport",
+      "phone": "(225) 638-3192",
+      "website": "https://falseriverregionalairport.com/",
+      "email": null,
+      "street_address": "8662 Airport Dr, New Roads, LA 70760",
+      "hours": "24-hour fast-pay fuel; office Mon-Fri 8:00 AM-4:00 PM per state directory",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "New Roads",
+      "state": "LA",
+      "airport_name": "False River Regional Airport",
+      "icao": "KHZR",
+      "iata": "HZR",
+      "region": "US",
+      "services": "24-hour fast-pay fueling (100LL per FAA NASR); terminal; t-hangars; pilots lounge; courtesy car with prior coordination",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"2164fa614358e198\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJHN",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bear Creek Aviation",
+      "phone": "620-492-2414",
+      "website": null,
+      "email": null,
+      "street_address": "105 N Airport Rd, Johnson City, KS 67855",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Johnson City",
+      "state": "KS",
+      "airport_name": "Stanton County Municipal Airport",
+      "icao": "KJHN",
+      "iata": "JHN",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"cbc856f693e07f86\""
+}

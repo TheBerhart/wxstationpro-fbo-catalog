@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHBC",
+  "updated_at": "2025-02-10T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Mohall Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "806 ND-5, Mohall, ND 58761",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Mohall",
+      "state": "ND",
+      "airport_name": "Mohall Municipal Airport",
+      "icao": "KHBC",
+      "iata": "HBC",
+      "region": "US",
+      "services": "100LL and Jet A self-serve (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-02-10"
+    }
+  ],
+  "etag": "\"124cc64feb58af19\""
+}

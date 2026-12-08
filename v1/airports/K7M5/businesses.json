@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K7M5",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gray Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Ozark",
+      "state": "AR",
+      "airport_name": "Ozark-Franklin County Airport",
+      "icao": "K7M5",
+      "iata": "7M5",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"879d0ebab1b1b6c9\""
+}

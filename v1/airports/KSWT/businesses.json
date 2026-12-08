@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSWT",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Whisler Aviation",
+      "phone": "402-643-2226",
+      "website": "https://whisleraviation.com/",
+      "email": null,
+      "street_address": "1251 280th Road, Seward, NE 68434",
+      "hours": "24-hour credit-card fueling",
+      "freq": null,
+      "plus_code": null,
+      "city": "Seward",
+      "state": "NE",
+      "airport_name": "Seward Municipal Airport",
+      "icao": "KSWT",
+      "iata": "SWT",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"3d039c25a1dfdcb2\""
+}

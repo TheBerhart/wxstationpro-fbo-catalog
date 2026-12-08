@@ -3,7 +3,7 @@
   "airport_ident": "KAUS",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
+  "generated_at": "2026-12-08T15:29:58.548Z",
   "count": 3,
   "businesses": [
     {
@@ -73,5 +73,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"55bd516812a28d7b\""
+  "etag": "\"584df01954d47eef\""
 }

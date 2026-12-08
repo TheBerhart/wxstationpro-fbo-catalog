@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KIER",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Natchitoches Regional Airport",
+      "phone": "(318) 352-0994",
+      "website": "https://www.natchitochesla.gov/government/city-departments/airport/",
+      "email": null,
+      "street_address": "450 Wallenberg Dr, Natchitoches, LA 71457",
+      "hours": "Automated fuel 24 hours; attendant during daylight hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Natchitoches",
+      "state": "LA",
+      "airport_name": "Natchitoches Regional Airport",
+      "icao": "KIER",
+      "iata": "IER",
+      "region": "US",
+      "services": "100LL and Jet A (automated pumps 24 hrs; attendant daylight hours); Jet-A fuel truck; mechanic on call; courtesy cars; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"e62824dfb5678f90\""
+}

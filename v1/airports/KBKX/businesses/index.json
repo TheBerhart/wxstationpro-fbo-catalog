@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBKX",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pheasant's Fury Aviation",
+      "phone": "605-692-2779",
+      "website": "https://pheasantsfury.com/",
+      "email": null,
+      "street_address": "307 W 2nd St S, Brookings, SD 57006",
+      "hours": "Mon-Fri 9am-5pm; Sat-Sun 9am-3pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Brookings",
+      "state": "SD",
+      "airport_name": "Brookings Regional Airport",
+      "icao": "KBKX",
+      "iata": "BKX",
+      "region": "US",
+      "services": "100LL and Jet A; full and self-service fueling; lounge with free WiFi; courtesy car; catering; short-term hangar",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"102d82fedeccd879\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KJBR",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Arkansas Air Center",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Jonesboro",
+      "state": "AR",
+      "airport_name": "Jonesboro Municipal Airport",
+      "icao": "KJBR",
+      "iata": "JBR",
+      "region": "US",
+      "services": "Aviation fuel (100LL, Jet A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"ba5f96eaf8f93e1f\""
+}

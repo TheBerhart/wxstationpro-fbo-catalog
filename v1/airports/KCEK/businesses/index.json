@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCEK",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Crete Aviation",
+      "phone": "402-826-4408",
+      "website": "https://www.crete.ne.gov/vnews/display.v/SEC/Departments%7CMunicipal%20Airport",
+      "email": null,
+      "street_address": "2429 County Road F, Crete, NE 68333",
+      "hours": "0800 - 1800",
+      "freq": null,
+      "plus_code": null,
+      "city": "Crete",
+      "state": "NE",
+      "airport_name": "Crete Municipal Airport",
+      "icao": "KCEK",
+      "iata": "CEK",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"3a0db854baeb3b49\""
+}

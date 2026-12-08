@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K12K",
+  "updated_at": "2025-10-26T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Superior Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "0800 - 1700 Mon - Fri",
+      "freq": null,
+      "plus_code": null,
+      "city": "Superior",
+      "state": "NE",
+      "airport_name": "Superior Municipal Airport",
+      "icao": "K12K",
+      "iata": "12K",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-10-26"
+    }
+  ],
+  "etag": "\"dbf3fa0c5bde0e08\""
+}

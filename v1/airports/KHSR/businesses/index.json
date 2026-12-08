@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHSR",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hot Springs Municipal Airport",
+      "phone": "605-745-3555",
+      "website": "https://hotspringssd.gov/departments/airport/index.php",
+      "email": null,
+      "street_address": "27858 Hwy 385, Hot Springs, SD 57747",
+      "hours": "Self-serve fuel 24/7; attended typically Mon-Fri 8am-5pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Hot Springs",
+      "state": "SD",
+      "airport_name": "Hot Springs Municipal Airport",
+      "icao": "KHSR",
+      "iata": "HSR",
+      "region": "US",
+      "services": "100LL; 24/7 credit-card self-serve pump; pilot lounge; restrooms; Wi-Fi; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"c96b48cbd9c8cee2\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOWI",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ottawa Municipal Airport",
+      "phone": "785-242-5310",
+      "website": "https://www.ottawaks.gov/236/Airport",
+      "email": "airport@ottawaks.gov",
+      "street_address": "2178 Montana Rd, Ottawa, KS 66067",
+      "hours": "Tue-Sat 8 am-4 pm",
+      "freq": "122.8",
+      "plus_code": "86C6GQR2+72Q",
+      "city": "Ottawa",
+      "state": "KS",
+      "airport_name": "Ottawa Municipal Airport",
+      "icao": "KOWI",
+      "iata": "OWI",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"797b5af1cc8c0abd\""
+}

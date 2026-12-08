@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHKA",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Myers Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "5349 N State Hwy 980, Blytheville, AR 72315",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Blytheville",
+      "state": "AR",
+      "airport_name": "Blytheville Municipal Airport",
+      "icao": "KHKA",
+      "iata": "HKA",
+      "region": "US",
+      "services": "Aviation fuel (100LL, Jet A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"1aa34ffdd3b9b876\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KK59",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Heartland Aviation",
+      "phone": null,
+      "website": "https://cityofatchison.com/city-government/parks-facilities/amelia-earhart-memorial-airport/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Atchison",
+      "state": "KS",
+      "airport_name": "Amelia Earhart Memorial Airport",
+      "icao": "KK59",
+      "iata": "K59",
+      "region": "US",
+      "services": "100LL and Jet A+ (24-hour self-service per KDOT); FBO services",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"9b4fa6088d7c12a1\""
+}

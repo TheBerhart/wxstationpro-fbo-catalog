@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCXW",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Cantrell Field",
+      "phone": "501-358-6200",
+      "website": "https://conwayarkansas.gov/airport/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Conway",
+      "state": "AR",
+      "airport_name": "Conway Regional Airport-Cantrell Field",
+      "icao": "KCXW",
+      "iata": "CXW",
+      "region": "US",
+      "services": "100LL and Jet A full service; self-serve 100LL 24/7 (credit card); Phillips 66 dealer; hangars; 24-hour pilot lounge with showers",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"b77156b30533ad9f\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLWC",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hetrick Air Services",
+      "phone": "785-842-0000",
+      "website": "https://hetrickairservices.com/",
+      "email": null,
+      "street_address": "1930 N Airport Rd, Lawrence, KS 66044",
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Lawrence",
+      "state": "KS",
+      "airport_name": "Lawrence Regional Airport",
+      "icao": "KLWC",
+      "iata": "LWC",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"8e9004f9f1e77bc0\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPHP",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Philip Municipal Airport",
+      "phone": "605-859-2175",
+      "website": "https://www.philipsd.us/index.asp?SEC=8AE00D40-B6EB-42F8-86AA-2FF5A40ADC9F",
+      "email": null,
+      "street_address": "23116 Airport Ln, Philip, SD 57567",
+      "hours": "Fuel 24 hours with credit card; unattended",
+      "freq": null,
+      "plus_code": null,
+      "city": "Philip",
+      "state": "SD",
+      "airport_name": "Philip Municipal Airport",
+      "icao": "KPHP",
+      "iata": "PHP",
+      "region": "US",
+      "services": "100LL; 24-hour credit-card fuel; lounge and restroom 24 hours; courtesy car; hangar and tie-down",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"48ff1d35047b7fef\""
+}

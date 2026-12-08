@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFDR",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Frederick Regional Airport",
+      "phone": "580-335-2421",
+      "website": null,
+      "email": null,
+      "street_address": "3501 Amelia Earhart Way, Frederick, OK 73542",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Frederick",
+      "state": "OK",
+      "airport_name": "Frederick Regional Airport",
+      "icao": "KFDR",
+      "iata": "FDR",
+      "region": "US",
+      "services": "100LL per FAA NASR; airport fuel desk",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"2ab26c78a55c93ec\""
+}

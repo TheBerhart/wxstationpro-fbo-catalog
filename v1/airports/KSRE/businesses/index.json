@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSRE",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Seminole Air Service",
+      "phone": "405-382-2180",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Seminole",
+      "state": "OK",
+      "airport_name": "Seminole Municipal Airport",
+      "icao": "KSRE",
+      "iata": "SRE",
+      "region": "US",
+      "services": "100LL and Jet A per FAA NASR; World Fuel FBO listing",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"e47d4c8be8816e14\""
+}

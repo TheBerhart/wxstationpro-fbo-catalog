@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4M3",
+  "updated_at": "2026-11-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Carlisle Municipal Airport",
+      "phone": "870-552-5225",
+      "website": null,
+      "email": null,
+      "street_address": "2608 Airport Rd, Carlisle, AR 72024",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Carlisle",
+      "state": "AR",
+      "airport_name": "Carlisle Municipal Airport",
+      "icao": "K4M3",
+      "iata": "4M3",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-07"
+    }
+  ],
+  "etag": "\"db38fba547134198\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K42A",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Melbourne Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "524 Airport Rd, Melbourne, AR 72556",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Melbourne",
+      "state": "AR",
+      "airport_name": "Melbourne Municipal Airport-John E Miller Field",
+      "icao": "K42A",
+      "iata": "42A",
+      "region": "US",
+      "services": "Aviation fuel (100LL, Jet A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"32e51a95f66ee53d\""
+}

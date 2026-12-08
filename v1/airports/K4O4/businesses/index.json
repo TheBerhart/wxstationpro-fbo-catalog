@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4O4",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "McCurtain County Regional Airport",
+      "phone": "580-286-3558",
+      "website": "https://www.idabel-ok.gov/Government/Other-Departments/Regional-Airport",
+      "email": "airport@idabelok.net",
+      "street_address": "2907 W Airport Rd, Idabel, OK 74745",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Idabel",
+      "state": "OK",
+      "airport_name": "McCurtain County Regional Airport",
+      "icao": "K4O4",
+      "iata": "4O4",
+      "region": "US",
+      "services": "Jet A with Prist premixed, 24/7 self-serve with credit card (Phillips 66 locator); 100LL per FAA NASR",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"5be8783101b50086\""
+}

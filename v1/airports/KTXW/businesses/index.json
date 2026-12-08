@@ -3,7 +3,7 @@
   "airport_ident": "KTXW",
   "updated_at": "2026-12-06T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
+  "generated_at": "2026-12-08T15:29:58.548Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-06"
     }
   ],
-  "etag": "\"d6ca7d3f107df86a\""
+  "etag": "\"dd959b49600d5062\""
 }

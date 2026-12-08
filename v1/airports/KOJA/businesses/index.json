@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOJA",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Weatherford Stafford Airport",
+      "phone": "580-774-1971",
+      "website": "https://cityofweatherford.com/transportation/",
+      "email": null,
+      "street_address": "3002 Logan Rd, Weatherford, OK 73096",
+      "hours": "8am-5:30pm; closed some holidays; after-hours on request",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Weatherford",
+      "state": "OK",
+      "airport_name": "Weatherford Stafford Airport",
+      "icao": "KOJA",
+      "iata": "OJA",
+      "region": "US",
+      "services": "Full-service fueling; courtesy cars (prior notice); flight instruction; hangars; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"9e202cb42f124c0e\""
+}

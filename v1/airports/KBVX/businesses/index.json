@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBVX",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Batesville Regional Airport",
+      "phone": "870-251-1244",
+      "website": "https://www.batesvillearkansas.gov/About-Batesville/Batesville-Regional-Airport",
+      "email": "airportmanager@batesvillearkansas.gov",
+      "street_address": "1126 Batesville Blvd, Batesville, AR 72501",
+      "hours": "7:30 AM-5:30 PM daily; callouts available",
+      "freq": null,
+      "plus_code": null,
+      "city": "Batesville",
+      "state": "AR",
+      "airport_name": "Batesville Regional Airport",
+      "icao": "KBVX",
+      "iata": "BVX",
+      "region": "US",
+      "services": "100LL and Jet A (per FAA NASR); callouts available on request",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"89510a0d1873f953\""
+}

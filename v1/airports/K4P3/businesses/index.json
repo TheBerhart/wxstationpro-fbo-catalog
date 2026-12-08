@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4P3",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Flandreau Municipal Airport",
+      "phone": "605-997-2492",
+      "website": "https://www.cityofflandreau.com/index.asp?SEC=63D659A1-E72A-4053-8A7D-812C1B90908F",
+      "email": null,
+      "street_address": "48049 SD-34, Flandreau, SD 57028",
+      "hours": "Self-serve fuel 24 hours",
+      "freq": null,
+      "plus_code": null,
+      "city": "Flandreau",
+      "state": "SD",
+      "airport_name": "Flandreau Municipal Airport",
+      "icao": "K4P3",
+      "iata": "4P3",
+      "region": "US",
+      "services": "100LL; 24/7 self-service fuel; pilot lounge; computer and wifi",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"af4cea5519471756\""
+}

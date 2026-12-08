@@ -3,7 +3,7 @@
   "airport_ident": "K2W2",
   "updated_at": "2025-01-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
+  "generated_at": "2026-12-08T15:29:58.548Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-01-01"
     }
   ],
-  "etag": "\"4a409beaba276b68\""
+  "etag": "\"38da66b3ee5a7d4b\""
 }

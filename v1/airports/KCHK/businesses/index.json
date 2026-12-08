@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCHK",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Chickasha Municipal Airport",
+      "phone": "405-222-6006",
+      "website": "https://www.chickasha.gov/140/Municipal-Airport",
+      "email": "airport@chickasha.org",
+      "street_address": "2344 Beechcraft Rd, Chickasha, OK 73018",
+      "hours": "Assisted service daily 8am-5pm; self-serve 24/7",
+      "freq": "123.0",
+      "plus_code": "867432RM+GFG",
+      "city": "Chickasha",
+      "state": "OK",
+      "airport_name": "Chickasha Municipal Airport",
+      "icao": "KCHK",
+      "iata": "CHK",
+      "region": "US",
+      "services": "100LL and Jet A: 24/7 self-serve with credit card; jet fuel truck 8am-5pm; tug; 24-hour terminal",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"41d5b053885ec6df\""
+}

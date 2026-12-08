@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM70",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pocahontas Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "2006 Airways Lane, Pocahontas, AR 72455",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Pocahontas",
+      "state": "AR",
+      "airport_name": "Pocahontas Municipal Airport",
+      "icao": "KM70",
+      "iata": "M70",
+      "region": "US",
+      "services": "Aviation fuel (100LL, Jet A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"ef0189b615839c9b\""
+}

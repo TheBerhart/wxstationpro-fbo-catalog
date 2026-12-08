@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEQA",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Captain Jack Thomas Memorial Airport",
+      "phone": "316-321-1327",
+      "website": "https://www.eldoks.gov/140/El-Dorado-Municipal-Airport",
+      "email": null,
+      "street_address": "1485 SE 30th St, El Dorado, KS 67042",
+      "hours": "Daily 8 am-5 pm; self-service fueling 24/7 by credit card",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "El Dorado",
+      "state": "KS",
+      "airport_name": "El Dorado-Captain Jack Thomas Memorial Airport",
+      "icao": "KEQA",
+      "iata": "EQA",
+      "region": "US",
+      "services": "100LL, Jet A, MOGAS (full service during business hours; self service 24 hours)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"03846e41cf2aab9b\""
+}

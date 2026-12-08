@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLQR",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Larned-Pawnee County Airport",
+      "phone": "620-285-8580",
+      "website": "http://www.cityoflarned.org/187/Larned---Pawnee-County-Airport",
+      "email": null,
+      "street_address": "1056 O Rd, Larned, KS 67550",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Larned",
+      "state": "KS",
+      "airport_name": "Larned-Pawnee County Airport",
+      "icao": "KLQR",
+      "iata": "LQR",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"a743237696f16a31\""
+}

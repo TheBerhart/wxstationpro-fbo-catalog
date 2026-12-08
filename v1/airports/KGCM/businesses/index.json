@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGCM",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Claremore Regional Airport",
+      "phone": "918-343-0931",
+      "website": "https://claremoreairport.com/",
+      "email": null,
+      "street_address": "19502 E Rogers Post Rd, Claremore, OK 74019",
+      "hours": "Full service daily 8am-5pm; self-serve 24/7",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Claremore",
+      "state": "OK",
+      "airport_name": "Claremore Regional Airport",
+      "icao": "KGCM",
+      "iata": "GCM",
+      "region": "US",
+      "services": "100LL and Jet A, full-service and self-serve; 24-hour credit-card access",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"fc5cf73755302bd2\""
+}

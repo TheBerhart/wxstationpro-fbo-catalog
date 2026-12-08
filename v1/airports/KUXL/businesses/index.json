@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KUXL",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Southland Field Airport",
+      "phone": "(337) 607-4550",
+      "website": "https://southlandfield.com/",
+      "email": null,
+      "street_address": "7000 Southland Field Rd, Sulphur, LA 70665",
+      "hours": "7:00 AM-6:00 PM per state directory",
+      "freq": null,
+      "plus_code": null,
+      "city": "Sulphur",
+      "state": "LA",
+      "airport_name": "Southland Field Airport",
+      "icao": "KUXL",
+      "iata": "UXL",
+      "region": "US",
+      "services": "100LL and Jet A per FAA NASR; courtesy car with fuel purchase (10 gallon minimum)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"f69a065bee1f6225\""
+}

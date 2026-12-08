@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTQH",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Tahlequah Municipal Airport",
+      "phone": "(918) 708-5600",
+      "website": null,
+      "email": null,
+      "street_address": "2100 Airport Pkwy, Tahlequah, OK 74464",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Tahlequah",
+      "state": "OK",
+      "airport_name": "Tahlequah Municipal Airport",
+      "icao": "KTQH",
+      "iata": "TQH",
+      "region": "US",
+      "services": "100LL and Jet A per FAA NASR; airport fuel desk",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"03a41fc98b4464e1\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBDQ",
+  "updated_at": "2026-10-26T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Morrilton Municipal Airport",
+      "phone": "501-354-1556",
+      "website": null,
+      "email": null,
+      "street_address": "2 Airport Rd, Morrilton, AR 72110",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Morrilton",
+      "state": "AR",
+      "airport_name": "Morrilton Municipal Airport",
+      "icao": "KBDQ",
+      "iata": "BDQ",
+      "region": "US",
+      "services": "Aviation fuel (100LL, Jet A with additive per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-10-26"
+    }
+  ],
+  "etag": "\"e7fb097d881d75c7\""
+}

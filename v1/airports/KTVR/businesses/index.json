@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KTVR",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Vicksburg-Tallulah Regional Airport",
+      "phone": "318-574-5841",
+      "website": "https://www.vtrairport.com/fuel/",
+      "email": null,
+      "street_address": "175 VTR Airport Rd, Tallulah, LA 71282",
+      "hours": "7:00 AM-7:00 PM daily per state directory",
+      "freq": null,
+      "plus_code": null,
+      "city": "Tallulah",
+      "state": "LA",
+      "airport_name": "Vicksburg-Tallulah Regional Airport",
+      "icao": "KTVR",
+      "iata": "TVR",
+      "region": "US",
+      "services": "On-site fueling and line service (100LL and Jet A per FAA NASR); passenger terminal; courtesy car; pilot lounge; hangar leasing",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"0f37d7c1080f93bd\""
+}

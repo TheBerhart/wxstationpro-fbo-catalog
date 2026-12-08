@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KK83",
+  "updated_at": "2026-05-11T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sabetha Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Sabetha",
+      "state": "KS",
+      "airport_name": "Sabetha Municipal Airport",
+      "icao": "KK83",
+      "iata": "K83",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-05-11"
+    }
+  ],
+  "etag": "\"52a935507c51c4a8\""
+}

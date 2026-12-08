@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCFV",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Coffeyville Municipal Airport",
+      "phone": "620-251-4310",
+      "website": "https://www.coffeyville.com/81/Fixed-Base-Operator",
+      "email": null,
+      "street_address": "2608 N 2nd Industrial St, Coffeyville, KS 67337",
+      "hours": "Fuel sales 8 am-5 pm Mon-Fri; after-hours sales information posted at the airport",
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Coffeyville",
+      "state": "KS",
+      "airport_name": "Coffeyville Municipal Airport",
+      "icao": "KCFV",
+      "iata": "CFV",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"be56b4a7b2908a7d\""
+}

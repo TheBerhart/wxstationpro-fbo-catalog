@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMKA",
+  "updated_at": "2026-03-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Miller Municipal Airport",
+      "phone": "605-204-0565",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Miller",
+      "state": "SD",
+      "airport_name": "Miller Municipal Airport",
+      "icao": "KMKA",
+      "iata": "MKA",
+      "region": "US",
+      "services": "100LL and Jet A; fuel by phone; pilot lounge open 24 hours",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-03-03"
+    }
+  ],
+  "etag": "\"d45ec83bdbd64a1e\""
+}

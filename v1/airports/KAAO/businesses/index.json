@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAAO",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Clemens Aviation",
+      "phone": "316-636-9700",
+      "website": "https://www.clemensaviation.com/",
+      "email": null,
+      "street_address": "3512 N Webb Rd, Wichita, KS 67226",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": "8694PQWG+VCV",
+      "city": "Wichita",
+      "state": "KS",
+      "airport_name": "Colonel James Jabara Airport",
+      "icao": "KAAO",
+      "iata": "AAO",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"2dcf78d91a9e6e4d\""
+}

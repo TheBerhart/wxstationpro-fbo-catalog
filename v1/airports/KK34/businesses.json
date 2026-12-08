@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KK34",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gardner Municipal Airport",
+      "phone": "913-856-0914",
+      "website": "https://gardnerkansas.gov/services/public_works/gardner_municipal_airport/index.php",
+      "email": null,
+      "street_address": "31905 W 175th St, Gardner, KS 66030",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Gardner",
+      "state": "KS",
+      "airport_name": "Gardner Municipal Airport",
+      "icao": "KK34",
+      "iata": "K34",
+      "region": "US",
+      "services": "100LL and MOGAS (24-hour self-service)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"0bdf7aa73bfeadbd\""
+}

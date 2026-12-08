@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KROG",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Beaver Lake Aviation",
+      "phone": "479-636-9400",
+      "website": "https://rogersar.gov/190/Airport",
+      "email": null,
+      "street_address": "1 Cass Hough Drive, Rogers, AR 72756",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Rogers",
+      "state": "AR",
+      "airport_name": "Rogers Executive Airport-Carter Field",
+      "icao": "KROG",
+      "iata": "ROG",
+      "region": "US",
+      "services": "Full-service FBO; Phillips 66 fuel (100LL and Jet A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"39b5e337f9e68591\""
+}

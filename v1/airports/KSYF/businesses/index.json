@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSYF",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Grace Flying Service",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "930 S Denison St, St Francis, KS 67756",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "St Francis",
+      "state": "KS",
+      "airport_name": "Cheyenne County Municipal Airport",
+      "icao": "KSYF",
+      "iata": "SYF",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"4f712a63302677b3\""
+}

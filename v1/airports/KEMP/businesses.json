@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEMP",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Emporia Municipal Airport",
+      "phone": "620-343-5600",
+      "website": "https://www.emporiaks.gov/1301/Emporia-Municipal-Airport",
+      "email": null,
+      "street_address": "1005 County Rd 120, Emporia, KS 66801",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": "86C58RJ6+WJG",
+      "city": "Emporia",
+      "state": "KS",
+      "airport_name": "Emporia Municipal Airport",
+      "icao": "KEMP",
+      "iata": "EMP",
+      "region": "US",
+      "services": "100LL and Jet-A (full service); 100LL and mogas (self service); after-hours Jet-A by prior arrangement",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"893bdb80ec3b07ab\""
+}

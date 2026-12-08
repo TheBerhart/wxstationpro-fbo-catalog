@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAFK",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Infinity Air",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "0800 - 1700 Mon - Fri / 0900 - 1700 Sat",
+      "freq": null,
+      "plus_code": null,
+      "city": "Nebraska City",
+      "state": "NE",
+      "airport_name": "Nebraska City Municipal Airport",
+      "icao": "KAFK",
+      "iata": "AFK",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"e9d21db7521cbfb2\""
+}

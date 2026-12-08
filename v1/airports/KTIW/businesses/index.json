@@ -3,7 +3,7 @@
   "airport_ident": "KTIW",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
+  "generated_at": "2026-12-08T15:29:58.548Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"5ac0217734765093\""
+  "etag": "\"3414b7e73d2c12e5\""
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KK88",
+  "updated_at": "2026-05-11T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Allen County Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Iola",
+      "state": "KS",
+      "airport_name": "Allen County Airport",
+      "icao": "KK88",
+      "iata": "K88",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A, MOGAS per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-05-11"
+    }
+  ],
+  "etag": "\"bad5012a2ffbf481\""
+}

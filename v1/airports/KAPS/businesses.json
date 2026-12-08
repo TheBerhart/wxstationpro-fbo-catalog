@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KAPS",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Port of South Louisiana Executive Regional Airport",
+      "phone": "985-536-1999",
+      "website": "https://portsl.com/executive-regional-airport/",
+      "email": null,
+      "street_address": "355 Airport Road, Reserve, LA 70084",
+      "hours": "Self-service 24 hours; full service after hours on request; Unicom 122.7",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Reserve",
+      "state": "LA",
+      "airport_name": "Port of South Louisiana Executive Regional Airport",
+      "icao": "KAPS",
+      "iata": "APS",
+      "region": "US",
+      "services": "Jet A and 100LL (Titan Aviation Fuels); self-service Jet A and AvGas 24 hrs; full service after hours on request; overnight parking; lobby, crew lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"a79633b22bf7232a\""
+}

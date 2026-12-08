@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGMJ",
+  "updated_at": "2026-11-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Grove Municipal Airport",
+      "phone": "918-786-6150",
+      "website": null,
+      "email": null,
+      "street_address": "345 Airport Dr, Grove, OK 74344",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Grove",
+      "state": "OK",
+      "airport_name": "Grove Municipal Airport",
+      "icao": "KGMJ",
+      "iata": "GMJ",
+      "region": "US",
+      "services": "Jet A with Prist premixed (Phillips 66 locator); 100LL per FAA NASR",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-16"
+    }
+  ],
+  "etag": "\"d0267b31d27ad0cb\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KK58",
+  "updated_at": "2026-05-11T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Harold Krier Field",
+      "phone": "620-635-2200",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Ashland",
+      "state": "KS",
+      "airport_name": "Harold Krier Field",
+      "icao": "KK58",
+      "iata": "K58",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-05-11"
+    }
+  ],
+  "etag": "\"0de0a4220a806898\""
+}

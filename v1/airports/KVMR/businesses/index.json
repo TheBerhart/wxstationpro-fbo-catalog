@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KVMR",
+  "updated_at": "2026-03-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Harold Davidson Field",
+      "phone": "605-677-8159",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Vermillion",
+      "state": "SD",
+      "airport_name": "Harold Davidson Field",
+      "icao": "KVMR",
+      "iata": "VMR",
+      "region": "US",
+      "services": "100LL and Jet A; 24-hour charge-card fuel; courtesy car; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-03-03"
+    }
+  ],
+  "etag": "\"242aedd94215778c\""
+}

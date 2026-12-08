@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSLG",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Siloam Springs Municipal Airport",
+      "phone": "479-524-4103",
+      "website": "https://www.siloamsprings.com/134/Airport",
+      "email": "Airport@siloamsprings.gov",
+      "street_address": "20610 Smith Field Drive, Siloam Springs, AR 72761",
+      "hours": "Mon-Fri 8 am-5 pm; fuel after hours by phone",
+      "freq": null,
+      "plus_code": null,
+      "city": "Siloam Springs",
+      "state": "AR",
+      "airport_name": "Siloam Springs Municipal Airport-Cecil Smith Field",
+      "icao": "KSLG",
+      "iata": "SLG",
+      "region": "US",
+      "services": "Jet A; 100LL self-service and full-service",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"a9c64e2dfecee317\""
+}

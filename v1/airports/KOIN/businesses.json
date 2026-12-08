@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KOIN",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Oberlin Flying Service",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1 Morgan Dr, Oberlin, KS 67749",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Oberlin",
+      "state": "KS",
+      "airport_name": "Oberlin Municipal Airport",
+      "icao": "KOIN",
+      "iata": "OIN",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"63ee382b4d64ce03\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K1D8",
+  "updated_at": "2026-03-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Redfield Municipal Airport",
+      "phone": "605-472-4550",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Redfield",
+      "state": "SD",
+      "airport_name": "Redfield Municipal Airport",
+      "icao": "K1D8",
+      "iata": "1D8",
+      "region": "US",
+      "services": "100LL; 24-hour charge-card fuel; courtesy car; pilot lounge",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-03-03"
+    }
+  ],
+  "etag": "\"93cc809a32680727\""
+}

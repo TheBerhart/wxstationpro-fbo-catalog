@@ -3,7 +3,7 @@
   "airport_ident": "KMKC",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
+  "generated_at": "2026-12-08T15:29:58.548Z",
   "count": 3,
   "businesses": [
     {
@@ -73,5 +73,5 @@
       "source_updated_at": "2026-10-01"
     }
   ],
-  "etag": "\"b3b0f55c9d1ab29b\""
+  "etag": "\"5a4950a31cbd0d24\""
 }

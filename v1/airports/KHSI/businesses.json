@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KHSI",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hastings Air",
+      "phone": "402-303-6400",
+      "website": "https://www.flyhastingsair.com/",
+      "email": null,
+      "street_address": "3100 W 12th St, Hastings, NE 68901",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Hastings",
+      "state": "NE",
+      "airport_name": "Hastings Municipal Airport",
+      "icao": "KHSI",
+      "iata": "HSI",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"8256a81524402a72\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGAO",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "GAO FBO",
+      "phone": "985-475-6701",
+      "website": "https://www.portfourchon.com/airport/airport-services",
+      "email": null,
+      "street_address": "149 King Air Drive, Galliano, LA 70354",
+      "hours": "24-hour self-service fuel; staffed 5:30 AM-5:30 PM per state directory",
+      "freq": null,
+      "plus_code": null,
+      "city": "Galliano",
+      "state": "LA",
+      "airport_name": "South Lafourche Leonard Miller Jr Airport",
+      "icao": "KGAO",
+      "iata": "GAO",
+      "region": "US",
+      "services": "24-hour self-service 100LL and Jet A; aircraft ground handling; hangar leasing; terminal lounge; courtesy vehicle; rental cars",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"ae5a7f3e245dad8a\""
+}

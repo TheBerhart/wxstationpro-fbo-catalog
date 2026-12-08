@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K9D1",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gregory Municipal Airport",
+      "phone": "605-835-8270",
+      "website": "https://cityofgregorysd.gov/airport",
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve fuel 24 hours; city office Mon-Fri 8am-5pm",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Gregory",
+      "state": "SD",
+      "airport_name": "Gregory Municipal Airport",
+      "icao": "K9D1",
+      "iata": "9D1",
+      "region": "US",
+      "services": "100LL and Jet A; 24-hour self-service (Mastercard and Visa); tie-downs; aircraft tug; pilot lounge; internet; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"33b1a58252d8979d\""
+}

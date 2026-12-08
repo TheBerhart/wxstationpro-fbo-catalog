@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
   "airport_ident": "KNEW",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-07T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
-  "count": 1,
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 2,
   "businesses": [
+    {
+      "name": "Flightline First",
+      "phone": "504-244-4448",
+      "website": "https://flightlinefirst.com/",
+      "email": null,
+      "street_address": "6101 G Bellanca St, New Orleans, LA 70126",
+      "hours": "24 hours a day",
+      "freq": null,
+      "plus_code": null,
+      "city": "New Orleans",
+      "state": "LA",
+      "airport_name": "New Orleans Lakefront Airport",
+      "icao": "KNEW",
+      "iata": "NEW",
+      "region": "US",
+      "services": "Jet A and 100LL; FBO; contract fuel; courtesy cars; customs nearby",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    },
     {
       "name": "Signature New Orleans Lakefront",
       "phone": "(504) 241-2800",
@@ -29,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"55b3bd0a7909129c\""
+  "etag": "\"2551d6f5a535b73f\""
 }

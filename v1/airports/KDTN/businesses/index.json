@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KDTN",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "S3 Executive Air",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1550 Airport Drive Ste 112, Shreveport, LA 71107",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Shreveport",
+      "state": "LA",
+      "airport_name": "Shreveport Downtown Airport",
+      "icao": "KDTN",
+      "iata": "DTN",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR); 100LL 24 hr self service with credit card",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"4ede72230c6d3a67\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLBF",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Trego/Dugan Aviation",
+      "phone": "(308) 532-5864",
+      "website": "https://www.trego-dugan.com/",
+      "email": null,
+      "street_address": "5560 East Lee Bird Dr, North Platte, NE 69101",
+      "hours": "Mon-Sun 8:00 AM-9:00 PM CST; after-hours call-out",
+      "freq": "123",
+      "plus_code": null,
+      "city": "North Platte",
+      "state": "NE",
+      "airport_name": "North Platte Regional Airport - Lee Bird Field",
+      "icao": "KLBF",
+      "iata": "LBF",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"e2a698f78e398cdf\""
+}

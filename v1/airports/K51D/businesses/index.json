@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K51D",
+  "updated_at": "2025-02-10T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Edgeley Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Edgeley",
+      "state": "ND",
+      "airport_name": "Edgeley Municipal Airport",
+      "icao": "K51D",
+      "iata": "51D",
+      "region": "US",
+      "services": "100LL and Jet A self-serve; unattended",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-02-10"
+    }
+  ],
+  "etag": "\"6a71ed478542e352\""
+}

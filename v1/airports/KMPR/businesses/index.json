@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMPR",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "McPherson Airport",
+      "phone": "620-241-0684",
+      "website": "https://www.mcphersonairport.com/",
+      "email": "manager@mcphersonairport.com",
+      "street_address": "1000 S Hwy 81 Bypass, McPherson, KS 67460",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "McPherson",
+      "state": "KS",
+      "airport_name": "McPherson Airport",
+      "icao": "KMPR",
+      "iata": "MPR",
+      "region": "US",
+      "services": "100LL (credit card), Jet A and MOGAS (after-hours call)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"90876cab1352506a\""
+}

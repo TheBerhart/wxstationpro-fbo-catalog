@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEGT",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Wellington Municipal Airport",
+      "phone": "620-440-2213",
+      "website": "https://www.cityofwellington.net/pview.aspx?catid=561&id=20831",
+      "email": null,
+      "street_address": "441 N West Rd, Wellington, KS",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Wellington",
+      "state": "KS",
+      "airport_name": "Wellington Municipal Airport",
+      "icao": "KEGT",
+      "iata": "EGT",
+      "region": "US",
+      "services": "100LL (self-serve, 24 hours by credit card); Jet A (full service, fuel truck)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"823f979af805de1b\""
+}

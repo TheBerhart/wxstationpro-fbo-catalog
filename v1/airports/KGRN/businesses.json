@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGRN",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gordon Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1882 US Highway 20, Gordon, NE 69343",
+      "hours": "Unattended",
+      "freq": null,
+      "plus_code": null,
+      "city": "Gordon",
+      "state": "NE",
+      "airport_name": "Gordon Municipal Airport",
+      "icao": "KGRN",
+      "iata": "GRN",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"75fb801197c3cfae\""
+}

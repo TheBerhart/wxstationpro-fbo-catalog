@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3K3",
+  "updated_at": "2026-05-11T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Syracuse-Hamilton County Municipal Airport",
+      "phone": "620-384-5835",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Syracuse",
+      "state": "KS",
+      "airport_name": "Syracuse-Hamilton County Municipal Airport",
+      "icao": "K3K3",
+      "iata": "3K3",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-05-11"
+    }
+  ],
+  "etag": "\"b9854f6ec5792419\""
+}

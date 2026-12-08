@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KLEM",
+  "updated_at": "2026-03-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lemmon Municipal Airport",
+      "phone": "605-374-5281",
+      "website": null,
+      "email": null,
+      "street_address": "10216 Airport Rd, Lemmon, SD 57638",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Lemmon",
+      "state": "SD",
+      "airport_name": "Lemmon Municipal Airport",
+      "icao": "KLEM",
+      "iata": "LEM",
+      "region": "US",
+      "services": "100LL and Jet A; 24-hour charge-card fuel; courtesy car; preheat",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-03-03"
+    }
+  ],
+  "etag": "\"1b5ca77f6f120e66\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRUE",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Russellville Regional Airport",
+      "phone": "479-967-1227",
+      "website": "https://www.russellvillearkansas.org/150/Pilots-Page",
+      "email": null,
+      "street_address": "1759 Airport Road, Russellville, AR 72801",
+      "hours": "Mon-Fri 0730-1830, Sat-Sun 0800-1800 (daylight time; closes 1730 in standard time); after-hours call-out fee",
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Russellville",
+      "state": "AR",
+      "airport_name": "Russellville Regional Airport",
+      "icao": "KRUE",
+      "iata": "RUE",
+      "region": "US",
+      "services": "Self-service 100LL; full-service 100LL and Jet-A (with additive), over-wing and single-point; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"87d8884aa19e1bbc\""
+}

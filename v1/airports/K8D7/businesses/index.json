@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K8D7",
+  "updated_at": "2026-03-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Clark County Airport",
+      "phone": "605-532-4537",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Clark",
+      "state": "SD",
+      "airport_name": "Clark County Airport",
+      "icao": "K8D7",
+      "iata": "8D7",
+      "region": "US",
+      "services": "100LL and Jet A; 24-hour charge-card fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-03-03"
+    }
+  ],
+  "etag": "\"770ea3bb684f3293\""
+}

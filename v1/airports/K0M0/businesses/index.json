@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0M0",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bravo 2 Aviation",
+      "phone": "870-382-2216",
+      "website": "https://dumasar.net/about-dumas-arkansas/dumas-airport/",
+      "email": null,
+      "street_address": "202 Burns Road, Dumas, AR 71639",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Dumas",
+      "state": "AR",
+      "airport_name": "Billy Free Municipal Airport",
+      "icao": "K0M0",
+      "iata": "0M0",
+      "region": "US",
+      "services": "Automated 24/7 fuel station: Phillips 66 100LL and Jet A; pilots lounge; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"7a6c75ecf0457528\""
+}

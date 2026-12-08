@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMKV",
+  "updated_at": "2026-11-24T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Marksville Municipal Airport",
+      "phone": "318-240-3088",
+      "website": null,
+      "email": null,
+      "street_address": "400 Airport Rd, Marksville, LA 71351",
+      "hours": "Mon-Fri 7:00 AM-2:00 PM; fuel 24/7 with credit card",
+      "freq": null,
+      "plus_code": null,
+      "city": "Marksville",
+      "state": "LA",
+      "airport_name": "Marksville Municipal Airport",
+      "icao": "KMKV",
+      "iata": "MKV",
+      "region": "US",
+      "services": "100LL; fuel 24/7 with credit card (per NASR); aircraft parking",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-24"
+    }
+  ],
+  "etag": "\"fc4c85e718672209\""
+}

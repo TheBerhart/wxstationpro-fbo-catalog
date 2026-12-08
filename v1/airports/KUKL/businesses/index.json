@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KUKL",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Coffey County Airport",
+      "phone": "620-364-5346",
+      "website": "https://www.coffeycountyks.org/315/Airport",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Burlington",
+      "state": "KS",
+      "airport_name": "Coffey County Airport",
+      "icao": "KUKL",
+      "iata": "UKL",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"d3f66b2fe05d110a\""
+}

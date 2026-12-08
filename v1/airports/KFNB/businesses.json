@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KFNB",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Falls City Aero Service",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "3301 Business Pkwy N, Falls City, NE 68355",
+      "hours": "Dawn - Dusk",
+      "freq": null,
+      "plus_code": "86G63CH6+2CV",
+      "city": "Falls City",
+      "state": "NE",
+      "airport_name": "Brenner Field",
+      "icao": "KFNB",
+      "iata": "FNB",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"0a20ba03004c6541\""
+}

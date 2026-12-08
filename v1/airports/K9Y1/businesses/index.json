@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K9Y1",
+  "updated_at": "2025-02-10T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Dunn County-Weydahl Field",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Killdeer",
+      "state": "ND",
+      "airport_name": "Dunn County-Weydahl Field",
+      "icao": "K9Y1",
+      "iata": "9Y1",
+      "region": "US",
+      "services": "100LL and Jet A self-serve (credit card); unattended",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-02-10"
+    }
+  ],
+  "etag": "\"e0d87d1823351fb9\""
+}

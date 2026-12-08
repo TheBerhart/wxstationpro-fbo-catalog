@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KPMB",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Nord Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "10597 Old Hwy 81, Pembina, ND 58225",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Pembina",
+      "state": "ND",
+      "airport_name": "Pembina Municipal Airport",
+      "icao": "KPMB",
+      "iata": "PMB",
+      "region": "US",
+      "services": "100LL (call ahead)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"fe63a2e2fda4045c\""
+}

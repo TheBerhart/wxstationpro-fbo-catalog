@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCQB",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Chandler Regional Airport",
+      "phone": "405-258-3200",
+      "website": null,
+      "email": null,
+      "street_address": "890000 S 3470 Rd, Chandler, OK 74834",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Chandler",
+      "state": "OK",
+      "airport_name": "Chandler Regional Airport",
+      "icao": "KCQB",
+      "iata": "CQB",
+      "region": "US",
+      "services": "100LL and Jet A per FAA NASR; airport fuel desk",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"63e0865a654802e4\""
+}

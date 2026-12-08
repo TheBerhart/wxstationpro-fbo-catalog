@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRQO",
+  "updated_at": "2026-11-09T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "El Reno Regional Airport",
+      "phone": "405-295-9343",
+      "website": null,
+      "email": null,
+      "street_address": "6600 S Mustang Field Rd, El Reno, OK 73036",
+      "hours": "24/7 self-serve; full-service Jet A and avgas",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "El Reno",
+      "state": "OK",
+      "airport_name": "El Reno Regional Airport",
+      "icao": "KRQO",
+      "iata": "RQO",
+      "region": "US",
+      "services": "Jet A and avgas: 24/7 self-serve and full service; courtesy car (Phillips 66 locator)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-09"
+    }
+  ],
+  "etag": "\"8866eb872834abc7\""
+}

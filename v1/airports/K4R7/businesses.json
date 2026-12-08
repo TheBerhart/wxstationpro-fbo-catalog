@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K4R7",
+  "updated_at": "2025-03-12T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Eunice Flying Service",
+      "phone": "(337) 457-6585",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Mon-Fri 8:00 AM-4:00 PM; Sat-Sun on call",
+      "freq": null,
+      "plus_code": null,
+      "city": "Eunice",
+      "state": "LA",
+      "airport_name": "Eunice Airport",
+      "icao": "K4R7",
+      "iata": "4R7",
+      "region": "US",
+      "services": "100LL and Jet A",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-03-12"
+    }
+  ],
+  "etag": "\"3b187b6c5f3bb4bc\""
+}

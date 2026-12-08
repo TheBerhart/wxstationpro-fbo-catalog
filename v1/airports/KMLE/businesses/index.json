@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMLE",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Oracle Aviation",
+      "phone": "402-934-5300",
+      "website": "https://www.oracleaviation.com/",
+      "email": "info@oracleaviation.com",
+      "street_address": "12916 Millard Airport Plaza, Omaha, NE 68137",
+      "hours": null,
+      "freq": null,
+      "plus_code": "86H55VWP+3J3",
+      "city": "Omaha",
+      "state": "NE",
+      "airport_name": "Millard Airport",
+      "icao": "KMLE",
+      "iata": "MLE",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A1+ per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"c680903d0719b9a1\""
+}

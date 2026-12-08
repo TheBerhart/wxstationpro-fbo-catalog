@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KBWW",
+  "updated_at": "2026-12-05T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Bottom Line Aviation",
+      "phone": "701-523-7484",
+      "website": "https://bowmannd.com/plan-your-trip/airport/",
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Bowman",
+      "state": "ND",
+      "airport_name": "Bowman Regional Airport",
+      "icao": "KBWW",
+      "iata": "BWW",
+      "region": "US",
+      "services": "100LL and Jet A (full and self-serve); FBO and maintenance on site; courtesy car; pilot lounge with internet",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "airport_website",
+      "source_updated_at": "2026-12-05"
+    }
+  ],
+  "etag": "\"b2e2933094403693\""
+}

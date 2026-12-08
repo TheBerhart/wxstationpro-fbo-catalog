@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3F3",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "C E 'Rusty' Williams Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Fuel 24 hours with credit card (per NASR)",
+      "freq": null,
+      "plus_code": null,
+      "city": "Mansfield",
+      "state": "LA",
+      "airport_name": "C E 'Rusty' Williams Airport",
+      "icao": "K3F3",
+      "iata": "3F3",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR); fuel 24 hrs with credit card",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"b28ded2b01431373\""
+}

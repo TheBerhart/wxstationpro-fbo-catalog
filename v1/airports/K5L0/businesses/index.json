@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K5L0",
+  "updated_at": "2025-02-10T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Lakota Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "Self-serve 24 hours by credit card",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Lakota",
+      "state": "ND",
+      "airport_name": "Lakota Municipal Airport",
+      "icao": "K5L0",
+      "iata": "5L0",
+      "region": "US",
+      "services": "100LL self-serve, 24 hours; unattended",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-02-10"
+    }
+  ],
+  "etag": "\"58fa87cec4ad0f30\""
+}

@@ -3,7 +3,7 @@
   "airport_ident": "KX23",
   "updated_at": "2026-11-11T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
+  "generated_at": "2026-12-08T15:29:58.548Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-11"
     }
   ],
-  "etag": "\"8ce846228b7b1fbc\""
+  "etag": "\"6a613ea1deaf0d81\""
 }

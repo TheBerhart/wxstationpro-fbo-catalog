@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K8D3",
+  "updated_at": "2026-03-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Sisseton Municipal Airport",
+      "phone": "605-698-3391",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Sisseton",
+      "state": "SD",
+      "airport_name": "Sisseton Municipal Airport",
+      "icao": "K8D3",
+      "iata": "8D3",
+      "region": "US",
+      "services": "100LL; 24-hour charge-card fuel; courtesy car",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-03-03"
+    }
+  ],
+  "etag": "\"2ad9bf1811fc0199\""
+}

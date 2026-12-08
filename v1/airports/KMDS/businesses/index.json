@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMDS",
+  "updated_at": "2026-03-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Riggin Flight Service",
+      "phone": "605-256-9774",
+      "website": null,
+      "email": null,
+      "street_address": "1600 Airport Dr, Madison, SD 57042",
+      "hours": null,
+      "freq": null,
+      "plus_code": "86P42W77+F43",
+      "city": "Madison",
+      "state": "SD",
+      "airport_name": "Madison Municipal Airport",
+      "icao": "KMDS",
+      "iata": "MDS",
+      "region": "US",
+      "services": "100LL and Jet A; 24-hour charge-card fuel; courtesy car; on-site mechanic; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-03-03"
+    }
+  ],
+  "etag": "\"bdbae631333b422d\""
+}

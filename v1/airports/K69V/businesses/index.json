@@ -3,7 +3,7 @@
   "airport_ident": "K69V",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
+  "generated_at": "2026-12-08T15:29:58.548Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"ede3cc5f8c8ab5cc\""
+  "etag": "\"7e5b4c77b2139a2d\""
 }

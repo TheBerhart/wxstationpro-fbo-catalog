@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K9F8",
+  "updated_at": "2026-03-03T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hoven Municipal Airport",
+      "phone": "605-948-2257",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Hoven",
+      "state": "SD",
+      "airport_name": "Hoven Municipal Airport",
+      "icao": "K9F8",
+      "iata": "9F8",
+      "region": "US",
+      "services": "100LL; 24-hour charge-card fuel",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-03-03"
+    }
+  ],
+  "etag": "\"9e367bf269c165a2\""
+}

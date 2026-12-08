@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KMIO",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Miami Regional Airport",
+      "phone": "(918) 541-2290",
+      "website": null,
+      "email": null,
+      "street_address": "2600 Rex Plott Dr, Miami, OK 74354",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Miami",
+      "state": "OK",
+      "airport_name": "Miami Regional Airport",
+      "icao": "KMIO",
+      "iata": "MIO",
+      "region": "US",
+      "services": "100LL and Jet A per FAA NASR; airport fuel desk",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"88dc90ea7b7a719d\""
+}

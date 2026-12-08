@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3H4",
+  "updated_at": "2025-02-10T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hillsboro Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Hillsboro",
+      "state": "ND",
+      "airport_name": "Hillsboro Municipal Airport",
+      "icao": "K3H4",
+      "iata": "3H4",
+      "region": "US",
+      "services": "100LL self-serve (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-02-10"
+    }
+  ],
+  "etag": "\"4961d9c0241a12a1\""
+}

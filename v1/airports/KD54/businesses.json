@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KD54",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "West Fargo Aviation",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1040 19th Ave N.W. #2, West Fargo, ND 58078",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "West Fargo",
+      "state": "ND",
+      "airport_name": "West Fargo Municipal Airport",
+      "icao": "KD54",
+      "iata": "D54",
+      "region": "US",
+      "services": "100LL self-serve (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"252d8697ba269abf\""
+}

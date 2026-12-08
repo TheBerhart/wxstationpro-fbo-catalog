@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "airport_ident": "KOJC",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
-  "count": 1,
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 2,
   "businesses": [
     {
       "name": "Executive Aircraft Service",
@@ -27,7 +27,29 @@
       "confidence": "medium",
       "source": "google_places|operator_website",
       "source_updated_at": "2026-10-20"
+    },
+    {
+      "name": "KCAC Aviation",
+      "phone": "913-782-0530",
+      "website": "https://www.kcac.com/",
+      "email": null,
+      "street_address": "15325 S Pflumm Rd, Olathe, KS 66062",
+      "hours": null,
+      "freq": "126.0",
+      "plus_code": null,
+      "city": "Olathe",
+      "state": "KS",
+      "airport_name": "Johnson County Executive Airport",
+      "icao": "KOJC",
+      "iata": "OJC",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"3a0481eb27847fb9\""
+  "etag": "\"8a09b7ec23a21a84\""
 }

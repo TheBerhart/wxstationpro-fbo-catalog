@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K3AU",
+  "updated_at": "2026-12-01T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Augusta Municipal Airport",
+      "phone": "316-733-1326",
+      "website": null,
+      "email": null,
+      "street_address": "4800 W Beach Dr, Augusta, KS 67010",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Augusta",
+      "state": "KS",
+      "airport_name": "Augusta Municipal Airport",
+      "icao": "K3AU",
+      "iata": "3AU",
+      "region": "US",
+      "services": "100LL (full service and self service), MOGAS, Jet A+ (full service)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-01"
+    }
+  ],
+  "etag": "\"7c34c847c6f17fbe\""
+}

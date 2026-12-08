@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGWR",
+  "updated_at": "2025-02-10T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Gwinner-Roger Melroe Field",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "13140 Hwy 13, Gwinner, ND 58040",
+      "hours": null,
+      "freq": "122.7",
+      "plus_code": null,
+      "city": "Gwinner",
+      "state": "ND",
+      "airport_name": "Gwinner-Roger Melroe Field",
+      "icao": "KGWR",
+      "iata": "GWR",
+      "region": "US",
+      "services": "100LL and Jet A self-serve; unattended",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-02-10"
+    }
+  ],
+  "etag": "\"e6526307126d5cb0\""
+}

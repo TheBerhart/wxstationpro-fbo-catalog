@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KF43",
+  "updated_at": "2026-11-05T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "El Dorado Downtown Airport",
+      "phone": "870-863-5068",
+      "website": null,
+      "email": null,
+      "street_address": "100 W Sharp St, El Dorado, AR 71730",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "El Dorado",
+      "state": "AR",
+      "airport_name": "El Dorado Downtown-Stevens Field",
+      "icao": "KF43",
+      "iata": "F43",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-05"
+    }
+  ],
+  "etag": "\"51b40613d737ce49\""
+}

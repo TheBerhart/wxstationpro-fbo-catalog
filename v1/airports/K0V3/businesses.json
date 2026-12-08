@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K0V3",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Pioneer Village Field",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": "0700 - 1700",
+      "freq": null,
+      "plus_code": null,
+      "city": "Minden",
+      "state": "NE",
+      "airport_name": "Pioneer Village Field",
+      "icao": "K0V3",
+      "iata": "0V3",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"2d66d7d4c248b5e0\""
+}

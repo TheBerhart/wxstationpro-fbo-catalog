@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRCE",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Legacy Aviation",
+      "phone": "405-350-2100",
+      "website": "https://www.legacy-aviation.com/",
+      "email": "service@legacy-aviation.com",
+      "street_address": "1701 N Cimarron Rd, Yukon, OK 73099",
+      "hours": "24/7 FBO hot line",
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Oklahoma City",
+      "state": "OK",
+      "airport_name": "Clarence E. Page Municipal Airport",
+      "icao": "KRCE",
+      "iata": "RCE",
+      "region": "US",
+      "services": "Jet A with Prist premixed (Phillips 66 locator); 100LL per FAA NASR; maintenance",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"18da6fca61326606\""
+}

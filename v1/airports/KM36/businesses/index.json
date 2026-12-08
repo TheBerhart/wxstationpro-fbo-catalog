@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KM36",
+  "updated_at": "2026-11-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Frank Federer Memorial Airport",
+      "phone": "870-589-1479",
+      "website": null,
+      "email": null,
+      "street_address": "630 Airport Rd, Brinkley, AR 72021",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Brinkley",
+      "state": "AR",
+      "airport_name": "Frank Federer Memorial Airport",
+      "icao": "KM36",
+      "iata": "M36",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-07"
+    }
+  ],
+  "etag": "\"086be9a4a6ab1c37\""
+}

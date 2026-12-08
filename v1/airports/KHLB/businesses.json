@@ -3,7 +3,7 @@
   "airport_ident": "KHLB",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
+  "generated_at": "2026-12-08T15:29:58.548Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"213da336efc773c8\""
+  "etag": "\"3b0c3d00f546ce5d\""
 }

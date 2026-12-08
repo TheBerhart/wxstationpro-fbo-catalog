@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KF22",
+  "updated_at": "2026-11-09T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Perry Municipal Airport",
+      "phone": "580-336-4001",
+      "website": null,
+      "email": "airport@cityofperryok.com",
+      "street_address": "15500 County Road 100, Perry, OK 73077",
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Perry",
+      "state": "OK",
+      "airport_name": "Perry Municipal Airport",
+      "icao": "KF22",
+      "iata": "F22",
+      "region": "US",
+      "services": "Jet A with Prist premixed (Phillips 66 locator); 100LL per FAA NASR",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-09"
+    }
+  ],
+  "etag": "\"e2a1545f995d3198\""
+}

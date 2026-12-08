@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KEWK",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Metro North Flight Support",
+      "phone": "800-899-2485",
+      "website": null,
+      "email": null,
+      "street_address": "810 N Oliver Rd, Newton, KS 67114",
+      "hours": "Daily 7 am-7 pm; after-hours service with quantity fuel purchase",
+      "freq": "123.0",
+      "plus_code": null,
+      "city": "Newton",
+      "state": "KS",
+      "airport_name": "Newton City-County Airport",
+      "icao": "KEWK",
+      "iata": "EWK",
+      "region": "US",
+      "services": "Aviation fuel (100LL, A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"53e55a8c70a2a333\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KGBD",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "BeckAir FBO",
+      "phone": "620-796-2130",
+      "website": "https://beckairfbo.com/",
+      "email": "contact@beckairfbo.com",
+      "street_address": "9047 6th St, Great Bend, KS 67530",
+      "hours": "Mon-Fri 7:30 am-5:30 pm; Sat-Sun 8 am-5 pm; after-hours call-out",
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Great Bend",
+      "state": "KS",
+      "airport_name": "Great Bend Municipal Airport",
+      "icao": "KGBD",
+      "iata": "GBD",
+      "region": "US",
+      "services": "100LL and Jet A (full service and self service); line service; hangars; maintenance; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"2b445a1b5e89eabd\""
+}

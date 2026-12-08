@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K5N8",
+  "updated_at": "2025-02-10T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Casselton Robert Miller Regional Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.8",
+      "plus_code": null,
+      "city": "Casselton",
+      "state": "ND",
+      "airport_name": "Casselton Robert Miller Regional Airport",
+      "icao": "K5N8",
+      "iata": "5N8",
+      "region": "US",
+      "services": "100LL self-serve (credit card)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-02-10"
+    }
+  ],
+  "etag": "\"cdafc88f6c09afb4\""
+}

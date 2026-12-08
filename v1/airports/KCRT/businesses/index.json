@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KCRT",
+  "updated_at": "2026-11-30T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Crossett Airport",
+      "phone": "870-304-6361",
+      "website": null,
+      "email": null,
+      "street_address": "936 Hwy 52 W, Crossett, AR 71635",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Crossett",
+      "state": "AR",
+      "airport_name": "Z M Jack Stell Field",
+      "icao": "KCRT",
+      "iata": "CRT",
+      "region": "US",
+      "services": "Aviation fuel (100LL, Jet A per FAA NASR)",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-11-30"
+    }
+  ],
+  "etag": "\"647d7504754f3264\""
+}

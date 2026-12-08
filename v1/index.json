@@ -10,5 +10,5 @@
     "Static thin-seed export. No client write keys. No reporter PII.",
     "ETag is body hash; hosts may also send HTTP ETag."
   ],
-  "generated_at": "2026-12-07T18:10:21.208Z"
+  "generated_at": "2026-12-08T15:29:58.548Z"
 }

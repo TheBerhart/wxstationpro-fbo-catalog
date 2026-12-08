@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KRKR",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Poteau Aviation",
+      "phone": "918-647-4226",
+      "website": null,
+      "email": null,
+      "street_address": "1900 Airport Rd, Poteau, OK 74953",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Poteau",
+      "state": "OK",
+      "airport_name": "Robert S. Kerr Airport",
+      "icao": "KRKR",
+      "iata": "RKR",
+      "region": "US",
+      "services": "100LL and Jet A per FAA NASR; World Fuel FBO listing",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"414d48d14c9a5ba7\""
+}

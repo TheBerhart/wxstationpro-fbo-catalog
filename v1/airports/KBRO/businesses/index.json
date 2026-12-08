@@ -3,7 +3,7 @@
   "airport_ident": "KBRO",
   "updated_at": "2026-12-06T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
+  "generated_at": "2026-12-08T15:29:58.548Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-12-06"
     }
   ],
-  "etag": "\"cd1e0b05c53a3cf9\""
+  "etag": "\"2acd36bd7f3fa5fb\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KM23",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-07T18:10:21.208Z",
+  "generated_at": "2026-12-08T15:29:58.548Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"a66f8b8dff3e51b0\""
+  "etag": "\"62e3b70a38294c8c\""
 }

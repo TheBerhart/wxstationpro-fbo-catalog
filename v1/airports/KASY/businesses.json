@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KASY",
+  "updated_at": "2025-02-10T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Ashley Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Ashley",
+      "state": "ND",
+      "airport_name": "Ashley Municipal Airport",
+      "icao": "KASY",
+      "iata": "ASY",
+      "region": "US",
+      "services": "100LL; unattended",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-02-10"
+    }
+  ],
+  "etag": "\"4116233c5f17f42d\""
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KSPF",
+  "updated_at": "2026-12-07T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Eagle Aviation",
+      "phone": "605-642-4112",
+      "website": "https://www.eagleaviationllc.com/",
+      "email": "eagle@eagleaviationllc.com",
+      "street_address": "300 Aviation Pl, Spearfish, SD 57783",
+      "hours": "Mon-Fri 7am-7pm; Sat-Sun 8am-5pm",
+      "freq": null,
+      "plus_code": null,
+      "city": "Spearfish",
+      "state": "SD",
+      "airport_name": "Black Hills-Clyde Ice Field",
+      "icao": "KSPF",
+      "iata": "SPF",
+      "region": "US",
+      "services": "Jet A and 100LL (Avfuel); full-service fueling only (no self-serve); aircraft parking; hangars; pilot lounge; crew car; maintenance; flight training",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "high",
+      "source": "operator_website",
+      "source_updated_at": "2026-12-07"
+    }
+  ],
+  "etag": "\"d73fcd2087b940d7\""
+}

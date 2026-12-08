@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "K46D",
+  "updated_at": "2025-02-10T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Carrington Municipal Airport",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "6536 ND-200, Carrington, ND 58421",
+      "hours": "Self-serve 24 hours by credit card",
+      "freq": "122.9",
+      "plus_code": null,
+      "city": "Carrington",
+      "state": "ND",
+      "airport_name": "Carrington Municipal Airport",
+      "icao": "K46D",
+      "iata": "46D",
+      "region": "US",
+      "services": "100LL self-serve (credit card), 24 hours; unattended",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "state_directory",
+      "source_updated_at": "2025-02-10"
+    }
+  ],
+  "etag": "\"45508fa1b5c70772\""
+}

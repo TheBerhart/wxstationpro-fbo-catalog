@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KF89",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Southern Air",
+      "phone": null,
+      "website": null,
+      "email": null,
+      "street_address": "1015 Airport Dr, Winnsboro, LA",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Winnsboro",
+      "state": "LA",
+      "airport_name": "Winnsboro Municipal Airport",
+      "icao": "KF89",
+      "iata": "F89",
+      "region": "US",
+      "services": "Aviation fuel (100LL per FAA NASR); fuel 24 hrs self serve with credit card",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"98f4a795d26cb84a\""
+}

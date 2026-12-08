@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KICR",
+  "updated_at": "2026-12-02T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Howard Aviation",
+      "phone": "605-842-0740",
+      "website": null,
+      "email": null,
+      "street_address": "31628 277th St, Winner, SD 57580",
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Winner",
+      "state": "SD",
+      "airport_name": "Winner Regional Airport",
+      "icao": "KICR",
+      "iata": "ICR",
+      "region": "US",
+      "services": "100LL and Jet A; GPU; Phillips 66 locator listing",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-12-02"
+    }
+  ],
+  "etag": "\"77182a80b45414d6\""
+}

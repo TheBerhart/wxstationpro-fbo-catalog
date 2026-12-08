@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "airport_ident": "KH92",
+  "updated_at": "2026-09-16T00:00:00Z",
+  "source": "thin-seed",
+  "generated_at": "2026-12-08T15:29:58.548Z",
+  "count": 1,
+  "businesses": [
+    {
+      "name": "Hominy Municipal Airport",
+      "phone": "918-885-2164",
+      "website": null,
+      "email": null,
+      "street_address": null,
+      "hours": null,
+      "freq": null,
+      "plus_code": null,
+      "city": "Hominy",
+      "state": "OK",
+      "airport_name": "Hominy Municipal Airport",
+      "icao": "KH92",
+      "iata": "H92",
+      "region": "US",
+      "services": "100LL per FAA NASR; airport fuel desk",
+      "enrichment_status": "enriched",
+      "validation_status": "verified",
+      "confidence": "medium",
+      "source": "fuel_locator",
+      "source_updated_at": "2026-09-16"
+    }
+  ],
+  "etag": "\"553c0730f522bdac\""
+}
