@@ -3,7 +3,7 @@
   "airport_ident": "KLVJ",
   "updated_at": "2026-12-06T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-06"
     }
   ],
-  "etag": "\"232176732ab4eb30\""
+  "etag": "\"00217fd29bd1a710\""
 }

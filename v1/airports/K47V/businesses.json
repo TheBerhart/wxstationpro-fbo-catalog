@@ -3,7 +3,7 @@
   "airport_ident": "K47V",
   "updated_at": "2025-10-26T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-10-26"
     }
   ],
-  "etag": "\"84c3bee58e67cda7\""
+  "etag": "\"072505f878e3e255\""
 }

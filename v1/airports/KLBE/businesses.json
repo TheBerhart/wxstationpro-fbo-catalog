@@ -3,7 +3,7 @@
   "airport_ident": "KLBE",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 3,
   "businesses": [
     {
@@ -73,5 +73,5 @@
       "source_updated_at": "01-12-2026"
     }
   ],
-  "etag": "\"72c17f44b7f96d71\""
+  "etag": "\"a0a179552fd48e2a\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KHND",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"951781bf41f43c26\""
+  "etag": "\"ea529d985016d6d2\""
 }

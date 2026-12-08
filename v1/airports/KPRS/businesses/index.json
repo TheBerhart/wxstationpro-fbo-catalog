@@ -3,7 +3,7 @@
   "airport_ident": "KPRS",
   "updated_at": "2026-10-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-01"
     }
   ],
-  "etag": "\"07d7aa6c8e5b3aa3\""
+  "etag": "\"dc4ebc1c8c7f6a0a\""
 }

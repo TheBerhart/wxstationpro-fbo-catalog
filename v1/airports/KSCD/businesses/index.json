@@ -3,7 +3,7 @@
   "airport_ident": "KSCD",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"22e5513eca0dd0c6\""
+  "etag": "\"4e28b1103590a392\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KFLP",
   "updated_at": "2026-11-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-03"
     }
   ],
-  "etag": "\"ab70b82f9c3789c4\""
+  "etag": "\"6483f5adbac6f7ca\""
 }

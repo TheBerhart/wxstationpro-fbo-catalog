@@ -3,7 +3,7 @@
   "airport_ident": "KREG",
   "updated_at": "2025-03-12T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-03-12"
     }
   ],
-  "etag": "\"239efdfc77e2b823\""
+  "etag": "\"33db3b7ff6ab8d9e\""
 }

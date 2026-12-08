@@ -3,7 +3,7 @@
   "airport_ident": "KGDA",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"c5ac3acbb8042dbe\""
+  "etag": "\"8d5e0b453563102b\""
 }

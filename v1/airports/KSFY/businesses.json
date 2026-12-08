@@ -3,7 +3,7 @@
   "airport_ident": "KSFY",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"81a80d4dfc242c65\""
+  "etag": "\"b2cc9975b32ddf49\""
 }

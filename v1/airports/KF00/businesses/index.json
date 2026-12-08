@@ -3,7 +3,7 @@
   "airport_ident": "KF00",
   "updated_at": "2026-10-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-01"
     }
   ],
-  "etag": "\"23c4a1e8a019576e\""
+  "etag": "\"545b3c8ce731b1e9\""
 }

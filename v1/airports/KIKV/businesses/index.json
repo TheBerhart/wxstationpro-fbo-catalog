@@ -3,7 +3,7 @@
   "airport_ident": "KIKV",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"ba4e41d8a05d5cb7\""
+  "etag": "\"dae5ff6228b6caa0\""
 }

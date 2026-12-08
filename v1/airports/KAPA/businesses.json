@@ -3,7 +3,7 @@
   "airport_ident": "KAPA",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 5,
   "businesses": [
     {
@@ -117,5 +117,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"485e2746d77fff40\""
+  "etag": "\"a6fd6c84c51eb2e1\""
 }

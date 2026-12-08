@@ -3,7 +3,7 @@
   "airport_ident": "KHFY",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"63d8b5d3e0aff619\""
+  "etag": "\"6cd7c1f895964b60\""
 }

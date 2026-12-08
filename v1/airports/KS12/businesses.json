@@ -3,7 +3,7 @@
   "airport_ident": "KS12",
   "updated_at": "2026-11-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-20"
     }
   ],
-  "etag": "\"f7d2534bf7e7582a\""
+  "etag": "\"dba008fbf4234179\""
 }

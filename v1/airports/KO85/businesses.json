@@ -3,7 +3,7 @@
   "airport_ident": "KO85",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"65a4badd78eb8b1c\""
+  "etag": "\"4e6899bb00f64f01\""
 }

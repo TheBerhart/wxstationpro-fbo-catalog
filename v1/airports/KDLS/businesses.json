@@ -3,7 +3,7 @@
   "airport_ident": "KDLS",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"db8609e2a31e7e37\""
+  "etag": "\"cb76c0bdf7a3e9f8\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KHUM",
   "updated_at": "2026-12-07T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 2,
   "businesses": [
     {
@@ -51,5 +51,5 @@
       "source_updated_at": "2025-03-12"
     }
   ],
-  "etag": "\"5504de437c14e1ca\""
+  "etag": "\"13c03e5164e26fb8\""
 }

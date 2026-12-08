@@ -3,7 +3,7 @@
   "airport_ident": "K02C",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"c0fceff63eaf3514\""
+  "etag": "\"6446bcc6e2224ef6\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "K4V9",
   "updated_at": "2025-10-26T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-10-26"
     }
   ],
-  "etag": "\"09f51b1f9fed4555\""
+  "etag": "\"6b02d3bf8c02b3b5\""
 }

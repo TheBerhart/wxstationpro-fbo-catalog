@@ -3,7 +3,7 @@
   "airport_ident": "KCUB",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"27f43b2ad60d32cc\""
+  "etag": "\"a4c74013767420f6\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KBNO",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T19:04:06.236Z",
+  "generated_at": "2026-12-08T22:29:34.809Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"939ee1f890fc89e6\""
+  "etag": "\"f8f64f25a89597a2\""
 }
