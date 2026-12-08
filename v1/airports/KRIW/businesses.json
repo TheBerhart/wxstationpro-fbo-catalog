@@ -3,7 +3,7 @@
   "airport_ident": "KRIW",
   "updated_at": "2026-11-06T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-06"
     }
   ],
-  "etag": "\"f3b4d8d6263ca163\""
+  "etag": "\"1a6f0b36a0866206\""
 }

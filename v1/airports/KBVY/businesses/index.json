@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KBVY",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "191 Old Burley Street, Danvers, MA 01923",
       "hours": "Daily 0600-2030",
       "freq": null,
-      "plus_code": "87JFH3PH+HV7",
+      "plus_code": null,
       "city": "Beverly / Danvers",
       "state": "MA",
       "airport_name": "Beverly Regional Airport",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"0789d6b866403c4c\""
+  "etag": "\"a8f49619f2a7c04e\""
 }

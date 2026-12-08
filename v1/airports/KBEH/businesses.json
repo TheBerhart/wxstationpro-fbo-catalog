@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KBEH",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -12,9 +12,9 @@
       "website": "https://www.swmiairport.com/pilot-information",
       "email": null,
       "street_address": "1123 Territorial Rd, Benton Harbor, MI 49022",
-      "hours": "Monday: 8:00 AM – 4:30 PM; Tuesday: 8:00 AM – 4:30 PM; Wednesday: 8:00 AM – 4:30 PM; Thursday: 8:00 AM – 4:30 PM; Friday: 8:00 AM – 4:30 PM; Saturday: 9:00 AM – 2:00 PM; Sunday: Closed",
+      "hours": null,
       "freq": null,
-      "plus_code": "86JM4HGC+7P3",
+      "plus_code": null,
       "city": "Benton Harbor",
       "state": "MI",
       "airport_name": "Southwest Michigan Regional Airport",
@@ -25,9 +25,9 @@
       "enrichment_status": "enriched",
       "validation_status": "verified",
       "confidence": "medium",
-      "source": "google_places|operator_website",
-      "source_updated_at": "2026-10-20"
+      "source": "operator_website",
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"7162a189d5e10d16\""
+  "etag": "\"57fdb877c0bdfc90\""
 }

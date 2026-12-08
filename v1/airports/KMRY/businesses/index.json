@@ -3,7 +3,7 @@
   "airport_ident": "KMRY",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 2,
   "businesses": [
     {
@@ -36,7 +36,7 @@
       "street_address": "300 Sky Park Drive",
       "hours": "Monday: 5:00 AM – 10:00 PM; Tuesday: 5:00 AM – 10:00 PM; Wednesday: 5:00 AM – 10:00 PM; Thursday: 5:00 AM – 10:00 PM; Friday: 5:00 AM – 10:00 PM; Saturday: 5:00 AM – 10:00 PM; Sunday: 5:00 AM – 10:00 PM",
       "freq": null,
-      "plus_code": "848WH4QR+P4X",
+      "plus_code": "848WH4QR+P5J",
       "city": "Monterey",
       "state": "CA",
       "airport_name": "Monterey Regional Airport",
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"1b092e4484e9421f\""
+  "etag": "\"c0c66e2b3602771b\""
 }

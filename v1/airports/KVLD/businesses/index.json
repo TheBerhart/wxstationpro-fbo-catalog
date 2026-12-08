@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KVLD",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -12,9 +12,9 @@
       "website": "https://vfs.aero/fuel-pricing/",
       "email": "flightline@vfs.aero",
       "street_address": "2626 Madison Highway",
-      "hours": "Monday-Sunday 6:00 AM-9:00 PM",
+      "hours": null,
       "freq": null,
-      "plus_code": "862RQPMH+G72",
+      "plus_code": null,
       "city": "Valdosta",
       "state": "GA",
       "airport_name": "Valdosta Regional Airport",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"fa58fbe7c66abea0\""
+  "etag": "\"f86c234f78f8145d\""
 }

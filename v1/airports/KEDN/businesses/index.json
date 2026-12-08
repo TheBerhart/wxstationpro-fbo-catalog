@@ -3,7 +3,7 @@
   "airport_ident": "KEDN",
   "updated_at": "2026-08-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-08-01"
     }
   ],
-  "etag": "\"f69768303b1396a7\""
+  "etag": "\"672260a0c44d429a\""
 }

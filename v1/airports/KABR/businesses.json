@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KABR",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 3,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "4430 East Highway 12, Aberdeen, SD 57401",
       "hours": "Daily 7:30am-5:30pm",
       "freq": null,
-      "plus_code": "86Q3FH4G+JG8",
+      "plus_code": "86Q3FH4G+JHJ",
       "city": "Aberdeen",
       "state": "SD",
       "airport_name": "Aberdeen Regional Airport",
@@ -26,7 +26,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "airport_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Hangar 9",
@@ -36,7 +36,7 @@
       "street_address": "4740 6th Ave SE, Aberdeen, SD 57401",
       "hours": "Daily 8am-5pm",
       "freq": null,
-      "plus_code": "86Q3FH3H+QMC",
+      "plus_code": "86Q3FH4H+546",
       "city": "Aberdeen",
       "state": "SD",
       "airport_name": "Aberdeen Regional Airport",
@@ -48,7 +48,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "airport_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Quest Aviation",
@@ -56,9 +56,9 @@
       "website": "https://aberdeenregionalairport.us/flying/fbo-services/",
       "email": null,
       "street_address": "4440 6th Ave SE, Aberdeen, SD 57401",
-      "hours": "Monday: 6:00 AM – 8:00 PM; Tuesday: 6:00 AM – 8:00 PM; Wednesday: 6:00 AM – 8:00 PM; Thursday: 6:00 AM – 8:00 PM; Friday: 6:00 AM – 8:00 PM; Saturday: 7:00 AM – 5:00 PM; Sunday: 7:00 AM – 5:00 PM",
+      "hours": null,
       "freq": null,
-      "plus_code": "86Q3FH4H+622",
+      "plus_code": "86Q3FH4H+H23",
       "city": "Aberdeen",
       "state": "SD",
       "airport_name": "Aberdeen Regional Airport",
@@ -70,8 +70,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "airport_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"529d3cd8a08920cd\""
+  "etag": "\"2c61a5828292612f\""
 }

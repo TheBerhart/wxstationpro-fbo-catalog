@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "airport_ident": "KEED",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
-      "name": "Paradice Aviation",
+      "name": "Paradise Aviation",
       "phone": "(760) 326-5263",
       "website": "https://airports.sbcounty.gov/needles-airport/",
       "email": null,
       "street_address": "711 Airport Road, Needles, CA 92363",
       "hours": null,
       "freq": null,
-      "plus_code": "8567Q97J+H2J",
+      "plus_code": null,
       "city": "Needles",
       "state": "CA",
       "airport_name": "Needles Airport",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "airport_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"ee86a221ec01eb9f\""
+  "etag": "\"dd78026799809b9c\""
 }

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KBRD",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -12,9 +12,9 @@
       "website": "https://northpointaviation.net/services/",
       "email": null,
       "street_address": "16384 Airport Rd, Suite 8, Brainerd, MN 56401",
-      "hours": "Monday: 7:00 AM – 8:00 PM; Tuesday: 7:00 AM – 8:00 PM; Wednesday: 7:00 AM – 8:00 PM; Thursday: 7:00 AM – 8:00 PM; Friday: 7:00 AM – 8:00 PM; Saturday: 7:00 AM – 8:00 PM; Sunday: 7:00 AM – 8:00 PM",
+      "hours": null,
       "freq": null,
-      "plus_code": "86R79VV5+8QX",
+      "plus_code": null,
       "city": "Brainerd",
       "state": "MN",
       "airport_name": "Brainerd Lakes Regional Airport",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"061fa0f99ae4b5e5\""
+  "etag": "\"f587b0e9a994d9ea\""
 }

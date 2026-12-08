@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KTYR",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 2,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "209 Airport Drive",
       "hours": "Weekdays 5:00 AM – 10:00 PM; weekends 5:00 AM – 8:00 PM",
       "freq": "130.675",
-      "plus_code": "86469J52+VRF",
+      "plus_code": null,
       "city": "Tyler",
       "state": "TX",
       "airport_name": "Tyler Pounds Regional Airport",
@@ -26,7 +26,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Johnson Aviation",
@@ -34,9 +34,9 @@
       "website": "https://flytyler.com/",
       "email": null,
       "street_address": "353 Airport Drive",
-      "hours": "Monday: 7:00 AM – 8:00 PM; Tuesday: 7:00 AM – 8:00 PM; Wednesday: 7:00 AM – 8:00 PM; Thursday: 7:00 AM – 8:00 PM; Friday: 7:00 AM – 8:00 PM; Saturday: 7:00 AM – 8:00 PM; Sunday: 7:00 AM – 8:00 PM",
+      "hours": null,
       "freq": null,
-      "plus_code": "86469H6W+QPF",
+      "plus_code": null,
       "city": "Tyler",
       "state": "TX",
       "airport_name": "Tyler Pounds Regional Airport",
@@ -48,8 +48,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"b09a8493b2f2b8bf\""
+  "etag": "\"de1313dff68009aa\""
 }

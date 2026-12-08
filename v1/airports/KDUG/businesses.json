@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KDUG",
-  "updated_at": "2026-10-02T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -11,10 +11,10 @@
       "phone": "520-559-8708",
       "website": "https://cochise.az.gov/207/Bisbee-Douglas-International-Airport",
       "email": null,
-      "street_address": "Bisbee-Douglas International Airport, 6940 N Air Terminal Rd, Douglas, AZ 85607",
+      "street_address": null,
       "hours": "Self-serve fuel 24/7",
       "freq": null,
-      "plus_code": "853GFC53+94",
+      "plus_code": null,
       "city": "Douglas Bisbee",
       "state": "AZ",
       "airport_name": "Bisbee Douglas International Airport",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "airport_website",
-      "source_updated_at": "2026-10-02"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"d782e867b90142e8\""
+  "etag": "\"7eae7593d7b33fc3\""
 }

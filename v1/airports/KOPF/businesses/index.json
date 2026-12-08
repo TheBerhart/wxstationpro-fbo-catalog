@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KOPF",
-  "updated_at": "2026-11-30T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 4,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "15000 NW 44th Avenue",
       "hours": "Mon-Sun: 24 Hours",
       "freq": "130.05",
-      "plus_code": "76QXWP6H+5C2",
+      "plus_code": null,
       "city": "Opa-Locka",
       "state": "FL",
       "airport_name": null,
@@ -26,7 +26,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Fontainebleau Aviation Miami",
@@ -58,7 +58,7 @@
       "street_address": "14225 Aviation Dr",
       "hours": "Mon – Sun: 06:00-00:00",
       "freq": null,
-      "plus_code": "76QXWP38+32V",
+      "plus_code": null,
       "city": "Opa Locka",
       "state": "FL",
       "airport_name": null,
@@ -70,7 +70,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Signature Opa-Locka",
@@ -80,7 +80,7 @@
       "street_address": "15001 Nw 42nd Avenue",
       "hours": "24 hours a day/7 days a week",
       "freq": "129.85",
-      "plus_code": "76QXWP6J+3W9",
+      "plus_code": null,
       "city": "Opa-Locka",
       "state": "FL",
       "airport_name": null,
@@ -92,8 +92,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"f5720f8b42c8efb1\""
+  "etag": "\"d7dae26d5f51f3b8\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KSPI",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "900 Capital Airport",
       "hours": "Monday: 5:00 AM – 10:00 PM; Tuesday: 5:00 AM – 10:00 PM; Wednesday: 5:00 AM – 10:00 PM; Thursday: 5:00 AM – 10:00 PM; Friday: 5:00 AM – 10:00 PM; Saturday: 5:00 AM – 10:00 PM; Sunday: 5:00 AM – 10:00 PM",
       "freq": null,
-      "plus_code": "86FGR8VJ+37X",
+      "plus_code": "86FGR8VJ+38R",
       "city": "Springfield",
       "state": "IL",
       "airport_name": "Abraham Lincoln Capital Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"35ac0f4c7dece0c3\""
+  "etag": "\"663757176fb8be0a\""
 }

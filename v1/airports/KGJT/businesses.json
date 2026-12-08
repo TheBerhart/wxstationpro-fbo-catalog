@@ -3,7 +3,7 @@
   "airport_ident": "KGJT",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "796 Heritage Way, Grand Junction, CO 81506",
       "hours": "FBO 5:00 AM-10:00 PM daily; on call 24/7",
       "freq": "122.95",
-      "plus_code": "85FH4F9G+HCF",
+      "plus_code": null,
       "city": "Grand Junction",
       "state": "CO",
       "airport_name": "Grand Junction Regional Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"71d2b582803429e2\""
+  "etag": "\"02acda64eb84cbcc\""
 }

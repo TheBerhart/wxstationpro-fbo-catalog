@@ -3,7 +3,7 @@
   "airport_ident": "K80F",
   "updated_at": "2026-09-16T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-16"
     }
   ],
-  "etag": "\"c5cb86115df95847\""
+  "etag": "\"1d46f5a818e6cc4d\""
 }

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KBMI",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "2823 E Empire Street, Bloomington, IL 61704",
       "hours": "Mon-Fri 7am-8pm; Sat-Sun 8am-5pm",
       "freq": "129.100",
-      "plus_code": "86GHF3P9+7RH",
+      "plus_code": "86GHF3QG+44W",
       "city": "Bloomington/Normal",
       "state": "IL",
       "airport_name": "Central Illinois Regional Airport at Bloomington-Normal",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"07efd759d56c6130\""
+  "etag": "\"529c05e4e7bb00b5\""
 }

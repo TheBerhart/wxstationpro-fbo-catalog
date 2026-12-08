@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KYKM",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3210 W. Washington Ave.",
       "hours": "Monday-Friday 6:00AM-7:00PM; Saturday and Sunday 6:00AM-6:00PM",
       "freq": null,
-      "plus_code": "84RXHCFX+722",
+      "plus_code": "84RXHCFX+727",
       "city": "Yakima",
       "state": "WA",
       "airport_name": "Yakima Air Terminal McAllister Field",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"34e032a80414e986\""
+  "etag": "\"f4eca849ea1f7367\""
 }

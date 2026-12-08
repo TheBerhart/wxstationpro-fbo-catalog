@@ -3,7 +3,7 @@
   "airport_ident": "KONY",
   "updated_at": "2026-11-05T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-05"
     }
   ],
-  "etag": "\"b7bf2da6b4b311e2\""
+  "etag": "\"c5474509031ec5bf\""
 }

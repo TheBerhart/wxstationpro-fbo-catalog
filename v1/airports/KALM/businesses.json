@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KALM",
-  "updated_at": "2026-12-03T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 2,
   "businesses": [
     {
@@ -12,9 +12,9 @@
       "website": "https://ci.alamogordo.nm.us/167/Airport",
       "email": null,
       "street_address": "3500 Airport Road, Alamogordo, NM 88310",
-      "hours": "Monday: 7:00 AM – 5:00 PM; Tuesday: 7:00 AM – 5:00 PM; Wednesday: 7:00 AM – 5:00 PM; Thursday: 7:00 AM – 5:00 PM; Friday: 7:00 AM – 5:00 PM; Saturday: 7:00 AM – 5:00 PM; Sunday: 7:00 AM – 5:00 PM",
+      "hours": null,
       "freq": null,
-      "plus_code": "854PR2Q4+Q6",
+      "plus_code": null,
       "city": "Alamogordo",
       "state": "NM",
       "airport_name": "Alamogordo White Sands Regional Airport",
@@ -26,7 +26,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "airport_website",
-      "source_updated_at": "2026-10-02"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Exile Aviation",
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"b7fd586c2abe4a79\""
+  "etag": "\"6e7c013ccaad213d\""
 }

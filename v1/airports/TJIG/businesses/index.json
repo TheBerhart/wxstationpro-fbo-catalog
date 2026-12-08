@@ -3,7 +3,7 @@
   "airport_ident": "TJIG",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "Isla Grande Airport, Lot 10 South Side",
       "hours": "Monday: Open 24 hours; Tuesday: Open 24 hours; Wednesday: Open 24 hours; Thursday: Open 24 hours; Friday: Open 24 hours; Saturday: Open 24 hours; Sunday: Open 24 hours",
       "freq": null,
-      "plus_code": "77CMFW42+53R",
+      "plus_code": "77CMFW42+638",
       "city": "San Juan",
       "state": "PR",
       "airport_name": null,
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"0115e6caadd2eee3\""
+  "etag": "\"1cd49b0c015fa85a\""
 }

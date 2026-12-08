@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KHLN",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -11,10 +11,10 @@
       "phone": "(406) 442-2190",
       "website": "https://helenaairport.com/fbos/",
       "email": null,
-      "street_address": "2430 Airport Rd, Helena, MT 59601, USA",
+      "street_address": null,
       "hours": "5:00 AM-midnight, 365 days",
       "freq": "122.95",
-      "plus_code": "85RCJ223+X76",
+      "plus_code": null,
       "city": "Helena",
       "state": "MT",
       "airport_name": "Helena Regional Airport",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "airport_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"e8f2726cb7bdbaa9\""
+  "etag": "\"23e44d1e3430fab7\""
 }

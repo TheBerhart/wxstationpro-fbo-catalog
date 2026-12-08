@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KOXR",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 2,
   "businesses": [
     {
@@ -12,9 +12,9 @@
       "website": "https://axisairaviation.com/",
       "email": null,
       "street_address": "1601 West 5th Street",
-      "hours": "Monday: 6:30 AM – 7:30 PM; Tuesday: 6:30 AM – 7:30 PM; Wednesday: 6:30 AM – 7:30 PM; Thursday: 6:30 AM – 7:30 PM; Friday: 6:30 AM – 7:30 PM; Saturday: 6:30 AM – 7:30 PM; Sunday: 6:30 AM – 7:30 PM",
+      "hours": null,
       "freq": null,
-      "plus_code": "85625RX2+7W2",
+      "plus_code": null,
       "city": "Oxnard",
       "state": "CA",
       "airport_name": "Oxnard Airport",
@@ -26,7 +26,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Oxnard Jet Center",
@@ -36,7 +36,7 @@
       "street_address": "1801 West 5th Street",
       "hours": "Sunrise to sunset, seven days",
       "freq": null,
-      "plus_code": "85625RX2+585",
+      "plus_code": null,
       "city": "Oxnard",
       "state": "CA",
       "airport_name": "Oxnard Airport",
@@ -48,8 +48,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"b39a491a198dc3a8\""
+  "etag": "\"52f41b8beeced016\""
 }

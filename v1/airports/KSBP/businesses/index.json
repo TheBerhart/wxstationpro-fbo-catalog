@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KSBP",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "4751 Aviadores Way",
       "hours": "6:00am - 9:00pm, On Call 24/7",
       "freq": "131.175",
-      "plus_code": "847X69P7+JVJ",
+      "plus_code": "847X69Q6+JCV",
       "city": "San Luis Obispo",
       "state": "CA",
       "airport_name": "San Luis County Regional Airport",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"c80af3451d437907\""
+  "etag": "\"b1c2782ed025d336\""
 }

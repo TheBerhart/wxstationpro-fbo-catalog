@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KMKC",
-  "updated_at": "2026-12-01T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 3,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1001 NW Lou Holland Drive",
       "hours": "Mon-Sun: 24 Hours",
       "freq": "129.1",
-      "plus_code": "86F74CG3+QW2",
+      "plus_code": null,
       "city": "Kansas City",
       "state": "MO",
       "airport_name": null,
@@ -26,7 +26,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Kansas City Downtown Airport",
@@ -73,5 +73,5 @@
       "source_updated_at": "2026-10-01"
     }
   ],
-  "etag": "\"5a4950a31cbd0d24\""
+  "etag": "\"e6aeee72bc6104a0\""
 }

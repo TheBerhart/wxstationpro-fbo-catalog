@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KBIL",
-  "updated_at": "2026-12-03T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 2,
   "businesses": [
     {
@@ -36,7 +36,7 @@
       "street_address": "1691 Aviation Place, Billings, MT 59105",
       "hours": "Staffed 24/7",
       "freq": "123.3",
-      "plus_code": "85QHRF39+7QJ",
+      "plus_code": "85QHRF38+2HQ",
       "city": "Billings",
       "state": "MT",
       "airport_name": "Billings Logan International Airport",
@@ -48,8 +48,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"9d9532e91c18873e\""
+  "etag": "\"3728ff92c10db762\""
 }

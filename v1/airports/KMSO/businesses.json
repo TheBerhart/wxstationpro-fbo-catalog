@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "airport_ident": "KMSO",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 3,
   "businesses": [
     {
       "name": "Blackfoot Aviation",
       "phone": "(406) 519-3757",
-      "website": "https://www.blackfootaviation.net/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=11982841529452467579",
+      "website": "https://www.blackfootaviation.net/",
       "email": "info@blackfootaviation.net",
       "street_address": "4198 Corporate Way #3, Missoula, MT 59808",
-      "hours": "Monday: 9:00 AM – 5:00 PM; Tuesday: 9:00 AM – 5:00 PM; Wednesday: 9:00 AM – 5:00 PM; Thursday: 9:00 AM – 5:00 PM; Friday: 9:00 AM – 12:00 PM; Saturday: Closed; Sunday: Closed",
+      "hours": null,
       "freq": null,
-      "plus_code": "85R7WW7C+QP3",
+      "plus_code": null,
       "city": "Missoula",
       "state": "MT",
       "airport_name": "Missoula Montana Airport",
@@ -25,18 +25,18 @@
       "enrichment_status": "enriched",
       "validation_status": "verified",
       "confidence": "medium",
-      "source": "google_places|operator_website",
-      "source_updated_at": "2026-10-20"
+      "source": "operator_website",
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Minuteman Aviation, Inc.",
       "phone": "(406) 728-9363",
       "website": "https://flymissoula.com/general-aviation/",
       "email": null,
-      "street_address": "6337 Aviation Way",
+      "street_address": null,
       "hours": "Open 24 hours",
       "freq": "122.95",
-      "plus_code": "85R7WWC8+X29",
+      "plus_code": null,
       "city": "Missoula",
       "state": "MT",
       "airport_name": "Missoula Montana Airport",
@@ -48,17 +48,17 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "airport_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Northstar Jet",
       "phone": "(406) 721-8886",
       "website": "https://flymissoula.com/general-aviation/",
       "email": null,
-      "street_address": "4337 Corporate Way",
+      "street_address": null,
       "hours": "Open 24 hours",
       "freq": "123.30",
-      "plus_code": "85R7WW7C+QP9",
+      "plus_code": null,
       "city": "Missoula",
       "state": "MT",
       "airport_name": "Missoula Montana Airport",
@@ -70,8 +70,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "airport_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"7ce5f771a2c355b1\""
+  "etag": "\"b23811d8dadf3c85\""
 }

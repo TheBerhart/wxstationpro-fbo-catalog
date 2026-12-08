@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KMYL",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -12,9 +12,9 @@
       "website": "https://www.mccallaviation.com/services/",
       "email": "McCallaviation@outlook.com",
       "street_address": "300 Deinhard Ln",
-      "hours": "Monday: 8:00 AM – 5:00 PM; Tuesday: 8:00 AM – 5:00 PM; Wednesday: 8:00 AM – 5:00 PM; Thursday: 8:00 AM – 5:00 PM; Friday: 8:00 AM – 5:00 PM; Saturday: 8:00 AM – 5:00 PM; Sunday: 8:00 AM – 5:00 PM",
+      "hours": null,
       "freq": null,
-      "plus_code": "85P5VWW3+P4R",
+      "plus_code": null,
       "city": "McCall",
       "state": "ID",
       "airport_name": "McCall Municipal Airport",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"5baa8255b46e9ed5\""
+  "etag": "\"6415f94ee8435a9a\""
 }

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KMKE",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 3,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "401 E Layton Ave.",
       "hours": "0400-2200 Daily",
       "freq": "122.95",
-      "plus_code": "86JJX35V+648",
+      "plus_code": "86JJX35V+64W",
       "city": "Milwaukee",
       "state": "WI",
       "airport_name": null,
@@ -25,8 +25,8 @@
       "enrichment_status": "enriched",
       "validation_status": "verified",
       "confidence": "high",
-      "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source": "operator_website|fuel_locator",
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Jet Aviation Milwaukee FBO and Business Aviation Services",
@@ -36,7 +36,7 @@
       "street_address": "504 E Citation Way",
       "hours": "Mon – Sun: 05:00 – 21:00",
       "freq": null,
-      "plus_code": "86JJW3QW+XHX",
+      "plus_code": null,
       "city": "Milwaukee",
       "state": "WI",
       "airport_name": null,
@@ -48,7 +48,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Signature Milwaukee",
@@ -58,7 +58,7 @@
       "street_address": "923 East Layton Avenue",
       "hours": "24 hours a day/7 days a week",
       "freq": "131",
-      "plus_code": "86JJX452+9HP",
+      "plus_code": "86JJX452+FXF",
       "city": "Milwaukee",
       "state": "WI",
       "airport_name": null,
@@ -70,8 +70,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"e28c4d67be26abab\""
+  "etag": "\"5d31e1a71e7eb3e5\""
 }

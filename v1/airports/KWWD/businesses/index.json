@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KWWD",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "201 Forrestal Rd",
       "hours": "Monday-Sunday 0800-1700; after hours 1701-0759 with one hour notice",
       "freq": null,
-      "plus_code": "87F7233P+XQ5",
+      "plus_code": null,
       "city": "Wildwood",
       "state": "NJ",
       "airport_name": "Cape May County Airport",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"8f5acc9cfe3bc2f5\""
+  "etag": "\"e87c77eb9fd6b42e\""
 }

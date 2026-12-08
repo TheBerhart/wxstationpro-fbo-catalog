@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KSJC",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 2,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1250 Aviation Ave.",
       "hours": "Mon-Sun: 24 Hours",
       "freq": "129.8",
-      "plus_code": "849W934C+Q2W",
+      "plus_code": null,
       "city": "San Jose",
       "state": "CA",
       "airport_name": null,
@@ -26,7 +26,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Signature San Jose",
@@ -36,7 +36,7 @@
       "street_address": "323 Martin Avenue",
       "hours": "24 hours a day/7 days a week",
       "freq": "129.05",
-      "plus_code": "849W9368+F2J",
+      "plus_code": null,
       "city": "San Jose",
       "state": "CA",
       "airport_name": null,
@@ -48,8 +48,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"fd2c497f655a53b3\""
+  "etag": "\"9ea3cc311de2e938\""
 }

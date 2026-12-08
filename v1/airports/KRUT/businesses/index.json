@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KRUT",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -12,9 +12,9 @@
       "website": "https://modern-aviation.com/?location=rutland-fbo",
       "email": "RUT@modern-aviation.com",
       "street_address": "1004 Airport Road",
-      "hours": "Monday: 7:00 AM – 7:30 PM; Tuesday: 7:00 AM – 7:30 PM; Wednesday: 7:00 AM – 7:30 PM; Thursday: 7:00 AM – 7:30 PM; Friday: 7:00 AM – 7:30 PM; Saturday: 7:00 AM – 7:30 PM; Sunday: 7:00 AM – 7:30 PM",
+      "hours": null,
       "freq": null,
-      "plus_code": "87M9G3G4+G88",
+      "plus_code": null,
       "city": "North Clarendon",
       "state": "VT",
       "airport_name": null,
@@ -25,9 +25,9 @@
       "enrichment_status": "enriched",
       "validation_status": "verified",
       "confidence": "high",
-      "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source": "operator_website|fuel_locator",
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"7d3a71231dc8cc33\""
+  "etag": "\"6efa78d3b88b5656\""
 }

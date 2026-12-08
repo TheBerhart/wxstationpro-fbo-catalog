@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KTPL",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "7720 Airport Rd.",
       "hours": "7:00 a.m. – 8:00 p.m.",
       "freq": null,
-      "plus_code": "86344HXQ+W7M",
+      "plus_code": null,
       "city": "Temple",
       "state": "TX",
       "airport_name": "Draughon Miller Central Texas Regional Airport",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"7937a04d145b207c\""
+  "etag": "\"6c35abdc529cf045\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KBXK",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"19a4c89e6b5f2b40\""
+  "etag": "\"c529f1ecb3f1ebee\""
 }

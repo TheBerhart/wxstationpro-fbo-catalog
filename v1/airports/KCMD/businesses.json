@@ -3,7 +3,7 @@
   "airport_ident": "KCMD",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"92e3e658a4cd8754\""
+  "etag": "\"f31b2ab1771d3cb0\""
 }

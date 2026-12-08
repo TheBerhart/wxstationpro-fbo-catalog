@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KGCC",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -11,10 +11,10 @@
       "phone": "307-687-6469",
       "website": "https://www.iflygillette.com/170/General-Aviation",
       "email": null,
-      "street_address": "2000 Airport Rd Ste 160, Gillette, WY 82716, USA",
+      "street_address": null,
       "hours": "Monday-Sunday 6:00 AM-8:00 PM (temporary hours); on-call overnight",
       "freq": null,
-      "plus_code": "85PP8FX8+FFX",
+      "plus_code": null,
       "city": "Gillette",
       "state": "WY",
       "airport_name": "Northeast Wyoming Regional Airport",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "airport_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"90a3e7b7543b8637\""
+  "etag": "\"25902033fa79f498\""
 }

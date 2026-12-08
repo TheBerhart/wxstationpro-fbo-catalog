@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KFRG",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 4,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "9100 Republic Airport",
       "hours": "Mon-Sun: 24 Hours",
       "freq": "129",
-      "plus_code": "87G8PHCM+8J4",
+      "plus_code": "87G8PHCM+6JV",
       "city": "Farmingdale",
       "state": "NY",
       "airport_name": null,
@@ -26,7 +26,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Modern Aviation Farmingdale East",
@@ -34,9 +34,9 @@
       "website": "https://modern-aviation.com/?location=farmingdale-fbo",
       "email": "FRG@modern-aviation.com",
       "street_address": "1100 New Highway",
-      "hours": "Monday: Open 24 hours; Tuesday: Open 24 hours; Wednesday: Open 24 hours; Thursday: Open 24 hours; Friday: Open 24 hours; Saturday: Open 24 hours; Sunday: Open 24 hours",
+      "hours": null,
       "freq": null,
-      "plus_code": "87G8PHMP+QWP",
+      "plus_code": null,
       "city": "Farmingdale",
       "state": "NY",
       "airport_name": null,
@@ -47,8 +47,8 @@
       "enrichment_status": "enriched",
       "validation_status": "verified",
       "confidence": "high",
-      "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source": "operator_website|fuel_locator",
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Modern Aviation Farmingdale North",
@@ -56,9 +56,9 @@
       "website": "https://modern-aviation.com/?location=farmingdale-fbo",
       "email": "FRG@modern-aviation.com",
       "street_address": "7160 Republic Airport",
-      "hours": "Monday: Open 24 hours; Tuesday: Open 24 hours; Wednesday: Open 24 hours; Thursday: Open 24 hours; Friday: Open 24 hours; Saturday: Open 24 hours; Sunday: Open 24 hours",
+      "hours": null,
       "freq": null,
-      "plus_code": "87G8PHHJ+CQF",
+      "plus_code": null,
       "city": "Farmingdale",
       "state": "NY",
       "airport_name": null,
@@ -69,8 +69,8 @@
       "enrichment_status": "enriched",
       "validation_status": "verified",
       "confidence": "high",
-      "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source": "operator_website|fuel_locator",
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Modern Aviation Farmingdale West",
@@ -78,9 +78,9 @@
       "website": "https://modern-aviation.com/?location=farmingdale-fbo",
       "email": "FRG@modern-aviation.com",
       "street_address": "7110 Republic Airport",
-      "hours": "Monday: Open 24 hours; Tuesday: Open 24 hours; Wednesday: Open 24 hours; Thursday: Open 24 hours; Friday: Open 24 hours; Saturday: Open 24 hours; Sunday: Open 24 hours",
+      "hours": null,
       "freq": null,
-      "plus_code": "87G8PHFH+J53",
+      "plus_code": null,
       "city": "Farmingdale",
       "state": "NY",
       "airport_name": null,
@@ -91,9 +91,9 @@
       "enrichment_status": "enriched",
       "validation_status": "verified",
       "confidence": "high",
-      "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source": "operator_website|fuel_locator",
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"bf057d9133053acf\""
+  "etag": "\"33f5b7ee489913cc\""
 }

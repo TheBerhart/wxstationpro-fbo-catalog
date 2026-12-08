@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "airport_ident": "KGUY",
-  "updated_at": "2026-10-02T00:00:00Z",
+  "updated_at": "2026-11-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
-      "name": "Guymon Municipal Airport",
+      "name": "Centerline Aviation",
       "phone": "580-338-7700",
       "website": "https://oklahoma.gov/aerospace/airports/find-an-airport/guymon-municipal.html",
       "email": null,
-      "street_address": "1701 NW 12th St, Guymon, OK 73942, USA",
+      "street_address": "1702 NW 5th Street, Guymon, OK 73942",
       "hours": null,
       "freq": null,
-      "plus_code": "858WMFMV+45",
+      "plus_code": null,
       "city": "Guymon",
       "state": "OK",
       "airport_name": "Guymon Municipal Airport",
@@ -25,9 +25,9 @@
       "enrichment_status": "enriched",
       "validation_status": "verified",
       "confidence": "high",
-      "source": "airport_website",
-      "source_updated_at": "2026-10-02"
+      "source": "airport_website|fuel_locator",
+      "source_updated_at": "2026-11-20"
     }
   ],
-  "etag": "\"aee771e5badc9945\""
+  "etag": "\"cd63748a0efc1634\""
 }

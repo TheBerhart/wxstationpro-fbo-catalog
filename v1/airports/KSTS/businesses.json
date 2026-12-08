@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KSTS",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 2,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "2240 Airport Boulevard",
       "hours": "5am to 9pm, 7 days a week; after hours upon request",
       "freq": "122.95",
-      "plus_code": "84CVG56V+RX8",
+      "plus_code": "84CVG57W+389",
       "city": "Santa Rosa",
       "state": "CA",
       "airport_name": "Charles M. Schulz Sonoma County Airport",
@@ -26,7 +26,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Sonoma Jet Center",
@@ -34,9 +34,9 @@
       "website": "https://sonomacountyairport.org/general-aviation/pilot-services/",
       "email": null,
       "street_address": "6000 Flightline Dr.",
-      "hours": "Monday: 6:00 AM – 9:00 PM; Tuesday: 6:00 AM – 9:00 PM; Wednesday: 6:00 AM – 9:00 PM; Thursday: 6:00 AM – 9:00 PM; Friday: 6:00 AM – 9:00 PM; Saturday: 6:00 AM – 9:00 PM; Sunday: 6:00 AM – 9:00 PM",
+      "hours": null,
       "freq": "131.375",
-      "plus_code": "84CVG55V+HXH",
+      "plus_code": null,
       "city": "Santa Rosa",
       "state": "CA",
       "airport_name": "Charles M. Schulz Sonoma County Airport",
@@ -48,8 +48,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "airport_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"a7784654e7209413\""
+  "etag": "\"bbdb2681434c026a\""
 }

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KAPC",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 2,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "2100 Airport Road",
       "hours": "Mon-Sun: 0600-2100",
       "freq": null,
-      "plus_code": "84CV6P8G+HWF",
+      "plus_code": null,
       "city": "Napa",
       "state": "CA",
       "airport_name": null,
@@ -26,17 +26,17 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Skyservice Napa FBO",
-      "phone": "(707) 681-2860",
+      "phone": null,
       "website": "https://www.skyservice.com/fbo/napa-california-kapc/",
       "email": null,
-      "street_address": "2020 Airport Rd, Napa, CA 94558",
-      "hours": "Monday: 8:00 AM – 8:00 PM; Tuesday: 8:00 AM – 8:00 PM; Wednesday: 8:00 AM – 8:00 PM; Thursday: 8:00 AM – 8:00 PM; Friday: 8:00 AM – 8:00 PM; Saturday: 8:00 AM – 8:00 PM; Sunday: 8:00 AM – 8:00 PM",
+      "street_address": null,
+      "hours": null,
       "freq": null,
-      "plus_code": "84CV6P9G+CGJ",
+      "plus_code": null,
       "city": "Napa",
       "state": "CA",
       "airport_name": "Napa County Airport",
@@ -47,9 +47,9 @@
       "enrichment_status": "enriched",
       "validation_status": "verified",
       "confidence": "medium",
-      "source": "google_places|operator_website",
-      "source_updated_at": "2026-10-20"
+      "source": "fuel_locator|operator_website",
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"1640b77012f4c2b5\""
+  "etag": "\"a9f76c97894d9757\""
 }

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KDXR",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 2,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "81 Kenosia Avenue, Danbury, CT 06810",
       "hours": "Daily 7:00am-6:00pm; winter 8:00am-5:00pm",
       "freq": null,
-      "plus_code": "87H89GC7+WJM",
+      "plus_code": null,
       "city": "Danbury",
       "state": "CT",
       "airport_name": "Danbury Municipal Airport",
@@ -26,17 +26,17 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Exit Aviation",
       "phone": "1-914-906-1084",
       "website": "https://www.exitaviation.com/",
       "email": null,
-      "street_address": "19 Miry Brook Rd, Danbury, CT 06810",
+      "street_address": null,
       "hours": "24/7 self-serve fuel",
       "freq": null,
-      "plus_code": "87H89G9F+W2R",
+      "plus_code": null,
       "city": "Danbury",
       "state": "CT",
       "airport_name": "Danbury Municipal Airport",
@@ -48,8 +48,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"ccb48d926409280d\""
+  "etag": "\"23a9028551664b2a\""
 }

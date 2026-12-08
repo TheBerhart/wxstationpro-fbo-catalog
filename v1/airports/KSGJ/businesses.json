@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KSGJ",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "4900 U.S. 1 North",
       "hours": "Mon-Sun: 0600-2200",
       "freq": "130.05",
-      "plus_code": "76XWXM34+VQF",
+      "plus_code": null,
       "city": "St. Augustine",
       "state": "FL",
       "airport_name": null,
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"482ac40d163ce872\""
+  "etag": "\"9ca4f53e1925e1a6\""
 }

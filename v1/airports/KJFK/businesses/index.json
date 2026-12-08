@@ -3,7 +3,7 @@
   "airport_ident": "KJFK",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 2,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "145 General Aviation Way",
       "hours": "Monday: Open 24 hours; Tuesday: Open 24 hours; Wednesday: Open 24 hours; Thursday: Open 24 hours; Friday: Open 24 hours; Saturday: Open 24 hours; Sunday: Open 24 hours",
       "freq": null,
-      "plus_code": "87G8J5XR+W7P",
+      "plus_code": null,
       "city": "Jamaica",
       "state": "NY",
       "airport_name": null,
@@ -36,7 +36,7 @@
       "street_address": "5 N Hangar Rd, JFK International Airport, NY 11430",
       "hours": null,
       "freq": null,
-      "plus_code": "87G8M66C+76G",
+      "plus_code": null,
       "city": "New York",
       "state": "NY",
       "airport_name": "John F. Kennedy International Airport",
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"5df94b906be1d4fa\""
+  "etag": "\"21f2ce86399b9d32\""
 }

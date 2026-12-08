@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KLMT",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 2,
   "businesses": [
     {
@@ -11,10 +11,10 @@
       "phone": "(541) 882-4681",
       "website": "https://centuryaviation.us/fbo",
       "email": null,
-      "street_address": "2901 Airport Way, Ste 100, Klamath Falls, OR 97603",
+      "street_address": null,
       "hours": "7:00 AM–5:30 PM daily; after-hours callout",
       "freq": null,
-      "plus_code": "84JW5774+W7X",
+      "plus_code": null,
       "city": "Klamath Falls",
       "state": "OR",
       "airport_name": "Crater Lake-Klamath Regional Airport",
@@ -26,7 +26,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "RMC Aviation",
@@ -36,7 +36,7 @@
       "street_address": "2980 Stinson Way, Klamath Falls, OR 97603",
       "hours": "Daily 7:00 AM–5:00 PM",
       "freq": null,
-      "plus_code": "84JW5794+484",
+      "plus_code": null,
       "city": "Klamath Falls",
       "state": "OR",
       "airport_name": "Crater Lake-Klamath Regional Airport",
@@ -48,8 +48,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"ce4cc355b44e17fd\""
+  "etag": "\"e92991971df59e5c\""
 }

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KSPS",
-  "updated_at": "2026-10-02T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -11,10 +11,10 @@
       "phone": "(940) 855-5460",
       "website": "https://flywichitafalls.net/fbo-operations/",
       "email": null,
-      "street_address": "4000 Armstrong Dr",
-      "hours": "Monday: 6:00 AM – 9:00 PM; Tuesday: 6:00 AM – 9:00 PM; Wednesday: 6:00 AM – 9:00 PM; Thursday: 6:00 AM – 9:00 PM; Friday: 6:00 AM – 9:00 PM; Saturday: 6:00 AM – 9:00 PM; Sunday: 6:00 AM – 9:00 PM",
+      "street_address": null,
+      "hours": null,
       "freq": null,
-      "plus_code": "8653XGQ6+44",
+      "plus_code": null,
       "city": "Wichita Falls",
       "state": "TX",
       "airport_name": "Wichita Falls Municipal Airport / Sheppard Air Force Base",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "airport_website",
-      "source_updated_at": "2026-10-02"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"c7a8ceb71e02dc33\""
+  "etag": "\"2253f3a1a7b7a1c8\""
 }

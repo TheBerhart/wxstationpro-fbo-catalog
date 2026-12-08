@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "airport_ident": "KLCK",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
       "name": "Rickenbacker Aviation",
-      "phone": "(614) 409-3660",
+      "phone": null,
       "website": "https://flycolumbus.com/rickenbacker-aviation/",
       "email": "rickenbackeraviation@columbusairports.com",
-      "street_address": "7250 Star Check Dr, Columbus, OH 43217",
+      "street_address": null,
       "hours": "24/7",
       "freq": null,
-      "plus_code": "86FVR396+HMF",
+      "plus_code": null,
       "city": "Columbus",
       "state": "OH",
       "airport_name": "Rickenbacker International Airport",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "airport_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"98cf5a73c6806a27\""
+  "etag": "\"5ea139e71426da50\""
 }

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "TJRV",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -12,9 +12,9 @@
       "website": "https://modern-aviation.com/?location=ceiba",
       "email": "CSR.TJIG@modern-aviation.com",
       "street_address": "Carr. 3 Antigua Base Naval, Roosevelt Route",
-      "hours": "Monday: 6:00 – 7:00 AM; Tuesday: 6:00 – 7:00 AM; Wednesday: 6:00 – 7:00 AM; Thursday: 6:00 – 7:00 AM; Friday: 6:00 – 7:00 AM; Saturday: 6:00 – 7:00 AM; Sunday: 6:00 – 7:00 AM",
+      "hours": null,
       "freq": null,
-      "plus_code": "77CP7934+FFG",
+      "plus_code": null,
       "city": "Ceiba",
       "state": "PR",
       "airport_name": null,
@@ -25,9 +25,9 @@
       "enrichment_status": "enriched",
       "validation_status": "verified",
       "confidence": "high",
-      "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source": "operator_website|fuel_locator",
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"afc267bb642c9cfd\""
+  "etag": "\"6c7b64a377a83960\""
 }

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KGRR",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 2,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "4211 Cassard Ln SE",
       "hours": "0500-2200 Daily",
       "freq": "129.825",
-      "plus_code": "86JPVFQM+4W5",
+      "plus_code": null,
       "city": "Grand Rapids",
       "state": "MI",
       "airport_name": null,
@@ -26,7 +26,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Signature Grand Rapids",
@@ -36,7 +36,7 @@
       "street_address": "4514 Betty Ford Drive",
       "hours": "0600L - 2200L Call out available on request",
       "freq": "130.525",
-      "plus_code": "86JPVFJ8+P76",
+      "plus_code": null,
       "city": "Grand Rapids",
       "state": "MI",
       "airport_name": null,
@@ -48,8 +48,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"6d699feba29a9125\""
+  "etag": "\"47b8a24c71876c97\""
 }

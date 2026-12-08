@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KECG",
-  "updated_at": "2026-10-02T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -11,10 +11,10 @@
       "phone": "(252) 335-5634",
       "website": "https://ecgairport.com/for-pilots/airport-information.html",
       "email": null,
-      "street_address": "Elizabeth City Regional Airport, 1028 Consolidated Rd, Elizabeth City, NC 27909",
+      "street_address": null,
       "hours": "Mon-Fri 8:00am-9:00pm; Sat-Sun and holidays 8:00am-5:00pm",
       "freq": "122.95",
-      "plus_code": "87857R3H+C3",
+      "plus_code": null,
       "city": "Elizabeth City",
       "state": "NC",
       "airport_name": "Elizabeth City Regional Airport & Coast Guard Air Station",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "airport_website",
-      "source_updated_at": "2026-10-02"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"0b52c614aa587189\""
+  "etag": "\"dbbdcd73a065f3c4\""
 }

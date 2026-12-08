@@ -3,7 +3,7 @@
   "airport_ident": "KU03",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"335d55b54885b7f7\""
+  "etag": "\"a6d1ed8e33c857fe\""
 }

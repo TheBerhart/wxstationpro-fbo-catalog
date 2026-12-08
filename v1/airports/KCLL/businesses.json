@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KCLL",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -12,9 +12,9 @@
       "website": "https://www.astinaviation.com/fuel",
       "email": "csr@astinaviation.com",
       "street_address": "1680 George Bush Dr. W., College Station, TX 77845",
-      "hours": "Monday: 6:00 AM – 10:00 PM; Tuesday: 6:00 AM – 10:00 PM; Wednesday: 6:00 AM – 10:00 PM; Thursday: 6:00 AM – 10:00 PM; Friday: 6:00 AM – 10:00 PM; Saturday: 6:00 AM – 10:00 PM; Sunday: 6:00 AM – 10:00 PM",
+      "hours": null,
       "freq": "122.95",
-      "plus_code": "8625HJRR+FGG",
+      "plus_code": null,
       "city": "College Station",
       "state": "TX",
       "airport_name": "Easterwood Field",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"ce1c46be7c149a14\""
+  "etag": "\"e1265df326fcecad\""
 }

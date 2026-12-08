@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KIMT",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "09-11-2026T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "250 Riverhills Rd, Kingsford, MI 49802",
       "hours": "Monday–Friday 7:00 AM–7:00 PM; Saturday–Sunday 7:00 AM–5:00 PM; after-hours available",
       "freq": null,
-      "plus_code": "86QHRV7J+8VX",
+      "plus_code": null,
       "city": "Kingsford",
       "state": "MI",
       "airport_name": "Ford Airport",
@@ -25,9 +25,9 @@
       "enrichment_status": "enriched",
       "validation_status": "verified",
       "confidence": "high",
-      "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source": "operator_website|fuel_locator",
+      "source_updated_at": "09-11-2026"
     }
   ],
-  "etag": "\"d3bfb2d38f962bbe\""
+  "etag": "\"cdf3352ac09c1188\""
 }

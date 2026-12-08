@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KANE",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "9877 N. Airport Road NE",
       "hours": "24 Hours: Sun 0600 - Fri 2200; Sat: 0600-2200; On-call services with prior arrangements",
       "freq": "129.6",
-      "plus_code": "86Q84QXM+JM4",
+      "plus_code": null,
       "city": "Blaine",
       "state": "MN",
       "airport_name": null,
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"540e4299dc50b4a3\""
+  "etag": "\"5470eed463cb1a2c\""
 }

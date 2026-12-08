@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KPWK",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 3,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1011 S. Wolf Road",
       "hours": "Mon-Sun: 24 Hours",
       "freq": "130.325",
-      "plus_code": "86JJ439R+MPG",
+      "plus_code": "86JJ439R+GRR",
       "city": "Wheeling",
       "state": "IL",
       "airport_name": null,
@@ -26,7 +26,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Hawthorne Global Aviation Services",
@@ -34,9 +34,9 @@
       "website": "https://ascensionfbo.com/location/chicago/",
       "email": null,
       "street_address": "1120 S Milwaukee Ave Apt 4, Wheeling, IL 60090",
-      "hours": "Monday: 6:00 AM – 11:00 PM; Tuesday: 6:00 AM – 11:00 PM; Wednesday: 6:00 AM – 11:00 PM; Thursday: 6:00 AM – 11:00 PM; Friday: 6:00 AM – 11:00 PM; Saturday: 6:00 AM – 11:00 PM; Sunday: 6:00 AM – 11:00 PM",
+      "hours": null,
       "freq": null,
-      "plus_code": "86JJ4464+VRM",
+      "plus_code": "86JJ4464+XQ6",
       "city": "Chicago/Prospect Heights/Wheeling",
       "state": "IL",
       "airport_name": "Chicago Executive Airport",
@@ -47,8 +47,8 @@
       "enrichment_status": "enriched",
       "validation_status": "verified",
       "confidence": "medium",
-      "source": "google_places|operator_website",
-      "source_updated_at": "2026-10-20"
+      "source": "fuel_locator|operator_website",
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Signature Chicago Executive",
@@ -58,7 +58,7 @@
       "street_address": "1100 South Milwaukee Avenue",
       "hours": "24 hours a day/7 days a week",
       "freq": "129.95",
-      "plus_code": "86JJ4482+M4X",
+      "plus_code": null,
       "city": "Wheeling",
       "state": "IL",
       "airport_name": null,
@@ -70,8 +70,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"6e521f0596f5b38f\""
+  "etag": "\"6081f853611fb3de\""
 }

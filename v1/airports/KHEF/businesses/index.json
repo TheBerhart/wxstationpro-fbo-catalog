@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KHEF",
-  "updated_at": "2026-11-30T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 2,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "9998 Wakeman Drive",
       "hours": "24/7",
       "freq": "128.9",
-      "plus_code": "87C4PFGP+VW3",
+      "plus_code": "87C4PFGP+WRC",
       "city": "Manassas",
       "state": "VA",
       "airport_name": null,
@@ -26,7 +26,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Chantilly Air Jet Center",
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"49c0a5f1ab77f142\""
+  "etag": "\"e4a8320f6e6ade04\""
 }

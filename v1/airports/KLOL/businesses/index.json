@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "airport_ident": "KLOL",
-  "updated_at": "2026-10-02T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
       "name": "Derby Field",
-      "phone": "(775) 857-7197",
+      "phone": null,
       "website": "https://www.pershingcountynv.gov/residents/derby_field_airport/index.php",
       "email": null,
-      "street_address": "1 Derby Field Rd, Lovelock, NV 89419",
+      "street_address": null,
       "hours": null,
       "freq": null,
-      "plus_code": "85G33CCJ+57",
+      "plus_code": null,
       "city": "Lovelock",
       "state": "NV",
       "airport_name": "Derby Field",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "airport_website",
-      "source_updated_at": "2026-10-02"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"c47291363389c929\""
+  "etag": "\"fae36810668010fd\""
 }

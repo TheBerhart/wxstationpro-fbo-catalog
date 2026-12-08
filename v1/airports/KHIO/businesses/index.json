@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KHIO",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 3,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "2050 NE 25th Avenue, Hillsboro, OR 97124",
       "hours": "24 hours a day, 7 days",
       "freq": null,
-      "plus_code": "84QVG2RW+44M",
+      "plus_code": null,
       "city": "Hillsboro",
       "state": "OR",
       "airport_name": "Portland Hillsboro Airport",
@@ -26,7 +26,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Global Aviation",
@@ -36,7 +36,7 @@
       "street_address": "2250 NE 25th Avenue, Hillsboro, OR 97124",
       "hours": "24-hour call-out",
       "freq": null,
-      "plus_code": "84QVG2VV+J33",
+      "plus_code": "84QVG2VV+58W",
       "city": "Hillsboro",
       "state": "OR",
       "airport_name": "Portland Hillsboro Airport",
@@ -48,7 +48,7 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     },
     {
       "name": "Hillsboro Aviation",
@@ -58,7 +58,7 @@
       "street_address": "3845 NE 30th Avenue, Hillsboro, OR 97124",
       "hours": "Available 24/7/365 with advance notice",
       "freq": null,
-      "plus_code": "84QVG3X2+893",
+      "plus_code": "84QVG3M3+788",
       "city": "Hillsboro",
       "state": "OR",
       "airport_name": "Portland Hillsboro Airport",
@@ -70,8 +70,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"5a7ac2bef07f1e38\""
+  "etag": "\"66f2d6269018d64a\""
 }

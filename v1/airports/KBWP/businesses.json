@@ -3,7 +3,7 @@
   "airport_ident": "KBWP",
   "updated_at": "2026-12-07T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-07"
     }
   ],
-  "etag": "\"f2bb385948c9b474\""
+  "etag": "\"3d31fb48ab52c9d6\""
 }

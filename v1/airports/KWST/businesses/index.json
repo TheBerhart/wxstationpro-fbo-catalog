@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KWST",
-  "updated_at": "2026-10-20T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "56 Airport Road",
       "hours": "Monday-Sunday 0800-1600; 24-hour self-serve 100LL",
       "freq": null,
-      "plus_code": "87HC952V+275",
+      "plus_code": null,
       "city": "Westerly",
       "state": "RI",
       "airport_name": "Westerly State Airport",
@@ -26,8 +26,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"fa92e33d096db9fb\""
+  "etag": "\"f4d590a39ef3ee6b\""
 }

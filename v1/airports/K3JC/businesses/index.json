@@ -3,7 +3,7 @@
   "airport_ident": "K3JC",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "540 Airport Rd, Junction City, KS 66441",
       "hours": null,
       "freq": null,
-      "plus_code": "86F525R7+Q3C",
+      "plus_code": null,
       "city": "Junction City",
       "state": "KS",
       "airport_name": "Freeman Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"70a6368bb0544b22\""
+  "etag": "\"0c96e824f02fa8b8\""
 }

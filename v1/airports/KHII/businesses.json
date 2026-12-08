@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "airport_ident": "KHII",
-  "updated_at": "2026-12-03T00:00:00Z",
+  "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T15:29:58.548Z",
+  "generated_at": "2026-12-08T16:56:25.934Z",
   "count": 2,
   "businesses": [
     {
@@ -30,13 +30,13 @@
     },
     {
       "name": "Velocity FBO Network",
-      "phone": "(928) 764-1999",
+      "phone": null,
       "website": "https://velocityfbo.com/locations/lake-havasu-khii/",
       "email": null,
-      "street_address": "5600 North Highway 95 BLDG H100, Lake Havasu City, AZ 86404, USA",
+      "street_address": null,
       "hours": "24/7",
       "freq": null,
-      "plus_code": "8567HJGM+XXX",
+      "plus_code": null,
       "city": "Lake Havasu City",
       "state": "AZ",
       "airport_name": "Lake Havasu City Airport",
@@ -48,8 +48,8 @@
       "validation_status": "verified",
       "confidence": "high",
       "source": "operator_website",
-      "source_updated_at": "2026-10-20"
+      "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"0b10a5a2825eea1b\""
+  "etag": "\"c73ad94e3fe030cf\""
 }
