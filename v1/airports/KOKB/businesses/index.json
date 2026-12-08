@@ -3,7 +3,7 @@
   "airport_ident": "KOKB",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"2faa083f92b2d2fb\""
+  "etag": "\"43120d8d8bd0d66a\""
 }

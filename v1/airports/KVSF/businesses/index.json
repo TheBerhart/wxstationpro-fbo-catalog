@@ -3,7 +3,7 @@
   "airport_ident": "KVSF",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "15 Airport Rd, North Springfield, VT 05150",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "87M98FVH+54H",
       "city": "Springfield",
       "state": "VT",
       "airport_name": "Hartness State Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"44213d4869500597\""
+  "etag": "\"9a5a746363ddfbbc\""
 }

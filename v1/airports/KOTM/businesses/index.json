@@ -3,7 +3,7 @@
   "airport_ident": "KOTM",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": null,
       "hours": "Summer Mon-Fri 7:00 AM-7:00 PM, Sat-Sun 8:00 AM-6:00 PM; winter Mon-Fri 7:00 AM-6:00 PM, Sat-Sun 8:00 AM-5:00 PM",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86H94H44+H5M",
       "city": "Ottumwa",
       "state": "IA",
       "airport_name": "Ottumwa Regional Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"a0144229687303d8\""
+  "etag": "\"7122335ee171ba37\""
 }

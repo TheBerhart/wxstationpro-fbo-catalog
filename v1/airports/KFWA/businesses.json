@@ -3,7 +3,7 @@
   "airport_ident": "KFWA",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "4401 Altitude Dr, Fort Wayne, IN 46809",
       "hours": "Daily 5:00 AM-11:00 PM",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86GPXRJ4+R62",
       "city": "Fort Wayne",
       "state": "IN",
       "airport_name": "Fort Wayne International Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"db59971edb9a6e64\""
+  "etag": "\"8095f266d78556ff\""
 }

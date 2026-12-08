@@ -3,7 +3,7 @@
   "airport_ident": "KDAB",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 3,
   "businesses": [
     {
@@ -36,7 +36,7 @@
       "street_address": "563 Pearl Harbor Dr., Daytona Beach, FL 32114",
       "hours": "0600-2100",
       "freq": "130.1",
-      "plus_code": null,
+      "plus_code": "76XW5WPV+F4M",
       "city": "Daytona Beach",
       "state": "FL",
       "airport_name": "Daytona Beach International Airport",
@@ -73,5 +73,5 @@
       "source_updated_at": "01-12-2026"
     }
   ],
-  "etag": "\"307a96cb4b75970b\""
+  "etag": "\"07524eb696464084\""
 }

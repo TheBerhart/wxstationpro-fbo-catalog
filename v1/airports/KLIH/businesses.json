@@ -3,7 +3,7 @@
   "airport_ident": "KLIH",
   "updated_at": "2026-09-10T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-10"
     }
   ],
-  "etag": "\"a9e9b43988c4ba3a\""
+  "etag": "\"f7b00d9d2245e40e\""
 }

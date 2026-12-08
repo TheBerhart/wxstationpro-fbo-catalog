@@ -3,7 +3,7 @@
   "airport_ident": "KDKK",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3389 Middle Rd, Dunkirk, NY 14048",
       "hours": "8:00 am-5:00 pm daily; fueling 24/7 via duty phone",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "87J2FPRC+W8H",
       "city": "Dunkirk",
       "state": "NY",
       "airport_name": "Chautauqua County/Dunkirk Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"f314a47a42b00846\""
+  "etag": "\"df3de3c33bd8c6f1\""
 }

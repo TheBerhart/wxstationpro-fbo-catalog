@@ -3,7 +3,7 @@
   "airport_ident": "KCLL",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1680 George Bush Dr. W., College Station, TX 77845",
       "hours": null,
       "freq": "122.95",
-      "plus_code": null,
+      "plus_code": "8625HJRR+2G6",
       "city": "College Station",
       "state": "TX",
       "airport_name": "Easterwood Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"e1265df326fcecad\""
+  "etag": "\"1d9da9b3cb13d93e\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KPGA",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 3,
   "businesses": [
     {
@@ -36,7 +36,7 @@
       "street_address": "230 10th Avenue, Page, AZ 86040",
       "hours": null,
       "freq": "122.775",
-      "plus_code": null,
+      "plus_code": "858CWGFX+P8H",
       "city": "Page",
       "state": "AZ",
       "airport_name": "Page Municipal Airport",
@@ -58,7 +58,7 @@
       "street_address": "901 Sage Ave",
       "hours": "0800-1700, call out available",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "858CWGGW+6XR",
       "city": "Page",
       "state": "AZ",
       "airport_name": null,
@@ -73,5 +73,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"eeef60c38e4a0a63\""
+  "etag": "\"22e75c19ccd99d8e\""
 }

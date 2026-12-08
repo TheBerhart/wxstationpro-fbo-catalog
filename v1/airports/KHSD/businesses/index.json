@@ -3,7 +3,7 @@
   "airport_ident": "KHSD",
   "updated_at": "2026-09-16T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "13000 N Sara Rd, Yukon, OK 73099",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "8674J72R+GW4",
       "city": "Oklahoma City",
       "state": "OK",
       "airport_name": "Sundance Airpark",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-16"
     }
   ],
-  "etag": "\"3f3de65e3a4cb02c\""
+  "etag": "\"0d9b5a12659fa3de\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KRIV",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "17405 Heacock St.",
       "hours": "0700-2300, call +1-951-247-2111 after hours",
       "freq": "130.075",
-      "plus_code": null,
+      "plus_code": "8554VQ94+84R",
       "city": "Moreno Valley",
       "state": "CA",
       "airport_name": null,
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"98901d9738175586\""
+  "etag": "\"b8647245bfd47f03\""
 }

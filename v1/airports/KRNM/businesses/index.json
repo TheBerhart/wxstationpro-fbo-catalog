@@ -3,7 +3,7 @@
   "airport_ident": "KRNM",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 2,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "2898 Montecito Rd, Ramona, CA 92065",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "855523RP+CF9",
       "city": "Ramona",
       "state": "CA",
       "airport_name": "Ramona Airport",
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"307c4a421f18291b\""
+  "etag": "\"ae19f4fb4dc636ae\""
 }

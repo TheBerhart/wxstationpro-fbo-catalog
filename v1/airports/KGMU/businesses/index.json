@@ -3,7 +3,7 @@
   "airport_ident": "KGMU",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 2,
   "businesses": [
     {
@@ -36,7 +36,7 @@
       "street_address": "100 Tower Dr, Greenville, SC 29607",
       "hours": "6 AM-9 PM",
       "freq": "122.95",
-      "plus_code": null,
+      "plus_code": "866VVJ2X+5C9",
       "city": "Greenville",
       "state": "SC",
       "airport_name": "Greenville Downtown Airport",
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"27a21ed889130ab1\""
+  "etag": "\"a52772536dedae4b\""
 }

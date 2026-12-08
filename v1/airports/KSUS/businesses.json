@@ -3,7 +3,7 @@
   "airport_ident": "KSUS",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 3,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "501 Turbine Ave, Chesterfield, MO 63005",
       "hours": null,
       "freq": "130.9",
-      "plus_code": null,
+      "plus_code": "86CFM86V+CH4",
       "city": "Chesterfield",
       "state": "MO",
       "airport_name": "Spirit of St. Louis Airport",
@@ -36,7 +36,7 @@
       "street_address": "549 Bell Avenue",
       "hours": "24/7",
       "freq": "130.3",
-      "plus_code": null,
+      "plus_code": "86CFM962+WCF",
       "city": "Chesterfield",
       "state": "MO",
       "airport_name": null,
@@ -73,5 +73,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"b344b126a45193c8\""
+  "etag": "\"8068eee7090e8710\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KUXL",
   "updated_at": "2026-12-07T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-07"
     }
   ],
-  "etag": "\"650a68824ae35e22\""
+  "etag": "\"67b2608ec3743a4a\""
 }

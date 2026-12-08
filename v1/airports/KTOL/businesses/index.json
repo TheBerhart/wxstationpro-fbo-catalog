@@ -3,7 +3,7 @@
   "airport_ident": "KTOL",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "11777 W Airport Service Rd, Swanton, OH 43558",
       "hours": "24/7",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86HRH5PG+RQM",
       "city": "Toledo",
       "state": "OH",
       "airport_name": "Eugene F. Kranz Toledo Express Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"84091a7456a7d2a0\""
+  "etag": "\"8d3208a0f9c05a53\""
 }

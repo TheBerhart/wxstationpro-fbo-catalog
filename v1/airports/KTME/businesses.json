@@ -3,7 +3,7 @@
   "airport_ident": "KTME",
   "updated_at": "01-12-2026T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "01-12-2026"
     }
   ],
-  "etag": "\"2f357b4d498ad4c9\""
+  "etag": "\"1e3d1664b039db7b\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KBFI",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 3,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "8285 Perimeter Road South",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "84VVGPH3+5FH",
       "city": "Seattle",
       "state": "WA",
       "airport_name": null,
@@ -36,7 +36,7 @@
       "street_address": "7149 Perimeter Road",
       "hours": "24 hours a day M-F0600L - 2200L Sa-Su",
       "freq": "129.025",
-      "plus_code": null,
+      "plus_code": "84VVGMQW+387",
       "city": "Seattle",
       "state": "WA",
       "airport_name": null,
@@ -73,5 +73,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"4b6ce286f28685d3\""
+  "etag": "\"b864ab7d58a00f88\""
 }

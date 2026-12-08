@@ -3,7 +3,7 @@
   "airport_ident": "KMWO",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1707 Run Way, Middletown, OH 45042",
       "hours": null,
       "freq": "123.0",
-      "plus_code": null,
+      "plus_code": "86FQGJH4+JHW",
       "city": "Middletown",
       "state": "OH",
       "airport_name": "Middletown Regional Airport-Hook Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"d1009b7b81eb7927\""
+  "etag": "\"c6319c883fd61219\""
 }

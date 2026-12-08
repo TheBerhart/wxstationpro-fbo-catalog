@@ -3,7 +3,7 @@
   "airport_ident": "KBXM",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "15 Terminal Road, Suite 100, Brunswick, ME 04011",
       "hours": "Daily 0800-1700",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "87MGV3X8+89F",
       "city": "Brunswick",
       "state": "ME",
       "airport_name": "Brunswick Executive Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"1f92e4680cfdee63\""
+  "etag": "\"755f61f4d2c8d717\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KT90",
   "updated_at": "2026-12-06T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "446 Airport Road, Winnie, TX 77665",
       "hours": "Unattended; self-serve 24 hours",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "76X7RHCC+692",
       "city": "Winnie",
       "state": "TX",
       "airport_name": "Chambers County-Winnie Stowell Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-06"
     }
   ],
-  "etag": "\"14ebab24b5181132\""
+  "etag": "\"ec67aaaaf2c8ead9\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KTIP",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "6 Aviation Center Dr, Rantoul, IL 61866",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86GH7VV2+MFR",
       "city": "Rantoul",
       "state": "IL",
       "airport_name": "Rantoul National Aviation Center-Frank Elliott Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"f0c4615eba77988d\""
+  "etag": "\"d1c4317d296f572b\""
 }

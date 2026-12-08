@@ -3,7 +3,7 @@
   "airport_ident": "KEVB",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 2,
   "businesses": [
     {
@@ -36,7 +36,7 @@
       "street_address": "602 Skyline Drive, New Smyrna Beach, FL 32168",
       "hours": "Self-serve 24/7/365; office 0800-1700 Mon-Fri",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "76XX3344+PW5",
       "city": "New Smyrna Beach",
       "state": "FL",
       "airport_name": "New Smyrna Beach Municipal Airport (Jack Bolt Field)",
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"cda98de32ec1b713\""
+  "etag": "\"8f1ed8f2cc59ba17\""
 }

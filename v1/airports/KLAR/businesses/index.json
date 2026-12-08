@@ -3,7 +3,7 @@
   "airport_ident": "KLAR",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "555 N General Brees Road, Laramie, WY 82070",
       "hours": "7:00 AM–8:00 PM daily",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "85HP889H+JJV",
       "city": "Laramie",
       "state": "WY",
       "airport_name": "Laramie Regional Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"7a0fad1d1da8936c\""
+  "etag": "\"dce60dd000db051f\""
 }

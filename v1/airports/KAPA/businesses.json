@@ -3,7 +3,7 @@
   "airport_ident": "KAPA",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 5,
   "businesses": [
     {
@@ -36,7 +36,7 @@
       "street_address": "7625 S Peoria Street",
       "hours": "Open 24/7",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "85FQH5H2+6X4",
       "city": "Englewood",
       "state": "CO",
       "airport_name": null,
@@ -58,7 +58,7 @@
       "street_address": "8207 InterPort Boulevard",
       "hours": null,
       "freq": "129.62",
-      "plus_code": null,
+      "plus_code": "85FQH593+33Q",
       "city": "Englewood",
       "state": "CO",
       "airport_name": null,
@@ -117,5 +117,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"66bb671cb83b832a\""
+  "etag": "\"485e2746d77fff40\""
 }

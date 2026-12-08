@@ -3,7 +3,7 @@
   "airport_ident": "KAPF",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "160 Aviation Drive North, Naples, FL 34104",
       "hours": "Self-service anytime; full-service unavailable 9:30 PM-6:30 AM",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "76RW563H+GWW",
       "city": "Naples",
       "state": "FL",
       "airport_name": "Naples Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"66130344d27bbfaf\""
+  "etag": "\"dc23a583f5997457\""
 }

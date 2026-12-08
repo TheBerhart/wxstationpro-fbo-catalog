@@ -3,7 +3,7 @@
   "airport_ident": "KHUM",
   "updated_at": "2026-12-07T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 2,
   "businesses": [
     {
@@ -36,7 +36,7 @@
       "street_address": "194 Aviation Road, Houma, LA 70363",
       "hours": "0800-1700",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "76XFH8GP+R8V",
       "city": "Houma",
       "state": "LA",
       "airport_name": "Houma-Terrebonne Airport",
@@ -51,5 +51,5 @@
       "source_updated_at": "2025-03-12"
     }
   ],
-  "etag": "\"6bab9e397fe5f7eb\""
+  "etag": "\"5504de437c14e1ca\""
 }

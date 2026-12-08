@@ -3,7 +3,7 @@
   "airport_ident": "K1M4",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"58c09dd4003ea7a1\""
+  "etag": "\"48d0294f19f2f327\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KSTC",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1544 45th Avenue SE",
       "hours": "Monday-Friday 5:00am-10:00pm; Saturday-Sunday 6:00am-9:00pm; after hours callout",
       "freq": "123.50",
-      "plus_code": null,
+      "plus_code": "86Q7GWWM+XM5",
       "city": "Saint Cloud",
       "state": "MN",
       "airport_name": "Saint Cloud Regional Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"48e9c5eff4b16066\""
+  "etag": "\"97072ab8ba155422\""
 }

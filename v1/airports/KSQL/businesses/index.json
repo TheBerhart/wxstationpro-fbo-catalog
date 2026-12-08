@@ -3,7 +3,7 @@
   "airport_ident": "KSQL",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "620 Airport Way",
       "hours": "0700-2000 seven days a week",
       "freq": "130",
-      "plus_code": null,
+      "plus_code": "849VGP8X+3R3",
       "city": "San Carlos",
       "state": "CA",
       "airport_name": null,
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"99c33c29f6ae6eff\""
+  "etag": "\"e8cd7df37f11591f\""
 }

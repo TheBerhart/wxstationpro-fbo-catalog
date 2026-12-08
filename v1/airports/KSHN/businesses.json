@@ -3,7 +3,7 @@
   "airport_ident": "KSHN",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": null,
       "hours": null,
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "84VR6VQ6+F9V",
       "city": "Shelton",
       "state": "WA",
       "airport_name": "Sanderson Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"0cd555f84802cfe6\""
+  "etag": "\"192d163f52bb0532\""
 }

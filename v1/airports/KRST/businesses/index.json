@@ -3,7 +3,7 @@
   "airport_ident": "KRST",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "7300 Brataas Drive Sw",
       "hours": "24 hours a day/7 days a week",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86M9WG82+5Q9",
       "city": "Rochester",
       "state": "MN",
       "airport_name": null,
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"ab5039e1bc25c42e\""
+  "etag": "\"1a1a4749968cfe1c\""
 }

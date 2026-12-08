@@ -3,7 +3,7 @@
   "airport_ident": "KEAT",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3764 Airport Way, East Wenatchee, WA 98802",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "84VXCQ2V+V49",
       "city": "Wenatchee",
       "state": "WA",
       "airport_name": "Pangborn Memorial Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"6225b4248e44b4c0\""
+  "etag": "\"307bb1e7092c4020\""
 }

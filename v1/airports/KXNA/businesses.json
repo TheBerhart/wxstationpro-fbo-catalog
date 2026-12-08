@@ -3,7 +3,7 @@
   "airport_ident": "KXNA",
   "updated_at": "2026-12-07T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "12344 Tower Drive, Bentonville, AR 72713",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86877MJX+C25",
       "city": "Bentonville",
       "state": "AR",
       "airport_name": "Northwest Arkansas National Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-07"
     }
   ],
-  "etag": "\"dfce32e654e024b1\""
+  "etag": "\"8753782a0e6e1a6b\""
 }

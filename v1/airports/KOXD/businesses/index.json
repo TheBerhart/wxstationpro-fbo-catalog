@@ -3,7 +3,7 @@
   "airport_ident": "KOXD",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "7101 Fairfield Rd, Oxford, OH 45056",
       "hours": "Mon-Fri 8 am-4 pm; after-hours call-out",
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "86FQG648+WW8",
       "city": "Oxford",
       "state": "OH",
       "airport_name": "Miami University Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"074e96ffb3f03176\""
+  "etag": "\"2490ba5f8f1e0747\""
 }

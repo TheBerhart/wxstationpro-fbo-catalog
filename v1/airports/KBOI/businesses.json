@@ -3,7 +3,7 @@
   "airport_ident": "KBOI",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 3,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3815 Rickenbacker St",
       "hours": "Daily 0600-2200; after-hours on request",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "85M5HQCC+8HW",
       "city": "Boise",
       "state": "ID",
       "airport_name": "Boise Airport",
@@ -36,7 +36,7 @@
       "street_address": "4000 S. Orchard",
       "hours": "Mon-Fri 0600-2000; Sat-Sun 0800-1700; 24-hour call-out",
       "freq": "122.95",
-      "plus_code": null,
+      "plus_code": "85M5HQ84+FC7",
       "city": "Boise",
       "state": "ID",
       "airport_name": "Boise Airport",
@@ -73,5 +73,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"3105741d8487a51f\""
+  "etag": "\"ed639ca97899b4c3\""
 }

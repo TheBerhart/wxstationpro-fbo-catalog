@@ -3,7 +3,7 @@
   "airport_ident": "KJHW",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3163 Airport Dr, Jamestown, NY 14701",
       "hours": "8:00 AM–6:00 PM daily; fueling 24/7",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "87J25P3P+454",
       "city": "Jamestown",
       "state": "NY",
       "airport_name": "Chautauqua County-Jamestown Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"35cfdaed4fd3fc7d\""
+  "etag": "\"1904bd0d24c9a3d9\""
 }

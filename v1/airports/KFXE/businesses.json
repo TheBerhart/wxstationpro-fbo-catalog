@@ -3,7 +3,7 @@
   "airport_ident": "KFXE",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 4,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "6020 NW 28th Way",
       "hours": "Mon-Sun: 0600 - 2200; On-call services with prior arrangements",
       "freq": "130.65",
-      "plus_code": null,
+      "plus_code": "76RX6R29+76H",
       "city": "Fort Lauderdale",
       "state": "FL",
       "airport_name": null,
@@ -80,7 +80,7 @@
       "street_address": "2400 W Cypress Creek Rd, Fort Lauderdale, FL 33309",
       "hours": "Monday: 6:00 AM – 10:00 PM; Tuesday: 6:00 AM – 10:00 PM; Wednesday: 6:00 AM – 10:00 PM; Thursday: 6:00 AM – 10:00 PM; Friday: 6:00 AM – 10:00 PM; Saturday: 6:00 AM – 10:00 PM; Sunday: 6:00 AM – 10:00 PM",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "76RX5RX9+WRV",
       "city": "Fort Lauderdale",
       "state": "FL",
       "airport_name": "Fort Lauderdale Executive Airport",
@@ -95,5 +95,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"94be1befd8d67b3e\""
+  "etag": "\"98a561136c45599e\""
 }

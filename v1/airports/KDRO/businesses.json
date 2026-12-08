@@ -3,7 +3,7 @@
   "airport_ident": "KDRO",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1340 Airport Road",
       "hours": "0600-2100 (call out)",
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "859J564W+5JJ",
       "city": "Durango",
       "state": "CO",
       "airport_name": null,
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"d7c8f40fc5e8a96f\""
+  "etag": "\"f47d9f1ce3c73eef\""
 }

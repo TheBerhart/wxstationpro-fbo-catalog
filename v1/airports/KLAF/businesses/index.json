@@ -3,7 +3,7 @@
   "airport_ident": "KLAF",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1630 Aviation Drive, West Lafayette, IN 47906",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86GMC378+P2M",
       "city": "West Lafayette",
       "state": "IN",
       "airport_name": "Purdue University Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"2c090e754aaeb892\""
+  "etag": "\"aaf018a373652114\""
 }

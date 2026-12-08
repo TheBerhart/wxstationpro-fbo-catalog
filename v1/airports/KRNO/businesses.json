@@ -3,7 +3,7 @@
   "airport_ident": "KRNO",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 2,
   "businesses": [
     {
@@ -36,7 +36,7 @@
       "street_address": "485 S Rock Blvd, Reno, NV 89502",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "85F2G67P+WR9",
       "city": "Reno",
       "state": "NV",
       "airport_name": "Reno-Tahoe International Airport",
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"86c4cb512b2c38c4\""
+  "etag": "\"b621d4d7d0f7acc5\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KMML",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1650 West College Dr, Marshall, MN 56258",
       "hours": "Fuel 24/7 with credit card",
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "86P6C5WH+2Q3",
       "city": "Marshall",
       "state": "MN",
       "airport_name": "Southwest Minnesota Regional Marshall-Ryan Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"807c41465f15a6fe\""
+  "etag": "\"74084b44b0813fb4\""
 }

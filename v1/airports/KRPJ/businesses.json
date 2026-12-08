@@ -3,7 +3,7 @@
   "airport_ident": "KRPJ",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1201 W Gurler Rd, Rochelle, IL 61068",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86HGVWRG+Q3P",
       "city": "Rochelle",
       "state": "IL",
       "airport_name": "Rochelle Municipal Airport-Koritz Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"ee6366da56688996\""
+  "etag": "\"d1a774389017655c\""
 }

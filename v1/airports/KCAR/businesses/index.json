@@ -3,7 +3,7 @@
   "airport_ident": "KCAR",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "12 Airport Drive, Caribou, ME 04736",
       "hours": "Terminal open during daylight hours; after dark by appointment",
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "87RHVX9P+XFV",
       "city": "Caribou",
       "state": "ME",
       "airport_name": "Caribou Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"5c6c9e81b334328a\""
+  "etag": "\"5f43a92742198bfe\""
 }

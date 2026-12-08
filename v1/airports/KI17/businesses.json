@@ -3,7 +3,7 @@
   "airport_ident": "KI17",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "5465 W State Route 185, Piqua, OH 45356",
       "hours": null,
       "freq": "123.0",
-      "plus_code": null,
+      "plus_code": "86GQ5M7R+39M",
       "city": "Piqua",
       "state": "OH",
       "airport_name": "Piqua Airport-Hartzell Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"d87b6c8fd57bb92d\""
+  "etag": "\"df33e3efff2a3d12\""
 }

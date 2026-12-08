@@ -3,7 +3,7 @@
   "airport_ident": "KLYH",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 2,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "970 Airport Road, Lynchburg, VA 24502",
       "hours": "6:00 AM–10:00 PM daily; after-hours on request",
       "freq": "122.95",
-      "plus_code": null,
+      "plus_code": "87928QJX+8F7",
       "city": "Lynchburg",
       "state": "VA",
       "airport_name": "Lynchburg Regional Airport - Preston Glenn Field",
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"2d5cea1a8277013e\""
+  "etag": "\"7968cac719c5f326\""
 }

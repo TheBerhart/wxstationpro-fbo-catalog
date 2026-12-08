@@ -3,7 +3,7 @@
   "airport_ident": "KSPS",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": null,
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "8653XG75+Q6Q",
       "city": "Wichita Falls",
       "state": "TX",
       "airport_name": "Wichita Falls Municipal Airport / Sheppard Air Force Base",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"2253f3a1a7b7a1c8\""
+  "etag": "\"ad0db3fbf0d79cd3\""
 }

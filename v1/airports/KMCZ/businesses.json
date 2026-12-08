@@ -3,7 +3,7 @@
   "airport_ident": "KMCZ",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "2135 Airport Rd, Williamston, NC 27892",
       "hours": null,
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "8774VR5C+CHH",
       "city": "Williamston",
       "state": "NC",
       "airport_name": "Martin County Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"006927b18d7a55bc\""
+  "etag": "\"3f5de4340ebed19d\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "K06Y",
   "updated_at": "2025-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-12-01"
     }
   ],
-  "etag": "\"5e9064b34b13f679\""
+  "etag": "\"72f89fb2e4fae3b5\""
 }

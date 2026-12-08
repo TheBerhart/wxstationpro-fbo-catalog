@@ -3,7 +3,7 @@
   "airport_ident": "KHPN",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 5,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "184 Airport Rd, Hangar D3",
       "hours": "Mon-Sun: 24 hours",
       "freq": "129.6",
-      "plus_code": null,
+      "plus_code": "87H837CV+CHM",
       "city": "White Plains",
       "state": "NY",
       "airport_name": null,
@@ -58,7 +58,7 @@
       "street_address": "136 Tower Road, Hangar M",
       "hours": "24/7",
       "freq": "129.05",
-      "plus_code": null,
+      "plus_code": "87H8377Q+5W2",
       "city": "White Plains",
       "state": "NY",
       "airport_name": null,
@@ -80,7 +80,7 @@
       "street_address": "2 Hangar Road Box 1",
       "hours": "0600 to 2200 / 7 days a week",
       "freq": "132",
-      "plus_code": null,
+      "plus_code": "87H8378W+XGH",
       "city": "White Plains",
       "state": "NY",
       "airport_name": null,
@@ -102,7 +102,7 @@
       "street_address": "85 Tower Road",
       "hours": "24 hours a day/7 days a week",
       "freq": "131.1",
-      "plus_code": null,
+      "plus_code": "87H8377P+8WV",
       "city": "White Plains",
       "state": "NY",
       "airport_name": null,
@@ -117,5 +117,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"13a8008035a2035f\""
+  "etag": "\"3406b529efb61cb5\""
 }

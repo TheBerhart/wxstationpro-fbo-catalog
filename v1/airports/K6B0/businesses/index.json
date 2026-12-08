@@ -3,7 +3,7 @@
   "airport_ident": "K6B0",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "467 Airport Rd, Middlebury, VT 05753",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "87M8XWP3+J7P",
       "city": "Middlebury",
       "state": "VT",
       "airport_name": "Middlebury State Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"4a17b54b6c2647b9\""
+  "etag": "\"b862bc5a7f1f145b\""
 }

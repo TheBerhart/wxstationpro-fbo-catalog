@@ -3,7 +3,7 @@
   "airport_ident": "KBIH",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "703 Airport Road, Bishop, CA 93514",
       "hours": "Self-serve 24 hours; full-serve 8-5 daily",
       "freq": "123.0",
-      "plus_code": null,
+      "plus_code": "85939JCM+FHP",
       "city": "Bishop",
       "state": "CA",
       "airport_name": "Eastern Sierra Regional Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"2df3c5a747cb7244\""
+  "etag": "\"7301522c229b85d3\""
 }

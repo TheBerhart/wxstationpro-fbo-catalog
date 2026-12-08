@@ -3,7 +3,7 @@
   "airport_ident": "KCHO",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "100 Aviation Drive Suite 100",
       "hours": "24 hours a day/7 days a week",
       "freq": "129.625",
-      "plus_code": null,
+      "plus_code": "87C34GPX+9G8",
       "city": "Charlotte",
       "state": "VA",
       "airport_name": null,
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"43cfa1fc15538103\""
+  "etag": "\"6541e9fe916eda52\""
 }

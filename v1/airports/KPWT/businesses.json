@@ -3,7 +3,7 @@
   "airport_ident": "KPWT",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "8900 State Highway 3 SW",
       "hours": "9:00 AM-4:00 PM, seven days",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "84VVF6RM+Q24",
       "city": "Bremerton",
       "state": "WA",
       "airport_name": "Bremerton National Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"b45783ec7360021e\""
+  "etag": "\"8da062d6469ef45e\""
 }

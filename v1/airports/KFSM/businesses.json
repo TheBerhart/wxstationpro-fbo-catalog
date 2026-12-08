@@ -3,7 +3,7 @@
   "airport_ident": "KFSM",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"cfe9b9c84dad6d3d\""
+  "etag": "\"6c9729cc3b4a6e32\""
 }

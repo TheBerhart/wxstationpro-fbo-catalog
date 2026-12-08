@@ -3,7 +3,7 @@
   "airport_ident": "KMIA",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "5700 Nw 36th Street",
       "hours": "24 hours a day/7 days a week",
       "freq": "128.9",
-      "plus_code": null,
+      "plus_code": "76QXRP46+H3W",
       "city": "Miami",
       "state": "FL",
       "airport_name": null,
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"98fea9ac4cc56579\""
+  "etag": "\"612217a6ea2bd0b9\""
 }

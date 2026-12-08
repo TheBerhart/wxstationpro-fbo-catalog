@@ -3,7 +3,7 @@
   "airport_ident": "KASG",
   "updated_at": "2026-09-16T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "802 Airport Ave, Springdale, AR 72764",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86875VFH+J77",
       "city": "Springdale",
       "state": "AR",
       "airport_name": "Springdale Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-16"
     }
   ],
-  "etag": "\"f660e66b54ceba17\""
+  "etag": "\"5cf6dc2e4cc787ae\""
 }

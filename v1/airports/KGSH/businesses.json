@@ -3,7 +3,7 @@
   "airport_ident": "KGSH",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"8d174b9dd063ac5b\""
+  "etag": "\"0f73cbce3646a3fe\""
 }

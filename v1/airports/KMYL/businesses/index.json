@@ -3,7 +3,7 @@
   "airport_ident": "KMYL",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"6415f94ee8435a9a\""
+  "etag": "\"e489e6fe43f2332c\""
 }

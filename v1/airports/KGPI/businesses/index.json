@@ -3,7 +3,7 @@
   "airport_ident": "KGPI",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T16:56:25.934Z",
+  "generated_at": "2026-12-08T19:04:06.236Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "4170 US Highway 2 East, Suite 10",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "85W78P5X+QF6",
       "city": "Kalispell",
       "state": "MT",
       "airport_name": null,
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"c3b6445cd227167e\""
+  "etag": "\"bf809d80157d95ad\""
 }
