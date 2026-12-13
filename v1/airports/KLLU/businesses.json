@@ -3,7 +3,7 @@
   "airport_ident": "KLLU",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"9a2ff9cafd318993\""
+  "etag": "\"9c7484cd793cd7f5\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KBXA",
   "updated_at": "2025-03-12T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-03-12"
     }
   ],
-  "etag": "\"93fea8c297b0f44e\""
+  "etag": "\"d2de14e9e545299d\""
 }

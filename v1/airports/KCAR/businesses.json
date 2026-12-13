@@ -3,7 +3,7 @@
   "airport_ident": "KCAR",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"4e021eee48369ff6\""
+  "etag": "\"63b7ba22f6851e1a\""
 }

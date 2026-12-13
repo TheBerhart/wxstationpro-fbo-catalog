@@ -3,7 +3,7 @@
   "airport_ident": "KDGW",
   "updated_at": "2026-07-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-07-01"
     }
   ],
-  "etag": "\"fba8d8417374c7ef\""
+  "etag": "\"fb79c2580850c1ff\""
 }

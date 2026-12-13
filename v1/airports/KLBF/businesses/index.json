@@ -3,7 +3,7 @@
   "airport_ident": "KLBF",
   "updated_at": "2026-12-07T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "5560 East Lee Bird Dr, North Platte, NE 69101",
       "hours": "Mon-Sun 8:00 AM-9:00 PM CST; after-hours call-out",
       "freq": "123",
-      "plus_code": null,
+      "plus_code": "85HX48M3+39G",
       "city": "North Platte",
       "state": "NE",
       "airport_name": "North Platte Regional Airport - Lee Bird Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-07"
     }
   ],
-  "etag": "\"08d402ea641b5240\""
+  "etag": "\"e37fc7a93301f291\""
 }

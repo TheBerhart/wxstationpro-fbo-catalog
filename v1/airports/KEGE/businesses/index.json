@@ -3,7 +3,7 @@
   "airport_ident": "KEGE",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"58dc282b603aa4e8\""
+  "etag": "\"6fef59bed4c22bda\""
 }

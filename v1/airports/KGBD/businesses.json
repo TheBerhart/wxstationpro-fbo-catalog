@@ -3,7 +3,7 @@
   "airport_ident": "KGBD",
   "updated_at": "2026-12-07T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-07"
     }
   ],
-  "etag": "\"f763f9a3f3fb93c9\""
+  "etag": "\"47f14a6fbe617ff1\""
 }

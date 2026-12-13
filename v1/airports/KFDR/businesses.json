@@ -3,7 +3,7 @@
   "airport_ident": "KFDR",
   "updated_at": "2026-09-16T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3501 Amelia Earhart Way, Frederick, OK 73542",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86639244+VQ8",
       "city": "Frederick",
       "state": "OK",
       "airport_name": "Frederick Regional Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-16"
     }
   ],
-  "etag": "\"6507582d679aae95\""
+  "etag": "\"1ca2fa6929393ea9\""
 }

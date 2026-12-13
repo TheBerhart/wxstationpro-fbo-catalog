@@ -3,7 +3,7 @@
   "airport_ident": "KBVO",
   "updated_at": "2026-12-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-02"
     }
   ],
-  "etag": "\"84237a03bf6d0b06\""
+  "etag": "\"7e670e9dc203602e\""
 }

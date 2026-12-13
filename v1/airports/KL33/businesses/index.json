@@ -3,7 +3,7 @@
   "airport_ident": "KL33",
   "updated_at": "2025-03-12T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-03-12"
     }
   ],
-  "etag": "\"ca41b56a1de90ae0\""
+  "etag": "\"c11c2c14c835c877\""
 }

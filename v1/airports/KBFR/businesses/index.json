@@ -3,7 +3,7 @@
   "airport_ident": "KBFR",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"df239d541d770ea4\""
+  "etag": "\"7bd7dbfaeb1299d2\""
 }

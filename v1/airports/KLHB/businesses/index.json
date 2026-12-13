@@ -3,7 +3,7 @@
   "airport_ident": "KLHB",
   "updated_at": "2026-10-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-01"
     }
   ],
-  "etag": "\"b369fece2b8775e9\""
+  "etag": "\"40e3ae0b2e5f73ed\""
 }

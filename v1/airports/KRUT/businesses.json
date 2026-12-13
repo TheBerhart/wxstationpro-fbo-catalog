@@ -3,7 +3,7 @@
   "airport_ident": "KRUT",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"ca89cc26c8011b6d\""
+  "etag": "\"0c6907363dab9cf6\""
 }

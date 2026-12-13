@@ -3,7 +3,7 @@
   "airport_ident": "KGAF",
   "updated_at": "2025-02-10T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-02-10"
     }
   ],
-  "etag": "\"5048c6ea2b22b74f\""
+  "etag": "\"2f71935d5483131b\""
 }

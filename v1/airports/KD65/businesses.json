@@ -3,7 +3,7 @@
   "airport_ident": "KD65",
   "updated_at": "2026-03-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-03-03"
     }
   ],
-  "etag": "\"df4139478081cd33\""
+  "etag": "\"6b2d5a049a14e209\""
 }

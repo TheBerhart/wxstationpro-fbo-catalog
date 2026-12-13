@@ -3,7 +3,7 @@
   "airport_ident": "KMEJ",
   "updated_at": "2026-05-11T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-05-11"
     }
   ],
-  "etag": "\"9d4ffa7c9e6a535c\""
+  "etag": "\"fa769b930a33fd0e\""
 }

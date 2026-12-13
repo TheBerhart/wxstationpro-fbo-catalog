@@ -3,7 +3,7 @@
   "airport_ident": "KINK",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-13T12:51:45.143Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"84077620a4a58cd2\""
+  "etag": "\"c9b73a249c5d3b68\""
 }
