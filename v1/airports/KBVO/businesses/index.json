@@ -3,7 +3,7 @@
   "airport_ident": "KBVO",
   "updated_at": "2026-12-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "401 NW Wiley Post Rd, Bartlesville, OK 74003",
       "hours": "Mon-Thu 7am-7pm; Fri-Sun 7am-6pm",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "8685QX6R+2C6",
       "city": "Bartlesville",
       "state": "OK",
       "airport_name": "Bartlesville Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-02"
     }
   ],
-  "etag": "\"7e670e9dc203602e\""
+  "etag": "\"8822f86286de544b\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KOGA",
   "updated_at": "2026-12-07T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "150 Airport Rd, Ogallala, NE 69153",
       "hours": "24-hour self-service fuel",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "85HW469R+QRQ",
       "city": "Ogallala",
       "state": "NE",
       "airport_name": "Searle Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-07"
     }
   ],
-  "etag": "\"de6f4ca153a4bdaa\""
+  "etag": "\"3fdda26dab990d4c\""
 }

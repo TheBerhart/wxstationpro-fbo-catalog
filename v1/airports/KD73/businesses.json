@@ -3,7 +3,7 @@
   "airport_ident": "KD73",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"0c6c2c62e3a0642a\""
+  "etag": "\"bded25e735966613\""
 }

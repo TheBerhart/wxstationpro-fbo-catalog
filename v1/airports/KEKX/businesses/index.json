@@ -3,7 +3,7 @@
   "airport_ident": "KEKX",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1828 Kitty Hawk Dr, Elizabethtown, KY 42701",
       "hours": "Mon-Fri 8 am-6 pm; Sat-Sun 9 am-5 pm; self-serve fuel 24 hours",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "869PM3QF+MWH",
       "city": "Elizabethtown",
       "state": "KY",
       "airport_name": "Elizabethtown Regional Airport (Addington Field)",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"e1eef617611ec8df\""
+  "etag": "\"83092565ce8e551a\""
 }

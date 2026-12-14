@@ -3,7 +3,7 @@
   "airport_ident": "KCDS",
   "updated_at": "2026-12-04T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-04"
     }
   ],
-  "etag": "\"9f093bb32305b46b\""
+  "etag": "\"0f4be4a1ad2554f3\""
 }

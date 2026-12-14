@@ -3,7 +3,7 @@
   "airport_ident": "KTUL",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 4,
   "businesses": [
     {
@@ -80,7 +80,7 @@
       "street_address": "4141 N Memorial Dr, Tulsa, OK 74115",
       "hours": "24/7",
       "freq": "122.95",
-      "plus_code": null,
+      "plus_code": "86866477+HWF",
       "city": "Tulsa",
       "state": "OK",
       "airport_name": "Tulsa International Airport",
@@ -95,5 +95,5 @@
       "source_updated_at": "2026-12-07"
     }
   ],
-  "etag": "\"c8b5a167856c700a\""
+  "etag": "\"f5552e1ef4eb2b8c\""
 }

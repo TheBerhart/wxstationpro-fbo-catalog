@@ -3,7 +3,7 @@
   "airport_ident": "K6S0",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "168 Airport Rd, Big Timber, MT 59011",
       "hours": "Full service Mon-Fri 0800-1700 plus call-out; 100LL self-serve 24 hours",
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "85QGR25G+95F",
       "city": "Big Timber",
       "state": "MT",
       "airport_name": "Howard Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"cf4d154e0f28d8c7\""
+  "etag": "\"5383c6439ca50279\""
 }

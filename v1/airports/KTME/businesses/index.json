@@ -3,7 +3,7 @@
   "airport_ident": "KTME",
   "updated_at": "01-12-2026T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1900 Cardiff Rd, Brookshire, TX 77423",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "76X6R32V+7V7",
       "city": "Houston",
       "state": "TX",
       "airport_name": "Houston Executive Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "01-12-2026"
     }
   ],
-  "etag": "\"e9400bae0e84a5a0\""
+  "etag": "\"433cf1891c2909cb\""
 }

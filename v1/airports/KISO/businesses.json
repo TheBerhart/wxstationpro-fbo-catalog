@@ -3,7 +3,7 @@
   "airport_ident": "KISO",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "2860 Jetport Rd, Kinston, NC 28504",
       "hours": null,
       "freq": "122.95",
-      "plus_code": null,
+      "plus_code": "877489CP+J25",
       "city": "Kinston",
       "state": "NC",
       "airport_name": "Kinston Regional Jetport At Stallings Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"a74eaebf4a8905a9\""
+  "etag": "\"57d1b19afcfcc5a5\""
 }

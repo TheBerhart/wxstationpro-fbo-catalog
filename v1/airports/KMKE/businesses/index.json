@@ -3,7 +3,7 @@
   "airport_ident": "KMKE",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 3,
   "businesses": [
     {
@@ -73,5 +73,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"0aa93e25345b2d9a\""
+  "etag": "\"c57bcf4a5e3f2216\""
 }

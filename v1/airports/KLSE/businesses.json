@@ -3,7 +3,7 @@
   "airport_ident": "KLSE",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "2709 Fanta Reed Road, La Crosse, WI 54603",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86MCVP9V+WQ3",
       "city": "La Crosse",
       "state": "WI",
       "airport_name": "La Crosse Regional Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"87c14067d5baea76\""
+  "etag": "\"1c84d23f529370b7\""
 }

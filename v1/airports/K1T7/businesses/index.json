@@ -3,7 +3,7 @@
   "airport_ident": "K1T7",
   "updated_at": "2026-12-06T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "210 Kestrel Dr, Spring Branch, TX 78070",
       "hours": null,
       "freq": "122.97",
-      "plus_code": null,
+      "plus_code": "76X3RH6H+446",
       "city": "San Antonio",
       "state": "TX",
       "airport_name": "Kestrel Airpark",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-06"
     }
   ],
-  "etag": "\"e25427cf2faacfa5\""
+  "etag": "\"687ac2605f516307\""
 }

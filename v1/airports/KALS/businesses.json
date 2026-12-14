@@ -3,7 +3,7 @@
   "airport_ident": "KALS",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "2501 State Ave, Alamosa, CO 81101",
       "hours": "8:00 am-6:00 pm daily; 24/7 fueling",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "859PC4VM+7W7",
       "city": "Alamosa",
       "state": "CO",
       "airport_name": "San Luis Valley Regional Airport/Bergman Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"08dfcec57e773602\""
+  "etag": "\"ee7cec6f42c32cf6\""
 }

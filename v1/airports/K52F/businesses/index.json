@@ -3,7 +3,7 @@
   "airport_ident": "K52F",
   "updated_at": "2026-10-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "302 Phantom Way, Roanoke, TX 76262",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86543Q28+WP2",
       "city": "Roanoke",
       "state": "TX",
       "airport_name": "Aero Valley Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-01"
     }
   ],
-  "etag": "\"f98a2627db19fd2d\""
+  "etag": "\"cce04dde1d21eb27\""
 }

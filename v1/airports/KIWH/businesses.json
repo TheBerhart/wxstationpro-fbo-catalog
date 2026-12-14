@@ -3,7 +3,7 @@
   "airport_ident": "KIWH",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "283 W 400 S, Wabash, IN 46992",
       "hours": null,
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "86GPQ693+24M",
       "city": "Wabash",
       "state": "IN",
       "airport_name": "Wabash Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"6e3213ff22798fdd\""
+  "etag": "\"0b9a4c659499c487\""
 }

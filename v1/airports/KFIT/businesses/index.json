@@ -3,7 +3,7 @@
   "airport_ident": "KFIT",
   "updated_at": "2026-03-24T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-03-24"
     }
   ],
-  "etag": "\"78d318497d27c8dc\""
+  "etag": "\"54e675b75779e940\""
 }

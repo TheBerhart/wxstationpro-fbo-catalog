@@ -3,7 +3,7 @@
   "airport_ident": "K6I2",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "650 Airport Ln, Springfield, KY 40069",
       "hours": "Full serve when staffed; self-serve 24/7",
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "869PJQP4+3XF",
       "city": "Springfield",
       "state": "KY",
       "airport_name": "Lebanon-Springfield Airport (George Hoerter Field)",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"ee5d9db070e13222\""
+  "etag": "\"8f745bf20b754bb5\""
 }

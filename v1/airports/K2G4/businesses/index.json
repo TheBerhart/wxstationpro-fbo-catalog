@@ -3,7 +3,7 @@
   "airport_ident": "K2G4",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "771 Airport Road, Accident, MD 21520",
       "hours": "Attended 8:00 am-6:00 pm; self-serve fuel after hours by credit card",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "87F2HMJ6+QRH",
       "city": "Oakland",
       "state": "MD",
       "airport_name": "Garrett County Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"86a477afd9569452\""
+  "etag": "\"b6a85a10d065ffca\""
 }

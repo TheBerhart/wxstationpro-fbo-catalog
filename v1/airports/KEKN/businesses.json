@@ -3,7 +3,7 @@
   "airport_ident": "KEKN",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "400 Airport Road, Elkins, WV 26241",
       "hours": "Attended 8:30 AM-5:00 PM daily excluding some holidays; self-serve 100LL and Jet A 24 hours",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "87C2V4PV+Q4F",
       "city": "Elkins",
       "state": "WV",
       "airport_name": "Elkins-Randolph County Regional Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"99c974ea3e063a71\""
+  "etag": "\"9f26631626a674b6\""
 }

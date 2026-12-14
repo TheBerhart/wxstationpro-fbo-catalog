@@ -3,7 +3,7 @@
   "airport_ident": "KIOW",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1801 S Riverside Dr, Iowa City, IA 52246",
       "hours": "Daily 0700-2100 (DOT)",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86HCJFQ5+V74",
       "city": "Iowa City",
       "state": "IA",
       "airport_name": "Iowa City Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"f4821b258636a06e\""
+  "etag": "\"f5b8fd258467c56b\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KPVG",
   "updated_at": "2026-11-27T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "5172 W. Military Highway, Chesapeake, VA 23321",
       "hours": "Fueling 24 hours; full service ends 1830 daily",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "8785QHH2+2WW",
       "city": "Chesapeake",
       "state": "VA",
       "airport_name": "Hampton Roads Executive Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-27"
     }
   ],
-  "etag": "\"bbe71fa14fb7d4b0\""
+  "etag": "\"df2875a004a901cc\""
 }

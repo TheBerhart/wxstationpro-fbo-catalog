@@ -3,7 +3,7 @@
   "airport_ident": "KOVO",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "645 E County Rd 450 N, North Vernon, IN 47265",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86FP392X+4RG",
       "city": "North Vernon",
       "state": "IN",
       "airport_name": "North Vernon Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"9e9ff0dfc67ada99\""
+  "etag": "\"bae3793de6933ac2\""
 }

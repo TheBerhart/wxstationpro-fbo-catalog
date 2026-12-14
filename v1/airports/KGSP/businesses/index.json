@@ -3,7 +3,7 @@
   "airport_ident": "KGSP",
   "updated_at": "2026-10-02T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-02"
     }
   ],
-  "etag": "\"89077b5bc5a2ed5c\""
+  "etag": "\"a1a733702b99c52e\""
 }

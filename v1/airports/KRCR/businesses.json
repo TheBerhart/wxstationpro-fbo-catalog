@@ -3,7 +3,7 @@
   "airport_ident": "KRCR",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "545 N State Rd 25, Rochester, IN 46975",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86HM3R85+7WP",
       "city": "Rochester",
       "state": "IN",
       "airport_name": "Fulton County Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"0f3a0c81f2a40670\""
+  "etag": "\"cb4c5dd6b12db4e4\""
 }

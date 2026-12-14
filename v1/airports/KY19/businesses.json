@@ -3,7 +3,7 @@
   "airport_ident": "KY19",
   "updated_at": "2025-02-10T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-02-10"
     }
   ],
-  "etag": "\"6547b6b326148009\""
+  "etag": "\"7646f393c0fdd2ac\""
 }

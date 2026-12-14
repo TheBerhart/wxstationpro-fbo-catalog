@@ -3,7 +3,7 @@
   "airport_ident": "KBAC",
   "updated_at": "2025-02-10T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-02-10"
     }
   ],
-  "etag": "\"db8450c5b0df8e9d\""
+  "etag": "\"9094d8ea0df41d30\""
 }

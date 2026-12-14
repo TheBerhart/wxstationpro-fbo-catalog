@@ -3,7 +3,7 @@
   "airport_ident": "KRBD",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 2,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "5435 Saturn Dr, Dallas, TX 75237",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "8645M4HP+HVX",
       "city": "Dallas",
       "state": "TX",
       "airport_name": "Dallas Executive Airport",
@@ -51,5 +51,5 @@
       "source_updated_at": "2026-12-06"
     }
   ],
-  "etag": "\"bf6b31a98784ea92\""
+  "etag": "\"54eaf42b36da7622\""
 }

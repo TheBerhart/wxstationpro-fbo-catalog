@@ -3,7 +3,7 @@
   "airport_ident": "KISW",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3620 1st St S, Wisconsin Rapids, WI 54494",
       "hours": "Self-serve 24 hours",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86PG9568+QF7",
       "city": "Wisconsin Rapids",
       "state": "WI",
       "airport_name": "Alexander Field South Wood County Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"af76cbf00a10582d\""
+  "etag": "\"4cfd04f8a6ead719\""
 }

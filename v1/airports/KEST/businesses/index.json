@@ -3,7 +3,7 @@
   "airport_ident": "KEST",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1672 425th Ave, Estherville, IA 51334",
       "hours": "Daily dawn-dusk (DOT)",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86M7C733+94C",
       "city": "Estherville",
       "state": "IA",
       "airport_name": "Estherville Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"775d6a4965b36838\""
+  "etag": "\"8851362a26f31126\""
 }

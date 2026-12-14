@@ -3,7 +3,7 @@
   "airport_ident": "KAGO",
   "updated_at": "2026-09-16T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-16"
     }
   ],
-  "etag": "\"b91d14d3ded51c75\""
+  "etag": "\"e38a1961f6858301\""
 }

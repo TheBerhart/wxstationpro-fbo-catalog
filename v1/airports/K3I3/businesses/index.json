@@ -3,7 +3,7 @@
   "airport_ident": "K3I3",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "6898 N Clinton St, Terre Haute, IN 47805",
       "hours": "Sun-up to sun-down, 7 days a week",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86FJGJXH+R98",
       "city": "Terre Haute",
       "state": "IN",
       "airport_name": "Sky King Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"aed24b46efbfef73\""
+  "etag": "\"e99e077bc31656df\""
 }

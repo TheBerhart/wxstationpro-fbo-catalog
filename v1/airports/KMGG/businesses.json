@@ -3,7 +3,7 @@
   "airport_ident": "KMGG",
   "updated_at": "2025-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "4745 County Road 37 NW, Maple Lake, MN 55358",
       "hours": "Fuel 24/7 with credit card",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86Q862P6+XJ2",
       "city": "Maple Lake",
       "state": "MN",
       "airport_name": "Maple Lake Municipal-Bill Mavencamp Sr Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-12-01"
     }
   ],
-  "etag": "\"8d0776d4fbb14029\""
+  "etag": "\"aeb666521f207109\""
 }

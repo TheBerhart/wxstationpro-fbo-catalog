@@ -3,7 +3,7 @@
   "airport_ident": "KVVS",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "988 Sky Drive, Lemont Furnace, PA 15456",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "87F2X86X+X69",
       "city": "Lemont Furnace",
       "state": "PA",
       "airport_name": "Joseph A. Hardy Connellsville Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"a208aa676ac3e44b\""
+  "etag": "\"4c40f5510025a58e\""
 }

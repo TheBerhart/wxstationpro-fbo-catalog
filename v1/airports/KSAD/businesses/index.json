@@ -3,7 +3,7 @@
   "airport_ident": "KSAD",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "4570 Aviation Way, Safford, AZ 85546",
       "hours": "Terminal staffed Mon-Fri 7 a.m.-6 p.m., Sat 7 a.m.-5 p.m.; self-serve 100LL 24/7",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "854GV926+VXQ",
       "city": "Safford",
       "state": "AZ",
       "airport_name": "Safford Regional Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"db5ed2ab63d05c7f\""
+  "etag": "\"46a07f72771e1f01\""
 }

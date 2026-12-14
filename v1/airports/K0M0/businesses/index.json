@@ -3,7 +3,7 @@
   "airport_ident": "K0M0",
   "updated_at": "2026-12-07T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-07"
     }
   ],
-  "etag": "\"0f4adcda9e84da1f\""
+  "etag": "\"5eb9cc163696cbe2\""
 }

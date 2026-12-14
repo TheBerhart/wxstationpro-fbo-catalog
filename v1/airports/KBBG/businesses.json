@@ -3,7 +3,7 @@
   "airport_ident": "KBBG",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "130 Wright Brothers Rd, Hollister, MO 65672",
       "hours": "Open 7:00 AM-7:00 PM daily; 24-hour fueling available",
       "freq": "122.95",
-      "plus_code": null,
+      "plus_code": "8688GRP2+4RV",
       "city": "Branson",
       "state": "MO",
       "airport_name": "Branson Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"96c85249d226c656\""
+  "etag": "\"6bca4014f8a23f02\""
 }

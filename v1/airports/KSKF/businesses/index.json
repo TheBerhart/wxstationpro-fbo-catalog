@@ -3,7 +3,7 @@
   "airport_ident": "KSKF",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "309 N. Frank Luke Drive",
       "hours": "Mon-Fri: 0600-2300; Sat-Sun: 0700-2300",
       "freq": "129.725",
-      "plus_code": null,
+      "plus_code": "76X39CVF+38R",
       "city": "San Antonio",
       "state": "TX",
       "airport_name": null,
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"ded8a34854882e65\""
+  "etag": "\"38ce1c65571cb551\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KGEY",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3336 Hercules Road, Greybull, WY 82426",
       "hours": null,
       "freq": "122.9",
-      "plus_code": null,
+      "plus_code": "85PHGW79+5GV",
       "city": "Greybull",
       "state": "WY",
       "airport_name": "South Big Horn County Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"96ad8024949df5ce\""
+  "etag": "\"9f09dfd47c99b817\""
 }

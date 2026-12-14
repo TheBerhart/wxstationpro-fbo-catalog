@@ -3,7 +3,7 @@
   "airport_ident": "KDKB",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3232 Pleasant Street, DeKalb, IL 60115",
       "hours": "8:00 am-5:00 pm daily",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86HHW7JR+J3J",
       "city": "DeKalb",
       "state": "IL",
       "airport_name": "DeKalb Taylor Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"16c914dad8e1d004\""
+  "etag": "\"624ba153250e0a0c\""
 }

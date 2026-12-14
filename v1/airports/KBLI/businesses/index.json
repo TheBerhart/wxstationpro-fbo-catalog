@@ -3,7 +3,7 @@
   "airport_ident": "KBLI",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "4201 Mitchell Way, Bellingham, WA 98226",
       "hours": "05:00-21:00 daily; avgas self-serve 24 hours",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "84WVQFV9+GCV",
       "city": "Bellingham",
       "state": "WA",
       "airport_name": "Bellingham International Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"abd99e9818fb4797\""
+  "etag": "\"520d3833a8414e49\""
 }

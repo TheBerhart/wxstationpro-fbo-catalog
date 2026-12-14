@@ -3,7 +3,7 @@
   "airport_ident": "KESN",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 4,
   "businesses": [
     {
@@ -58,7 +58,7 @@
       "street_address": "9425 Jet Lane, Easton, MD 21601",
       "hours": "Daily 7:00 am-7:00 pm; after-hours service available for a fee",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "87C5RW4J+XPJ",
       "city": "Easton",
       "state": "MD",
       "airport_name": "Easton Airport/Newnam Field",
@@ -80,7 +80,7 @@
       "street_address": "9220 Joe Marsh Lane, Easton, MD 21601",
       "hours": "Daily 8:00 am-5:00 pm; after-hours call-out by arrangement",
       "freq": "131.575",
-      "plus_code": null,
+      "plus_code": "87C5RW4H+WV7",
       "city": "Easton",
       "state": "MD",
       "airport_name": "Easton Airport/Newnam Field",
@@ -95,5 +95,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"fb910d20b31caf56\""
+  "etag": "\"428f3441909a9584\""
 }

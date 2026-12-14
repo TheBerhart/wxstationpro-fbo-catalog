@@ -3,7 +3,7 @@
   "airport_ident": "KHFY",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "897 Airport Pkwy, Greenwood, IN 46143",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86FMJWJ6+627",
       "city": "Greenwood",
       "state": "IN",
       "airport_name": "Indy South Greenwood Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"f3575deee2d7e946\""
+  "etag": "\"db7e026fac0b36e3\""
 }

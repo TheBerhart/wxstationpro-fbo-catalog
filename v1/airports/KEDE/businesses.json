@@ -3,7 +3,7 @@
   "airport_ident": "KEDE",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "113 Airport Rd, Edenton, NC 27932",
       "hours": null,
       "freq": "123.0",
-      "plus_code": null,
+      "plus_code": "87852C9M+W3M",
       "city": "Edenton",
       "state": "NC",
       "airport_name": "Northeastern Regional Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"6943db72a83a6446\""
+  "etag": "\"46f3722029ff44ef\""
 }

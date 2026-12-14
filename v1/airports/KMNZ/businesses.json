@@ -3,7 +3,7 @@
   "airport_ident": "KMNZ",
   "updated_at": "2026-10-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "439 FM 3302, Hamilton, TX 76531",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "8633MVC4+6FJ",
       "city": "Hamilton",
       "state": "TX",
       "airport_name": "Hamilton Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-01"
     }
   ],
-  "etag": "\"61d59433219eb16a\""
+  "etag": "\"712ce98ad63af2d3\""
 }

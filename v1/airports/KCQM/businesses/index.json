@@ -3,7 +3,7 @@
   "airport_ident": "KCQM",
   "updated_at": "2025-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "9393 Airport Road, Cook, MN 55723",
       "hours": "Fuel 24/7 with credit card",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86V9R898+WXP",
       "city": "Cook",
       "state": "MN",
       "airport_name": "Cook Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-12-01"
     }
   ],
-  "etag": "\"e9ebdeceb5afb8dc\""
+  "etag": "\"70653dfaedc5abec\""
 }

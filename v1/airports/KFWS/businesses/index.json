@@ -3,7 +3,7 @@
   "airport_ident": "KFWS",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "13451 Wing Way Rd, Burleson, TX 76028",
       "hours": "Monday: 6:00 AM – 10:00 PM; Tuesday: 6:00 AM – 10:00 PM; Wednesday: 6:00 AM – 10:00 PM; Thursday: 6:00 AM – 10:00 PM; Friday: 6:00 AM – 10:00 PM; Saturday: 6:00 AM – 10:00 PM; Sunday: 6:00 AM – 10:00 PM",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "8644HM7P+8RM",
       "city": "Fort Worth",
       "state": "TX",
       "airport_name": "Fort Worth Spinks Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"1ceb70dfd2b84fde\""
+  "etag": "\"9fb326e49399767f\""
 }

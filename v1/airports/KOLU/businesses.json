@@ -3,7 +3,7 @@
   "airport_ident": "KOLU",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1334 Bill Babka Dr",
       "hours": "Seven days, sunrise to sunset or 7:00 AM-7:00 PM, whichever is longer",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86H4CMV4+9JP",
       "city": "Columbus",
       "state": "NE",
       "airport_name": "Columbus Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"751fe61d4ecb3be3\""
+  "etag": "\"269f7c7749d0ea02\""
 }

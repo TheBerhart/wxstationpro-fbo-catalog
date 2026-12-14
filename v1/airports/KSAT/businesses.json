@@ -3,7 +3,7 @@
   "airport_ident": "KSAT",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 3,
   "businesses": [
     {
@@ -36,7 +36,7 @@
       "street_address": "557 Sandau Road",
       "hours": "24 hours a day/7 days a week",
       "freq": "130",
-      "plus_code": null,
+      "plus_code": "76X3GGQ8+329",
       "city": "San Antonio",
       "state": "TX",
       "airport_name": null,
@@ -58,7 +58,7 @@
       "street_address": "1115 Paul Wilkins Road",
       "hours": "24 hours a day/7 days a week",
       "freq": "130",
-      "plus_code": null,
+      "plus_code": "76X3GGMC+C2R",
       "city": "San Antonio",
       "state": "TX",
       "airport_name": null,
@@ -73,5 +73,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"d654ede214bd90ba\""
+  "etag": "\"8a513936646fc293\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KBGD",
   "updated_at": "2026-12-06T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1608 Airport Road, Borger, TX 79007",
       "hours": "8:00-6:00 (per Phillips 66)",
       "freq": "123.0",
-      "plus_code": null,
+      "plus_code": "857WMJW4+534",
       "city": "Borger",
       "state": "TX",
       "airport_name": "Hutchinson County Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-06"
     }
   ],
-  "etag": "\"286f83f6b516934b\""
+  "etag": "\"5f85afe2484265ca\""
 }

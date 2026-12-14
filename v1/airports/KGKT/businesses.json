@@ -3,7 +3,7 @@
   "airport_ident": "KGKT",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "134 Air Museum Way, Sevierville, TN 37862",
       "hours": "8:00 am-6:00 pm",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "867RVF66+4CJ",
       "city": "Sevierville",
       "state": "TN",
       "airport_name": "Gatlinburg-Pigeon Forge Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"957b4570a1d976c2\""
+  "etag": "\"40a0166650318045\""
 }

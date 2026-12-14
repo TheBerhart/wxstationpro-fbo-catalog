@@ -3,7 +3,7 @@
   "airport_ident": "KGUY",
   "updated_at": "2026-11-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1702 NW 5th Street, Guymon, OK 73942",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "858WMFHV+889",
       "city": "Guymon",
       "state": "OK",
       "airport_name": "Guymon Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-20"
     }
   ],
-  "etag": "\"bd37492d27fb71a5\""
+  "etag": "\"74dd66f148438296\""
 }

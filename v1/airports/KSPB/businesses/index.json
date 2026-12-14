@@ -3,7 +3,7 @@
   "airport_ident": "KSPB",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "53894 Airport Road, Scappoose, OR 97056",
       "hours": null,
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "84QVQ4HQ+5R5",
       "city": "Scappoose",
       "state": "OR",
       "airport_name": "Scappoose Industrial Airpark",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"c3980b5a869c07ef\""
+  "etag": "\"df58bacfe5282f4c\""
 }

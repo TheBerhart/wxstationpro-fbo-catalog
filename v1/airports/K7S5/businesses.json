@@ -3,7 +3,7 @@
   "airport_ident": "K7S5",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "4901 Airport Rd, Independence, OR 97351",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "84PRVR73+FGV",
       "city": "Independence",
       "state": "OR",
       "airport_name": "Independence State Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"b65d7a98e102bfbb\""
+  "etag": "\"8f944ddc34a5ff69\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KXWA",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "14151 Commerce Drive",
       "hours": "Monday-Friday 07:00-19:00; Saturday and Sunday 09:00-17:00",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "85WR7782+G83",
       "city": "Williston",
       "state": "ND",
       "airport_name": "Williston Basin International Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"7d9e0077bd23b580\""
+  "etag": "\"25a729c6087af4cc\""
 }

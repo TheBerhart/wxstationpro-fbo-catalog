@@ -3,7 +3,7 @@
   "airport_ident": "KHLB",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "25222 Enochsburg Rd, Batesville, IN 47006",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86FP9P2R+3XF",
       "city": "Batesville",
       "state": "IN",
       "airport_name": "Hillenbrand Industries Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"87dc56bec4214ecf\""
+  "etag": "\"5178acc02a95c5ac\""
 }

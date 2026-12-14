@@ -3,7 +3,7 @@
   "airport_ident": "KC27",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1561 Early Stagecoach Rd, Manchester, IA 52057",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86JCFGP2+389",
       "city": "Manchester",
       "state": "IA",
       "airport_name": "Manchester Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"3b0f45417489c10a\""
+  "etag": "\"074a994b23f4454a\""
 }

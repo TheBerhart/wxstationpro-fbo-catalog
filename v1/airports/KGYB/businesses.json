@@ -3,7 +3,7 @@
   "airport_ident": "KGYB",
   "updated_at": "2026-10-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1234 County Road 206, Giddings, TX 78942",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "862552CC+6G3",
       "city": "Giddings",
       "state": "TX",
       "airport_name": "Giddings-Lee County Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-01"
     }
   ],
-  "etag": "\"f3976d0a3bc06816\""
+  "etag": "\"e7824eb9eb90da53\""
 }

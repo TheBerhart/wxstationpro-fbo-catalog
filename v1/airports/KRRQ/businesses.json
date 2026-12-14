@@ -3,7 +3,7 @@
   "airport_ident": "KRRQ",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1357 Harding Ave, Rock Rapids, IA 51246",
       "hours": "Mon-Fri 0900-1700; Sat 0900-1200 (DOT); fuel 24 hours",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86M5FR2C+VG8",
       "city": "Rock Rapids",
       "state": "IA",
       "airport_name": "Rock Rapids Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"3561eab867275981\""
+  "etag": "\"6105863bb4d901df\""
 }

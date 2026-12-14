@@ -3,7 +3,7 @@
   "airport_ident": "KFGX",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "7079 Airport Rd, Maysville, KY 41056",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86CRG7Q3+MG4",
       "city": "Flemingsburg",
       "state": "KY",
       "airport_name": "Fleming-Mason Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"a3160ed0537b3a45\""
+  "etag": "\"d35bf6fbf84501a1\""
 }

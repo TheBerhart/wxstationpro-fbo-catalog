@@ -3,7 +3,7 @@
   "airport_ident": "KCFJ",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "759 W County Rd 400 S, Crawfordsville, IN 47933",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86FMX3JM+C2M",
       "city": "Crawfordsville",
       "state": "IN",
       "airport_name": "Crawfordsville Regional Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"adef85ed0dcb4325\""
+  "etag": "\"bda66cd140190603\""
 }

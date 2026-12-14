@@ -3,7 +3,7 @@
   "airport_ident": "K42A",
   "updated_at": "2026-09-16T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "524 Airport Rd, Melbourne, AR 72556",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "868C35F9+67Q",
       "city": "Melbourne",
       "state": "AR",
       "airport_name": "Melbourne Municipal Airport-John E Miller Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-16"
     }
   ],
-  "etag": "\"05f13ceb1e582ed1\""
+  "etag": "\"9d6c2f2a2ebd603c\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KBFR",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3213 Tunnelton Rd, Bedford, IN 47421",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86CMRHQ7+89M",
       "city": "Bedford",
       "state": "IN",
       "airport_name": "Virgil I. Grissom Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"7bd7dbfaeb1299d2\""
+  "etag": "\"2420efb3a7746c8a\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KSEM",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"b23f10bbb269d66e\""
+  "etag": "\"3b7cbe6190834551\""
 }

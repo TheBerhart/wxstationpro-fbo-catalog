@@ -3,7 +3,7 @@
   "airport_ident": "KDEW",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "712 N Cedar Rd, Deer Park, WA 99006",
       "hours": null,
       "freq": "123.0",
-      "plus_code": null,
+      "plus_code": "85V4XH87+VWF",
       "city": "Deer Park",
       "state": "WA",
       "airport_name": "Deer Park Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"d08758f649a79c96\""
+  "etag": "\"357112f9f55124eb\""
 }

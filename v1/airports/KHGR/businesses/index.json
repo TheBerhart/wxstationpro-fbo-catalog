@@ -3,7 +3,7 @@
   "airport_ident": "KHGR",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "18421 Henson Blvd., Hagerstown, MD 21742",
       "hours": "Monday: 6:00 AM – 10:00 PM; Tuesday: 6:00 AM – 10:00 PM; Wednesday: 6:00 AM – 10:00 PM; Thursday: 6:00 AM – 10:00 PM; Friday: 6:00 AM – 10:00 PM; Saturday: 6:00 AM – 10:00 PM; Sunday: 6:00 AM – 10:00 PM",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "87F4P76C+C79",
       "city": "Hagerstown",
       "state": "MD",
       "airport_name": "Hagerstown Regional Richard A Henson Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"7196ca6cb379d5d4\""
+  "etag": "\"e8be69ad7a314448\""
 }

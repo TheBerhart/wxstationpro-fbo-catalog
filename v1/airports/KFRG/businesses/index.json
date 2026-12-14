@@ -3,7 +3,7 @@
   "airport_ident": "KFRG",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 4,
   "businesses": [
     {
@@ -36,7 +36,7 @@
       "street_address": "1100 New Highway",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "87G8PHMP+VVQ",
       "city": "Farmingdale",
       "state": "NY",
       "airport_name": null,
@@ -80,7 +80,7 @@
       "street_address": "7110 Republic Airport",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "87G8PHFH+F76",
       "city": "Farmingdale",
       "state": "NY",
       "airport_name": null,
@@ -95,5 +95,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"d7fbaf71a6af70b1\""
+  "etag": "\"03aaf7eec30e4c93\""
 }

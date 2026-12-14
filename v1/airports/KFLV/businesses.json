@@ -3,7 +3,7 @@
   "airport_ident": "KFLV",
   "updated_at": "2026-09-16T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "950 Chief Joseph Loop, Fort Leavenworth, KS 66027",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86F7938M+2P4",
       "city": "Fort Leavenworth",
       "state": "KS",
       "airport_name": "Sherman Army Airfield",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-16"
     }
   ],
-  "etag": "\"66964dc73494560d\""
+  "etag": "\"18078ac5a3744980\""
 }

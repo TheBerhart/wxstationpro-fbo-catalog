@@ -3,7 +3,7 @@
   "airport_ident": "K2R2",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "2749 Gordon Graham Boulevard, Danville, IN 46122",
       "hours": null,
       "freq": "122.7",
-      "plus_code": null,
+      "plus_code": "86FMPGXH+H3C",
       "city": "Danville",
       "state": "IN",
       "airport_name": "Hendricks County Airport-Gordon Graham Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"d54242377ff2dd7e\""
+  "etag": "\"3c964fb39c4ab277\""
 }

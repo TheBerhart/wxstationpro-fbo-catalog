@@ -3,7 +3,7 @@
   "airport_ident": "KSYF",
   "updated_at": "2026-09-16T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "930 S Denison St, St Francis, KS 67756",
       "hours": null,
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "85FWQ672+GVP",
       "city": "St Francis",
       "state": "KS",
       "airport_name": "Cheyenne County Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-16"
     }
   ],
-  "etag": "\"891aa390a2d65499\""
+  "etag": "\"54561910e4f53029\""
 }

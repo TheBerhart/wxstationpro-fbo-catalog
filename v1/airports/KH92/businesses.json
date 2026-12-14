@@ -3,7 +3,7 @@
   "airport_ident": "KH92",
   "updated_at": "2026-09-16T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-16"
     }
   ],
-  "etag": "\"1ccf3583d8ebc127\""
+  "etag": "\"ddd51c9c5b3bc7d7\""
 }

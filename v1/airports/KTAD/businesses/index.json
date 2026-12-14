@@ -3,7 +3,7 @@
   "airport_ident": "KTAD",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "44814 Co Rd 38, Trinidad, CO 81082",
       "hours": "8AM-5PM M-F",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "859Q7M66+XQV",
       "city": null,
       "state": null,
       "airport_name": "Perry Stokes Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"15b96ddfa080c6ea\""
+  "etag": "\"7a9a73b090fd2052\""
 }

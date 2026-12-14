@@ -3,7 +3,7 @@
   "airport_ident": "KFXY",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1842 330th St, Forest City, IA 50436",
       "hours": "8:00 am-5:00 pm",
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "86M869RC+C83",
       "city": "Forest City",
       "state": "IA",
       "airport_name": "Forest City Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"05ed3f4ff63b352d\""
+  "etag": "\"8b388a32437940f2\""
 }

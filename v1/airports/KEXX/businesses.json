@@ -3,7 +3,7 @@
   "airport_ident": "KEXX",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1673 Aviation Way, Lexington, NC 27292",
       "hours": "Winter hours 8:00 am-7:00 pm",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "867XQMHX+Q45",
       "city": "Lexington",
       "state": "NC",
       "airport_name": "Davidson County Executive Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"6f734d03ac962fd7\""
+  "etag": "\"aa72594b34b9b5a4\""
 }

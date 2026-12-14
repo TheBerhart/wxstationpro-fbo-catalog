@@ -3,7 +3,7 @@
   "airport_ident": "KSGR",
   "updated_at": "2026-09-11T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-11"
     }
   ],
-  "etag": "\"086dcfac040c1e4f\""
+  "etag": "\"04ae2f09191825cf\""
 }

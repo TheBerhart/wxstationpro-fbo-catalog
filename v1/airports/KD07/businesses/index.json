@@ -3,7 +3,7 @@
   "airport_ident": "KD07",
   "updated_at": "2026-03-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-03-03"
     }
   ],
-  "etag": "\"392acd2b4c1aa2a2\""
+  "etag": "\"5465f3b76a2882d8\""
 }

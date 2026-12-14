@@ -3,7 +3,7 @@
   "airport_ident": "KFAI",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"420a66cee7d07507\""
+  "etag": "\"c6cd9c5f829865d6\""
 }

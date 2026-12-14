@@ -3,7 +3,7 @@
   "airport_ident": "KE25",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3410 W Wickenburg Way, Wickenburg, AZ 85390",
       "hours": "Tuesday-Saturday 7:00 a.m.-4:00 p.m.; after-hours fuel sales (928) 232-0397",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "8559X58W+3FH",
       "city": "Wickenburg",
       "state": "AZ",
       "airport_name": "Wickenburg Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"e56099a3be041f85\""
+  "etag": "\"8a1292d786313367\""
 }

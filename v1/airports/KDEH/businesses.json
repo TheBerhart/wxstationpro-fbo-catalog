@@ -3,7 +3,7 @@
   "airport_ident": "KDEH",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1705 State Hwy 9, Decorah, IA 52101",
       "hours": "Mon-Fri 0800-1700; weekends on call (DOT); city page: FBO 24/7",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86MC77G7+688",
       "city": "Decorah",
       "state": "IA",
       "airport_name": "Decorah Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"1b13fb667e062810\""
+  "etag": "\"4d75e492923e395d\""
 }

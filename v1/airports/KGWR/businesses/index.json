@@ -3,7 +3,7 @@
   "airport_ident": "KGWR",
   "updated_at": "2025-02-10T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "13140 Hwy 13, Gwinner, ND 58040",
       "hours": null,
       "freq": "122.7",
-      "plus_code": null,
+      "plus_code": "86R469F4+CQP",
       "city": "Gwinner",
       "state": "ND",
       "airport_name": "Gwinner-Roger Melroe Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-02-10"
     }
   ],
-  "etag": "\"c1d67dc939e03b71\""
+  "etag": "\"d5207c825ef038da\""
 }

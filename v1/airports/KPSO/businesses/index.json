@@ -3,7 +3,7 @@
   "airport_ident": "KPSO",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "61 Aviation Ct., Pagosa Springs, CO 81147",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "859J7WQR+RX7",
       "city": "Pagosa Springs",
       "state": "CO",
       "airport_name": "Stevens Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"8987dda0a0864c79\""
+  "etag": "\"cabd0ea95cf41abc\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "KGEU",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "6841 N. Glen Harbor Blvd, Glendale, AZ 85307",
       "hours": null,
       "freq": "122.95",
-      "plus_code": null,
+      "plus_code": "8559GPJ3+PM4",
       "city": "Glendale",
       "state": "AZ",
       "airport_name": "Glendale Regional Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"aee54237444725c8\""
+  "etag": "\"20b3af17481383f2\""
 }

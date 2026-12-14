@@ -3,7 +3,7 @@
   "airport_ident": "KSFF",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "6095 E Rutter Ave",
       "hours": "0600-2200 Daily",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "85V4MMHH+XCC",
       "city": "Spokane",
       "state": "WA",
       "airport_name": "Felts Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"7a582e6d1f820b61\""
+  "etag": "\"6fea45990753050f\""
 }

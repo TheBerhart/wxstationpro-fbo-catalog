@@ -3,7 +3,7 @@
   "airport_ident": "KOKK",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3637 E County Rd 400 N, Kokomo, IN 46901",
       "hours": "Mon-Sat 8 am-5 pm; closed Sunday",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86GMGWMR+88Q",
       "city": "Kokomo",
       "state": "IN",
       "airport_name": "Kokomo Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"088291ee8e71f9d3\""
+  "etag": "\"aa000c0ae07ca767\""
 }

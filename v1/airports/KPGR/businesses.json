@@ -3,7 +3,7 @@
   "airport_ident": "KPGR",
   "updated_at": "2026-12-07T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "305 Airport Rd, Paragould, AR 72450",
       "hours": "Self-service; after hours call 870-215-3495 (fees may apply)",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "868F3F6Q+H86",
       "city": "Paragould",
       "state": "AR",
       "airport_name": "Kirk Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-07"
     }
   ],
-  "etag": "\"157f15a29f491abc\""
+  "etag": "\"3c993b27c14b43b0\""
 }

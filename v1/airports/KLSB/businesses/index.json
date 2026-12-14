@@ -3,7 +3,7 @@
   "airport_ident": "KLSB",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1000 Airport Rd, Lordsburg, NM 88045",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "854H88P4+MCC",
       "city": "Lordsburg",
       "state": "NM",
       "airport_name": "Lordsburg Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"7750a4e4937a58d3\""
+  "etag": "\"ffa7b41c7373754a\""
 }

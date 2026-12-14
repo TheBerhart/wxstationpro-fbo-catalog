@@ -3,7 +3,7 @@
   "airport_ident": "K08A",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1285 AL-14, Elmore, AL 36025",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "864MGMJC+84V",
       "city": "Wetumpka",
       "state": "AL",
       "airport_name": "Wetumpka Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"c5ef3c487de8f8a9\""
+  "etag": "\"1beb1e58e587c833\""
 }

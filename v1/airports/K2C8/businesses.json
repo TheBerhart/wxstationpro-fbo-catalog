@@ -3,7 +3,7 @@
   "airport_ident": "K2C8",
   "updated_at": "2025-02-10T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "711 Airport Rd, Cavalier, ND 58220",
       "hours": null,
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "86W4Q9P9+6RX",
       "city": "Cavalier",
       "state": "ND",
       "airport_name": "Cavalier Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-02-10"
     }
   ],
-  "etag": "\"c75d94cf4da8f88b\""
+  "etag": "\"7ff6fd21329901c3\""
 }

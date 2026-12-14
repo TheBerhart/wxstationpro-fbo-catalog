@@ -3,7 +3,7 @@
   "airport_ident": "KGRN",
   "updated_at": "2026-09-16T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1882 US Highway 20, Gordon, NE 69343",
       "hours": "Unattended",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "85JVRR2C+JCR",
       "city": "Gordon",
       "state": "NE",
       "airport_name": "Gordon Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-09-16"
     }
   ],
-  "etag": "\"3d4e0c592b740a09\""
+  "etag": "\"4d862e5b5ba33f8b\""
 }

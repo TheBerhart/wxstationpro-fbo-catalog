@@ -3,7 +3,7 @@
   "airport_ident": "K10D",
   "updated_at": "2025-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3234 230th Street, Winsted, MN 55395",
       "hours": "Fuel 24/7 with credit card",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86P7XW3R+25F",
       "city": "Winsted",
       "state": "MN",
       "airport_name": "Winsted Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2025-12-01"
     }
   ],
-  "etag": "\"6ccc3cc8b3dd31b5\""
+  "etag": "\"8ef63379ca0ac842\""
 }

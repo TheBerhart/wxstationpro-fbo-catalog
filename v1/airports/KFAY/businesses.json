@@ -3,7 +3,7 @@
   "airport_ident": "KFAY",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3003 Control Tower Road",
       "hours": "0600L - 2200L Call out available on request",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "8763X4V8+445",
       "city": "Fayettville",
       "state": "NC",
       "airport_name": null,
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"c9778293da9cd824\""
+  "etag": "\"5d7310ff3e4f2af6\""
 }

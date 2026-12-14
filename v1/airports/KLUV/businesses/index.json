@@ -3,7 +3,7 @@
   "airport_ident": "KLUV",
   "updated_at": "2026-12-04T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-04"
     }
   ],
-  "etag": "\"34f473b2784a03ec\""
+  "etag": "\"5d05c73cf129cb26\""
 }

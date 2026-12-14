@@ -3,7 +3,7 @@
   "airport_ident": "KRNC",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "48 West Airport Road, McMinnville, TN 37110",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "867PP536+H6F",
       "city": "McMinnville",
       "state": "TN",
       "airport_name": "Warren County Memorial Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"936892363f6a0bc7\""
+  "etag": "\"91abf32d02b49c6c\""
 }

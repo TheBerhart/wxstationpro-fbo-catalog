@@ -3,7 +3,7 @@
   "airport_ident": "KAPA",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 5,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "12951 E Control Tower Road, Englewood, CO 80112",
       "hours": "7 days a week",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "85FQH5G7+329",
       "city": "Englewood",
       "state": "CO",
       "airport_name": "Centennial Airport",
@@ -117,5 +117,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"a6fd6c84c51eb2e1\""
+  "etag": "\"cc154e7e724b510c\""
 }

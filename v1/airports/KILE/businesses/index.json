@@ -3,7 +3,7 @@
   "airport_ident": "KILE",
   "updated_at": "2026-10-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1523 Stonetree Dr, Killeen, TX 76543",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "863438Q8+49R",
       "city": "Killeen",
       "state": "TX",
       "airport_name": "Skylark Field",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-01"
     }
   ],
-  "etag": "\"1242f7eedd4e571d\""
+  "etag": "\"0e92c5ef29fa70a6\""
 }

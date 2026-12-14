@@ -3,7 +3,7 @@
   "airport_ident": "KBOK",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "17330 Parkview Dr, Brookings, OR 97415",
       "hours": "Fuel 24 hours, self-service",
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "84JQ3PG5+9X7",
       "city": "Brookings",
       "state": "OR",
       "airport_name": "Brookings Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"dc763ff316dd9e71\""
+  "etag": "\"f314387a1094c224\""
 }

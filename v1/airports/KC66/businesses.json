@@ -3,7 +3,7 @@
   "airport_ident": "KC66",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1320 North 11th Street, Monmouth, IL 61462",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86GFW9G9+RFH",
       "city": "Monmouth",
       "state": "IL",
       "airport_name": "Monmouth Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"583b9bf70457f685\""
+  "etag": "\"ca74d79ecc41b208\""
 }

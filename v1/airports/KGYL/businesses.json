@@ -3,7 +3,7 @@
   "airport_ident": "KGYL",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "9902 Dairy Avenue, Glencoe, MN 55336",
       "hours": "Fuel 24/7 with credit card",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86P7QW56+92J",
       "city": "Glencoe",
       "state": "MN",
       "airport_name": "Glencoe Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"5135fef3ec3f0d0b\""
+  "etag": "\"c597540d1628d860\""
 }

@@ -3,7 +3,7 @@
   "airport_ident": "K14J",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "301 Larkin Rd, Elba, AL 36323",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "863MCW65+39V",
       "city": "Elba",
       "state": "AL",
       "airport_name": "Carl Folsom Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"42f07efde0536825\""
+  "etag": "\"88d83e385f8e7ff5\""
 }

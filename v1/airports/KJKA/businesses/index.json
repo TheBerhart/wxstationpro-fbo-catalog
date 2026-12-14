@@ -3,7 +3,7 @@
   "airport_ident": "KJKA",
   "updated_at": "2026-10-20T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3190 Airport Dr, Gulf Shores, AL 36542",
       "hours": "Monday: 7:00 AM – 8:00 PM; Tuesday: 7:00 AM – 8:00 PM; Wednesday: 7:00 AM – 8:00 PM; Thursday: 7:00 AM – 8:00 PM; Friday: 7:00 AM – 8:00 PM; Saturday: 7:00 AM – 8:00 PM; Sunday: 7:00 AM – 8:00 PM",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "862J78PC+X7M",
       "city": "Gulf Shores",
       "state": "AL",
       "airport_name": "Jack Edwards National Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-20"
     }
   ],
-  "etag": "\"5dbdf3738a1fd407\""
+  "etag": "\"e96d4c2fb2f254df\""
 }

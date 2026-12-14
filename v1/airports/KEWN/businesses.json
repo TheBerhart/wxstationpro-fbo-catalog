@@ -3,7 +3,7 @@
   "airport_ident": "KEWN",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1210 Aviation Drive, New Bern, NC 28562",
       "hours": "6 AM-8 PM daily; after-hours callout",
       "freq": "123.05",
-      "plus_code": null,
+      "plus_code": "87743XG4+W4G",
       "city": "New Bern",
       "state": "NC",
       "airport_name": "Coastal Carolina Regional Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"a34538edc706e0e4\""
+  "etag": "\"5e9d93e1870c724f\""
 }

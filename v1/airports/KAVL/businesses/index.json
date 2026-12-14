@@ -3,7 +3,7 @@
   "airport_ident": "KAVL",
   "updated_at": "2026-12-08T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-08"
     }
   ],
-  "etag": "\"af105bed6beb6655\""
+  "etag": "\"98c4f07c1cc4b9eb\""
 }

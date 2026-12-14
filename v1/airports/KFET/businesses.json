@@ -3,7 +3,7 @@
   "airport_ident": "KFET",
   "updated_at": "2026-11-07T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1203 W 23rd St, Fremont, NE 68025",
       "hours": "Summer: Mon-Fri 7:00 AM-8:00 PM, Sat-Sun 8:00 AM-7:00 PM",
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "86H5FF2Q+924",
       "city": "Fremont",
       "state": "NE",
       "airport_name": "Fremont Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-07"
     }
   ],
-  "etag": "\"f76d6414c55f4f89\""
+  "etag": "\"87da2594ca2a542a\""
 }

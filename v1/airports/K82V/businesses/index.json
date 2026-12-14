@@ -3,7 +3,7 @@
   "airport_ident": "K82V",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "6060 County Road 211, Pine Bluffs, WY 82082",
       "hours": null,
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "85HQ5V2F+C5C",
       "city": "Pine Bluffs",
       "state": "WY",
       "airport_name": "Pine Bluffs Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"153ae21b36da870c\""
+  "etag": "\"a1ae87cde4145f3c\""
 }

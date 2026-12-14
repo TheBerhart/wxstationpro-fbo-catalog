@@ -3,7 +3,7 @@
   "airport_ident": "KEQA",
   "updated_at": "2026-12-07T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1485 SE 30th St, El Dorado, KS 67042",
       "hours": "Daily 8 am-5 pm; self-service fueling 24/7 by credit card",
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "8695Q5HM+85C",
       "city": "El Dorado",
       "state": "KS",
       "airport_name": "El Dorado-Captain Jack Thomas Memorial Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-07"
     }
   ],
-  "etag": "\"083fc5e05c4c4855\""
+  "etag": "\"35b645e9e960d0b1\""
 }

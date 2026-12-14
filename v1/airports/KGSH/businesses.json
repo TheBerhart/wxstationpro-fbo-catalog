@@ -3,7 +3,7 @@
   "airport_ident": "KGSH",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "17229 County Rd 42, Goshen, IN 46526",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "86HPG6F4+68W",
       "city": "Goshen",
       "state": "IN",
       "airport_name": "Goshen Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"6e1d0fff9f86229e\""
+  "etag": "\"6abe5980b53bc61b\""
 }

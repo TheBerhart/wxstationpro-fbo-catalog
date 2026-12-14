@@ -3,7 +3,7 @@
   "airport_ident": "K3DW",
   "updated_at": "2026-12-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "2546 E Division St, Springfield, MO 65803",
       "hours": null,
       "freq": "122.8",
-      "plus_code": null,
+      "plus_code": "86986QF4+M82",
       "city": "Springfield",
       "state": "MO",
       "airport_name": "Springfield Downtown Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-01"
     }
   ],
-  "etag": "\"345a7a5539e5b1c6\""
+  "etag": "\"3ad9a9780e671126\""
 }

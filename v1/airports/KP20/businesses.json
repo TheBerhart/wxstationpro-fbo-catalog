@@ -3,7 +3,7 @@
   "airport_ident": "KP20",
   "updated_at": "2026-12-03T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-13T12:51:45.143Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "28940 Airport Rd, Parker, AZ 85344",
       "hours": "Airport open 24/7; pilot's lounge 0830-1700 MST daily",
       "freq": "122.725",
-      "plus_code": null,
+      "plus_code": "85675P3H+H8P",
       "city": "Parker",
       "state": "AZ",
       "airport_name": "Avi Suquilla Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-12-03"
     }
   ],
-  "etag": "\"e545ced867f0767a\""
+  "etag": "\"d822b36b4f91a2c0\""
 }

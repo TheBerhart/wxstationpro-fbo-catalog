@@ -3,7 +3,7 @@
   "airport_ident": "K1A5",
   "updated_at": "2026-11-30T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "1241 Airport Road, Franklin, NC 28734",
       "hours": "Fueling 8:00 am-5:30 pm; after-hours call-out on request",
       "freq": null,
-      "plus_code": null,
+      "plus_code": "867R6HCJ+73V",
       "city": "Franklin",
       "state": "NC",
       "airport_name": "Macon County Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-11-30"
     }
   ],
-  "etag": "\"70732bb08b77d65b\""
+  "etag": "\"c4cb05e4f5670d57\""
 }

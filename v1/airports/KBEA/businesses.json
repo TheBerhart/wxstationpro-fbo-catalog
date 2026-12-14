@@ -3,7 +3,7 @@
   "airport_ident": "KBEA",
   "updated_at": "2026-10-01T00:00:00Z",
   "source": "thin-seed",
-  "generated_at": "2026-12-08T22:29:34.809Z",
+  "generated_at": "2026-12-14T01:16:05.043Z",
   "count": 1,
   "businesses": [
     {
@@ -14,7 +14,7 @@
       "street_address": "3201 Hwy 59 W, Beeville, TX 78102",
       "hours": null,
       "freq": null,
-      "plus_code": null,
+      "plus_code": "76W49693+C5V",
       "city": "Beeville",
       "state": "TX",
       "airport_name": "Beeville Municipal Airport",
@@ -29,5 +29,5 @@
       "source_updated_at": "2026-10-01"
     }
   ],
-  "etag": "\"17314c0cbd725036\""
+  "etag": "\"5b775bcc7c03e4c2\""
 }
